@@ -1,0 +1,117 @@
+{
+  "nmi_baseline_inat_species": 0.814,
+  "n_primary": 2,
+  "n_secondary": 3,
+  "n_strong": 2,
+  "n_weak": 2,
+  "n_none": 1,
+  "records": [
+    {
+      "id": 2,
+      "experiment": "S3IDS staircase partition",
+      "mechanism": "ID staircase at k=2,4,8,16 \u2014 CC count matches oracle K",
+      "pre_reg_gate": "NMI >= 0.62 (match OC-UPGMA) at recovered levels",
+      "baseline_erank": 2942,
+      "measured_erank": null,
+      "predicted_delta_nmi": 0.0,
+      "measured_nmi": 0.07,
+      "measured_delta_nmi": -0.744,
+      "verdict": "FAIL",
+      "notes": "CC-count matches K_oracle (6/6 iNat) but NMI \u2248 0.01-0.14; partitions semantically random",
+      "pre_reg_strength": "WEAK",
+      "K_source": "K\u0302_unsupervised",
+      "tier": "secondary"
+    },
+    {
+      "id": 10,
+      "experiment": "BIC-constrained recursive MSDA",
+      "mechanism": "Recursive MSDA with BIC K-selection per genus",
+      "pre_reg_gate": "Species NMI >= 0.70 AND |K_hat/K_oracle - 1| < 0.35",
+      "baseline_erank": 2942,
+      "measured_erank": null,
+      "predicted_delta_nmi": 0.05,
+      "measured_nmi": 0.787,
+      "measured_delta_nmi": -0.027,
+      "verdict": "FAIL",
+      "notes": "NMI=0.787 but ARI=0.07, K_hat=15310 (6.03\u00d7 oracle 2540); BIC penalty too weak vs inertia decay",
+      "pre_reg_strength": "STRONG",
+      "K_source": "K\u0302_unsupervised",
+      "tier": "primary"
+    },
+    {
+      "id": 12,
+      "experiment": "Recursive naive-MSDA",
+      "mechanism": "Recursive MSDA without BIC constraint (naive K selection)",
+      "pre_reg_gate": "|K_hat/K_oracle - 1| < 0.35 at species",
+      "baseline_erank": 2942,
+      "measured_erank": null,
+      "predicted_delta_nmi": 0.05,
+      "measured_nmi": null,
+      "measured_delta_nmi": null,
+      "verdict": "FAIL",
+      "notes": "Recursive naive-MSDA v10 extended-range scorer FALSIFIED on Fish (0/5 pass).",
+      "pre_reg_strength": "STRONG",
+      "K_source": "K\u0302_unsupervised",
+      "tier": "primary"
+    },
+    {
+      "id": 13,
+      "experiment": "Multi-backbone concat (null)",
+      "mechanism": "Concatenate CLS embeddings across multiple DINOv3 backbones (S+, Base, L, H+, 7B) to break Euclidean rank ceiling",
+      "pre_reg_gate": "erank(concat) > erank(7B) * 1.2  (narrative only)",
+      "baseline_erank": 2942,
+      "measured_erank": null,
+      "predicted_delta_nmi": 0.05,
+      "measured_nmi": null,
+      "measured_delta_nmi": 0.0,
+      "verdict": "FAIL",
+      "notes": "Exploratory diagnostic; not pre-registered with numerical gate. Included as WEAK for directional evidence consistency.",
+      "pre_reg_strength": "WEAK",
+      "K_source": "N/A",
+      "tier": "secondary"
+    },
+    {
+      "id": 14,
+      "experiment": "Species-centroid erank null",
+      "mechanism": "erank of oracle species centroids vs full-embedding Z-erank",
+      "pre_reg_gate": "(none \u2014 descriptive diagnostic)",
+      "baseline_erank": 2942,
+      "measured_erank": 2238,
+      "predicted_delta_nmi": 0.0,
+      "measured_nmi": null,
+      "measured_delta_nmi": 0.0,
+      "verdict": "FAIL",
+      "notes": "Species-centroid erank=2238 < Z-erank=2942: coarse taxonomy information lives in within-species variance, not centroids. Descriptive \u2014 no pre-registered gate.",
+      "pre_reg_strength": "NONE",
+      "K_source": "N/A",
+      "tier": "secondary"
+    }
+  ],
+  "stratification_map": {
+    "10": {
+      "pre_reg_strength": "STRONG",
+      "K_source": "K\u0302_unsupervised",
+      "tier": "primary"
+    },
+    "12": {
+      "pre_reg_strength": "STRONG",
+      "K_source": "K\u0302_unsupervised",
+      "tier": "primary"
+    },
+    "13": {
+      "pre_reg_strength": "WEAK",
+      "K_source": "N/A",
+      "tier": "secondary"
+    },
+    "2": {
+      "pre_reg_strength": "WEAK",
+      "K_source": "K\u0302_unsupervised",
+      "tier": "secondary"
+    },
+    "14": {
+      "pre_reg_strength": "NONE",
+      "K_source": "N/A",
+      "tier": "secondary"
+    }
+  }
+}

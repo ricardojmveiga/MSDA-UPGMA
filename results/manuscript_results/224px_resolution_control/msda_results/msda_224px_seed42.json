@@ -1,0 +1,138 @@
+{
+  "method": "MSDA_v10",
+  "dataset": "fish_224px",
+  "description": "MSDA v10 on 224px CLS embeddings (resolution control experiment). Staircase generated with MiniBatch K-Means, 300 log-spaced K values.",
+  "paper": "Emergent Hierarchical Taxonomy in Self-Supervised Vision Transformer Embeddings: Evidence at the Scale of Thousands of Fish Species",
+  "seed": 42,
+  "embeddings": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/224px_resolution_control/cls_embeddings_224px.npy",
+  "staircase_npz": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/224px_resolution_control/staircases/staircase_224px_seed42.npz",
+  "parameters": {
+    "k_species": 2751,
+    "rankme": 2751.0,
+    "n_sigma": 5.0,
+    "sigmas": [
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0
+    ],
+    "go_threshold": 20.0,
+    "n_log_candidates": 300,
+    "k_min": 5
+  },
+  "oracle_K": {
+    "order": 68,
+    "family": 252,
+    "genus": 982,
+    "species": 2540
+  },
+  "result": {
+    "seed": 42,
+    "status": "OK",
+    "discovered": {
+      "order": 67,
+      "family": 232,
+      "genus": 933,
+      "species": 2751
+    },
+    "L_star": 3,
+    "m": 2.4062,
+    "h_ISJ": 0.175613,
+    "n_sigma": 5.0,
+    "centers_K": [
+      51,
+      213,
+      1019
+    ],
+    "n_inflections": 178,
+    "n_inp_transitions": 12,
+    "diagnostics": {
+      "L_selection": {
+        "method": "elbow",
+        "L": 3,
+        "inertias": {
+          "2": 88.1563,
+          "3": 42.4957,
+          "4": 27.187,
+          "5": 15.8185,
+          "6": 11.0161,
+          "7": 8.3324,
+          "8": 5.6991
+        },
+        "d2_values": {
+          "3": 30.351945,
+          "4": 3.940141,
+          "5": 6.566127,
+          "6": 2.118689,
+          "7": 0.050386
+        },
+        "d2_argmax_L": 3
+      },
+      "bandwidth": {
+        "method": "ISJ",
+        "h_ISJ": 0.175613,
+        "n_sigma": 5.0,
+        "m": 2.4062,
+        "n_inflections": 178
+      },
+      "refinement": {
+        "m": 2.4062,
+        "centers_K": [
+          51,
+          213,
+          1019
+        ],
+        "order": {
+          "center": 51,
+          "window": [
+            21,
+            123
+          ],
+          "refined": 67,
+          "n_signals": 177,
+          "by_type": {
+            "nmi_infl": 58,
+            "nmi_d2": 62,
+            "inp_d1": 57
+          }
+        },
+        "genus": {
+          "center": 1019,
+          "window": [
+            423,
+            2452
+          ],
+          "refined": 933,
+          "n_signals": 176,
+          "by_type": {
+            "nmi_infl": 53,
+            "nmi_d2": 68,
+            "inp_d1": 55
+          }
+        },
+        "family": {
+          "cascade_window": [
+            161,
+            388
+          ],
+          "refined": 232,
+          "n_signals": 113,
+          "by_type": {
+            "nmi_infl": 38,
+            "nmi_d2": 40,
+            "inp_d1": 35
+          }
+        }
+      }
+    },
+    "errors": {
+      "order": 1.47,
+      "family": 7.94,
+      "genus": 4.99,
+      "species": 8.31
+    },
+    "go": "GO",
+    "failed_levels": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "backbone": "DINOv3-7B",
+  "backbone_key": "dinov3",
+  "mode": "fast",
+  "n_images": 391374,
+  "embedding_dim": 4096,
+  "n_species_centroids": 2540,
+  "seed": 42,
+  "rankme": {
+    "rankme": 2143.1796875,
+    "rankme_pct": 52.32372283935547,
+    "dim_90pct_var": 587,
+    "dim_99pct_var": 2150,
+    "embedding_dim": 4096,
+    "n_samples": 5000
+  },
+  "triplet_accuracy": {
+    "species_same_genus_vs_diff": 0.89604,
+    "genus_same_family_vs_diff": 0.848,
+    "family_same_order_vs_diff": 0.7976
+  },
+  "discriminability": {
+    "genus": {
+      "intra_mean": 0.1377495676279068,
+      "inter_mean": 0.8691583275794983,
+      "discriminability": 0.7314087599515915,
+      "separation_ratio": 6.309699129483473
+    },
+    "family": {
+      "intra_mean": 0.21372847259044647,
+      "inter_mean": 0.8859257698059082,
+      "discriminability": 0.6721972972154617,
+      "separation_ratio": 4.145099427576214
+    },
+    "order": {
+      "intra_mean": 0.3483583927154541,
+      "inter_mean": 0.9125452041625977,
+      "discriminability": 0.5641868114471436,
+      "separation_ratio": 2.6195585436806925
+    }
+  },
+  "cpcc": {
+    "species_ward": 0.5282411820317905,
+    "species_average": 0.8403571454759211,
+    "genus_ward": 0.6065213131993353,
+    "family_ward": 0.594795615099436
+  },
+  "alignment_uniformity": {
+    "alignment": 0.5572758112965385,
+    "uniformity": -3.3333590030670166
+  },
+  "hubness": {
+    "skewness": 1.378385683380062,
+    "mean_k_occ": 10.0,
+    "std_k_occ": 8.196267443171921,
+    "n_hubs": 214,
+    "n_antihubs": 207,
+    "hub_pct": 4.279999999999999,
+    "antihub_pct": 4.14,
+    "k": 10,
+    "n_samples": 5000
+  },
+  "isotropy": {
+    "global_avg_cosine_sim": 0.11782919615507126,
+    "global_std_cosine_sim": 0.13209271430969238,
+    "local_avg_cosine_sim": 0.6084838037689527,
+    "participation_ratio": 68.21107218616477,
+    "n_dims": 3546,
+    "n_samples": 3000
+  },
+  "total_time_s": 887.5869665145874
+}

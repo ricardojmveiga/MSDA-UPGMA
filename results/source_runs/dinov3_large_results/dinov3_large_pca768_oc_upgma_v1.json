@@ -1,0 +1,211 @@
+{
+  "experiment": "DINOv3-Large PCA-768 OC-UPGMA Evaluation v1",
+  "description": "Dimensionality-matched comparison: DINOv3-Large (ViT-L/14, 304M, SSL) projected from 1024D to 768D via PCA, vs BioCLIP-2 (ViT-L/14, 304M, CLIP, 768D native). Identical OC-UPGMA pipeline. Isolates whether the SSL advantage of DINOv3-Large over BioCLIP-2 persists when both embeddings are 768D.",
+  "embedding_raw": "dinov3_large_ssl_v2.3_512px/cls_embeddings.npy (391,374 x 1024, float32)",
+  "embedding_pca": "PCA-768 of above (StandardScaler -> PCA -> L2-normalize)",
+  "pca_explained_variance_ratio": 0.984261,
+  "model": "facebook/dinov3-large-pretrain-lvd1689m (ViT-L/14, 304M params, SSL)",
+  "K_micro": 5000,
+  "oracle_K": {
+    "order": 68,
+    "family": 252,
+    "genus": 982,
+    "species": 2540
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2024
+  ],
+  "per_seed_results": [
+    {
+      "seed": 42,
+      "oracle_K": {
+        "order": 68,
+        "family": 252,
+        "genus": 982,
+        "species": 2540
+      },
+      "metrics": {
+        "order": {
+          "K": 68,
+          "NMI": 0.49441555305156004,
+          "ARI": 0.22617557475614972
+        },
+        "family": {
+          "K": 252,
+          "NMI": 0.5922892210683175,
+          "ARI": 0.2113936055800998
+        },
+        "genus": {
+          "K": 982,
+          "NMI": 0.6689350614913994,
+          "ARI": 0.26228538065566703
+        },
+        "species": {
+          "K": 2540,
+          "NMI": 0.7081493169065657,
+          "ARI": 0.188932983077694
+        }
+      },
+      "elapsed_seconds": 491.8
+    },
+    {
+      "seed": 123,
+      "oracle_K": {
+        "order": 68,
+        "family": 252,
+        "genus": 982,
+        "species": 2540
+      },
+      "metrics": {
+        "order": {
+          "K": 68,
+          "NMI": 0.48788803873094194,
+          "ARI": 0.21071364658776265
+        },
+        "family": {
+          "K": 252,
+          "NMI": 0.5925036494661072,
+          "ARI": 0.21224869210412137
+        },
+        "genus": {
+          "K": 982,
+          "NMI": 0.671723749219267,
+          "ARI": 0.2563654108140898
+        },
+        "species": {
+          "K": 2540,
+          "NMI": 0.7075835925997706,
+          "ARI": 0.18331874895409503
+        }
+      },
+      "elapsed_seconds": 485.9
+    },
+    {
+      "seed": 456,
+      "oracle_K": {
+        "order": 68,
+        "family": 252,
+        "genus": 982,
+        "species": 2540
+      },
+      "metrics": {
+        "order": {
+          "K": 68,
+          "NMI": 0.4809171088200729,
+          "ARI": 0.20903794285916685
+        },
+        "family": {
+          "K": 252,
+          "NMI": 0.5964102414953204,
+          "ARI": 0.21791049377343036
+        },
+        "genus": {
+          "K": 982,
+          "NMI": 0.6714716335153208,
+          "ARI": 0.2595359511268511
+        },
+        "species": {
+          "K": 2540,
+          "NMI": 0.7093316050676503,
+          "ARI": 0.18832034088594155
+        }
+      },
+      "elapsed_seconds": 520.2
+    },
+    {
+      "seed": 789,
+      "oracle_K": {
+        "order": 68,
+        "family": 252,
+        "genus": 982,
+        "species": 2540
+      },
+      "metrics": {
+        "order": {
+          "K": 68,
+          "NMI": 0.4920697048277287,
+          "ARI": 0.21394326152669346
+        },
+        "family": {
+          "K": 252,
+          "NMI": 0.5979391674505423,
+          "ARI": 0.2123896314313327
+        },
+        "genus": {
+          "K": 982,
+          "NMI": 0.6728017700585431,
+          "ARI": 0.2593098034221853
+        },
+        "species": {
+          "K": 2540,
+          "NMI": 0.7077584730800205,
+          "ARI": 0.17786059549218985
+        }
+      },
+      "elapsed_seconds": 524.8
+    },
+    {
+      "seed": 2024,
+      "oracle_K": {
+        "order": 68,
+        "family": 252,
+        "genus": 982,
+        "species": 2540
+      },
+      "metrics": {
+        "order": {
+          "K": 68,
+          "NMI": 0.4805672200943422,
+          "ARI": 0.2103310245418554
+        },
+        "family": {
+          "K": 252,
+          "NMI": 0.5999625302012409,
+          "ARI": 0.22459412194293954
+        },
+        "genus": {
+          "K": 982,
+          "NMI": 0.6685697012292657,
+          "ARI": 0.24384365671410488
+        },
+        "species": {
+          "K": 2540,
+          "NMI": 0.7069752637424667,
+          "ARI": 0.19304332745637404
+        }
+      },
+      "elapsed_seconds": 516.7
+    }
+  ],
+  "summary": {
+    "order": {
+      "NMI_mean": 0.487172,
+      "NMI_std": 0.005652,
+      "ARI_mean": 0.21404,
+      "ARI_std": 0.006279
+    },
+    "family": {
+      "NMI_mean": 0.595821,
+      "NMI_std": 0.003015,
+      "ARI_mean": 0.215707,
+      "ARI_std": 0.005008
+    },
+    "genus": {
+      "NMI_mean": 0.6707,
+      "NMI_std": 0.001656,
+      "ARI_mean": 0.256268,
+      "ARI_std": 0.006489
+    },
+    "species": {
+      "NMI_mean": 0.70796,
+      "NMI_std": 0.000783,
+      "ARI_mean": 0.186295,
+      "ARI_std": 0.005227
+    }
+  },
+  "total_runtime_s": 2568.8
+}

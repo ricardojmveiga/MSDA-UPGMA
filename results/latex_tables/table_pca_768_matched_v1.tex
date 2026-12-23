@@ -1,0 +1,80 @@
+% table_pca_768_matched_v1.tex
+% Parameter-matched AND dimensionality-matched comparison:
+%   DINOv3-Large (SSL, ViT-L/14, 304M, 1024-dim -> PCA 768-dim)
+%   vs BioCLIP-2 (Sup., ViT-L/14, 304M, native 768-dim)
+% Both evaluated with identical OC-UPGMA pipeline (K_micro=5000, oracle K).
+% This is the cleanest SSL-vs-supervised test: same architecture, same
+% parameter count, same embedding dimensionality, same clustering pipeline.
+% Data sources:
+%   DINOv3-Large PCA-768: dinov3_large_results/dinov3_large_pca768_oc_upgma_v1.json
+%   BioCLIP-2: bioclip2_results/bioclip2_oc_upgma_evaluation_v1.json
+% Seeds: 42, 123, 456, 789, 2024. PCA retains 98.4% of variance.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{%
+  Parameter-matched \emph{and} dimensionality-matched comparison:
+  DINOv3-Large~\cite{oquab2025dinov3} (SSL, 304M, PCA to 768\,dim)
+  vs.\ BioCLIP-2~\cite{stevens2025bioclip2} (Sup., 304M, native 768\,dim).
+  Both use ViT-L/14 and identical OC-UPGMA pipeline
+  ($K_{\text{micro}}{=}5{,}000$, oracle~$K$).
+  This is the cleanest test of training paradigm:
+  architecture, parameter count, dimensionality, and clustering method
+  are all controlled.
+  Mean\,$\pm$\,std over 5 seeds; \textbf{bold}\,=\,best per row.
+  $^\dagger$All 5 seeds concordant (Wilcoxon $p = 0.031$).%
+}
+\label{tab:pca_768_matched}
+\begin{tabular}{@{}l|cc|cc|c@{}}
+  \toprule
+  \textbf{Level}
+    & \multicolumn{2}{c|}{\textbf{DINOv3-L PCA-768 (SSL)}}
+    & \multicolumn{2}{c|}{\textbf{BioCLIP-2 (Sup.)}}
+    & \textbf{$\Delta$ NMI} \\
+    & NMI$\uparrow$ & ARI$\uparrow$
+    & NMI$\uparrow$ & ARI$\uparrow$
+    & \\
+  \midrule
+  Order (68)
+    & \textbf{.487}{\scriptsize$\pm$.006}
+    & \textbf{.214}{\scriptsize$\pm$.006}
+    & .383{\scriptsize$\pm$.014}
+    & .137{\scriptsize$\pm$.010}
+    & $+$.104$^\dagger$ \\
+  Family (252)
+    & \textbf{.596}{\scriptsize$\pm$.003}
+    & \textbf{.216}{\scriptsize$\pm$.005}
+    & .516{\scriptsize$\pm$.006}
+    & .177{\scriptsize$\pm$.009}
+    & $+$.080$^\dagger$ \\
+  Genus (982)
+    & \textbf{.671}{\scriptsize$\pm$.002}
+    & \textbf{.256}{\scriptsize$\pm$.006}
+    & .633{\scriptsize$\pm$.004}
+    & .213{\scriptsize$\pm$.011}
+    & $+$.038$^\dagger$ \\
+  Species (2{,}540)
+    & \textbf{.708}{\scriptsize$\pm$.001}
+    & \textbf{.186}{\scriptsize$\pm$.005}
+    & .679{\scriptsize$\pm$.001}
+    & .162{\scriptsize$\pm$.003}
+    & $+$.029$^\dagger$ \\
+  \bottomrule
+\end{tabular}
+\begin{minipage}{\columnwidth}
+  \smallskip
+  \footnotesize
+  \textit{Notes.}
+  DINOv3-Large 1{,}024-dim CLS embeddings reduced to 768\,dim via
+  StandardScaler\,+\,PCA (98.4\% cumulative explained variance retained),
+  then L2-normalized.
+  BioCLIP-2 native 768-dim embeddings with L2 normalization.
+  Seeds: 42, 123, 456, 789, 2024.
+  The SSL advantage is statistically significant at every level and
+  widens toward coarser taxonomy ($+$0.104 at Order vs.\ $+$0.029
+  at Species), consistent with self-supervised training preserving
+  deeper hierarchical structure.
+\end{minipage}
+\end{table}

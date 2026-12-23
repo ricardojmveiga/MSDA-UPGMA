@@ -1,0 +1,59 @@
+% table_nsigma_sensitivity_v1.tex
+% Sensitivity analysis of the n_sigma coverage parameter in MSDA v10.
+% 25 independent random seeds per n_sigma value. ISJ bandwidth: h_ISJ = 0.1787 (constant).
+% m = exp(n_sigma * h_ISJ). Success threshold: all three active levels (Order, Family, Genus) < 20% error.
+% Species level is exempt from success check (always uses RankMe; fixed error ~4.17%).
+% L* = 3 (elbow) for 100% of seeds at ALL n_sigma values.
+%
+% Same values as Tab. S15 of the supplementary material. Usage in a document:
+%   \renewcommand{\thetable}{S\arabic{table}}
+%   \input{tables/table_nsigma_sensitivity_v1}
+
+\begin{table}[t]
+\centering
+\caption{Sensitivity of MSDA~v10 to the coverage parameter $n_\sigma$, which controls the
+ISJ bandwidth threshold via $m = \exp(n_\sigma \cdot h_{\mathrm{ISJ}})$ with
+$h_{\mathrm{ISJ}} = 0.1787$ (deterministic, constant across all seeds).
+Results are averaged over 25 independent random seeds.
+\emph{Success Rate} is the fraction of seeds in which all three actively checked levels
+(Order, Family, Genus) satisfy the $\leq\!20\%$ error criterion.
+Species is exempt from the success check (always uses RankMe as anchor, error
+$\approx 4.17\%$).
+The elbow step returns $L^{*} = 3$ for $100\%$ of seeds at every $n_\sigma$ value.
+The selected operating point $n_\sigma {=} 5$ achieves the unique $100\%$ success rate
+and the lowest Genus error; it is typeset in bold.}
+\label{tab:nsigma_sensitivity}
+\setlength{\tabcolsep}{5pt}
+\small
+\begin{tabular}{@{}c c c r r r c@{}}
+\toprule
+$n_\sigma$
+  & \textbf{Success Rate}$\uparrow$
+  & \textbf{Pass Count}
+  & \textbf{Order Err.}$\downarrow$
+  & \textbf{Family Err.}$\downarrow$
+  & \textbf{Genus Err.}$\downarrow$
+  & \textbf{Mean} $m$ \\
+  & & (of 25) & (\%) & (\%) & (\%) & \\
+\midrule
+2.0 &   0\% &  0/25 & 17.65 & 33.73 &  6.92 & 1.430 \\
+3.0 &  60\% & 15/25 & 14.71 & 18.65 &  5.40 & 1.710 \\
+4.0 &  96\% & 24/25 &  7.35 & 12.70 &  6.62 & 2.044 \\
+\midrule
+\textbf{5.0} & \textbf{100\%} & \textbf{25/25} & \textbf{4.41} & \textbf{3.97} & \textbf{5.30} & \textbf{2.445} \\
+\midrule
+6.0 &  96\% & 24/25 &  2.94 &  3.97 & 11.10 & 2.924 \\
+7.0 &  32\% &  8/25 &  5.88 & 15.87 & 21.38 & 3.496 \\
+8.0 &  12\% &  3/25 & 11.76 & 18.65 & 28.31 & 4.182 \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{\columnwidth}
+  \smallskip
+  \footnotesize
+  \textit{Note.} Species error ($\approx\!4.17\%$) and $L^{*}{=}3$ are invariant to $n_\sigma$
+  and are excluded from the success criterion.
+  Values at $n_\sigma{=}6$ achieve lower Order and equal Family error than $n_\sigma{=}5$,
+  but Genus error increases by $+5.8$ pp and success rate drops to $96\%$, confirming
+  $n_\sigma{=}5$ as the unique optimum.
+\end{minipage}
+\end{table}

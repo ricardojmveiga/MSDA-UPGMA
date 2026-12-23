@@ -1,0 +1,381 @@
+{
+ "about": "Script, input, output, seeds and recorded run time for every table and figure of the main text. 'make' is the Makefile target that recomputes the item from the result files in this repository. Run times are those recorded inside the result files; null means the run recorded none.",
+ "items": [
+  {
+   "item": "Tab. 1",
+   "title": "Dataset statistics",
+   "make": "tab1",
+   "rows": [
+    {
+     "row": "all",
+     "script": "scripts/labels_and_tables/dataset_statistics_table.py",
+     "input": [
+      "results/manuscript_results/shared_data/ground_truth/ground_truth_*.npy"
+     ],
+     "output": "printed",
+     "seeds": null,
+     "run_time_seconds": null
+    }
+   ]
+  },
+  {
+   "item": "Fig. 1",
+   "title": "Example images",
+   "make": "fig1",
+   "rows": [
+    {
+     "row": "all",
+     "script": null,
+     "input": [
+      "images of the dataset (not redistributed)"
+     ],
+     "output": "not in this repository",
+     "seeds": null,
+     "run_time_seconds": null
+    }
+   ]
+  },
+  {
+   "item": "Fig. 2",
+   "title": "Pipeline diagram",
+   "make": "fig2",
+   "rows": [
+    {
+     "row": "all",
+     "script": null,
+     "input": [],
+     "output": "a drawing, not in this repository",
+     "seeds": null,
+     "run_time_seconds": null
+    }
+   ]
+  },
+  {
+   "item": "Tab. 2",
+   "title": "Flat clustering quality at oracle K",
+   "make": "tab2",
+   "rows": [
+    {
+     "row": "MSDA-UPGMA, oracle K",
+     "script": "scripts/python/c5_autohier_v10_multiresolution.py",
+     "input": [
+      "DINOv3-7B [CLS] embeddings, 391,374 x 4,096 (Zenodo record)"
+     ],
+     "output": "scripts/python/v10_results/v10_7b_cls_average_K5000_seed*.json",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": {
+      "42": 18349.794151067734,
+      "123": 22378.741801977158,
+      "456": 22883.633583307266,
+      "789": 24790.962378263474,
+      "2024": 24813.996827602386
+     }
+    },
+    {
+     "row": "MSDA-UPGMA, K from MSDA",
+     "script": "not in this repository",
+     "input": [
+      "results/source_runs/msda_results/msda_v10_data_driven.json"
+     ],
+     "output": "results/latex_tables/table_e2e_msda_v2.tex (per-seed outputs not in this repository)",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+     ],
+     "run_time_seconds": null
+    },
+    {
+     "row": "single-run baselines",
+     "script": "scripts/metrics/evaluation/generate_metrics_v2.py",
+     "input": [
+      "DINOv3-7B [CLS] embeddings, 391,374 x 4,096 (Zenodo record)",
+      "baseline predictions (not in this repository)"
+     ],
+     "output": "scripts/metrics/results/metrics_v2/",
+     "seeds": [
+      42
+     ],
+     "run_time_seconds": null
+    },
+    {
+     "row": "multi-seed baselines",
+     "script": "scripts/labels_and_tables/compute_multiseed_table.py",
+     "input": [
+      "per-seed predictions (not in this repository)"
+     ],
+     "output": "not in this repository",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": null
+    },
+    {
+     "row": "kNN-10",
+     "script": "source not traced",
+     "input": [],
+     "output": "not in this repository",
+     "seeds": null,
+     "run_time_seconds": null
+    }
+   ]
+  },
+  {
+   "item": "Tab. 3",
+   "title": "Discovered cluster count per level",
+   "make": "tab3",
+   "rows": [
+    {
+     "row": "MSDA-UPGMA",
+     "script": "scripts/python/msda_v10_data_driven.py",
+     "input": [
+      "results/source_runs/hadak_v10_0_1_results/ (staircases, incl. multiseed/)"
+     ],
+     "output": "results/source_runs/msda_results/msda_v10_data_driven.json",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+     ],
+     "run_time_seconds": null
+    },
+    {
+     "row": "staircases",
+     "script": "scripts/python/hadak_v10_0_1_clean_grid.py, scripts/python/generate_staircase_lean.py",
+     "input": [
+      "DINOv3-7B [CLS] embeddings, 391,374 x 4,096 (Zenodo record)"
+     ],
+     "output": "results/source_runs/hadak_v10_0_1_results/",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+     ],
+     "run_time_seconds": null
+    },
+    {
+     "row": "baselines",
+     "script": "scripts/metrics/evaluation/generate_metrics_v2.py",
+     "input": [
+      "DINOv3-7B [CLS] embeddings, 391,374 x 4,096 (Zenodo record)",
+      "baseline predictions (not in this repository)"
+     ],
+     "output": "scripts/metrics/results/metrics_v2/ (K_discovered)",
+     "seeds": [
+      42
+     ],
+     "run_time_seconds": null
+    }
+   ]
+  },
+  {
+   "item": "Fig. 3",
+   "title": "Backbone scaling",
+   "make": "fig3",
+   "rows": [
+    {
+     "row": "all",
+     "script": "scripts/figures/generate_fig_backbone_scaling_v5.py",
+     "input": [
+      "scripts/metrics/results/parameter_matched_comparison/parameter_matched_comparison_summary_v2.csv"
+     ],
+     "output": "build/fig_backbone_scaling.pdf and .png (written by the target)",
+     "seeds": null,
+     "run_time_seconds": null
+    },
+    {
+     "row": "the values of the csv file",
+     "script": "scripts/python/compute_parameter_matched_comparison_v2.py",
+     "input": [
+      "[CLS] embeddings of the five DINOv3 sizes and of the other backbones (Zenodo record)"
+     ],
+     "output": "scripts/metrics/results/parameter_matched_comparison/",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": null
+    }
+   ]
+  },
+  {
+   "item": "Tab. 4",
+   "title": "Tree quality",
+   "make": "tab4",
+   "rows": [
+    {
+     "row": "MSDA-UPGMA, Dasgupta cost and dendrogram purity",
+     "script": "scripts/python/hierarchy_battery_msda_k_v1.py",
+     "input": [
+      "DINOv3-7B [CLS] embeddings, 391,374 x 4,096 (Zenodo record)"
+     ],
+     "output": "scripts/python/hierarchy_battery_msda_k_v1_results.json",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": 475.98560523986816
+    },
+    {
+     "row": "INP and CPCC columns, other methods",
+     "script": "not in this repository",
+     "input": [
+      "DINOv3-7B [CLS] embeddings, 391,374 x 4,096 (Zenodo record)"
+     ],
+     "output": "not in this repository",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": null
+    }
+   ]
+  },
+  {
+   "item": "Tab. 5",
+   "title": "Self-supervised and supervised backbones",
+   "make": "tab5",
+   "rows": [
+    {
+     "row": "DINOv3-Large, PCA-768",
+     "script": "scripts/python/dinov3_large_pca768_oc_upgma_v1.py",
+     "input": [
+      "DINOv3-Large [CLS] embeddings, 391,374 x 1,024 (Zenodo record)"
+     ],
+     "output": "results/source_runs/dinov3_large_results/dinov3_large_pca768_oc_upgma_v1.json",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": 2568.8
+    },
+    {
+     "row": "BioCLIP-2",
+     "script": "scripts/python/bioclip2_oc_upgma_evaluation_v1.py",
+     "input": [
+      "BioCLIP-2 embeddings, 391,374 x 768 (Zenodo record)"
+     ],
+     "output": "results/source_runs/bioclip2_results/bioclip2_oc_upgma_evaluation_v1.json",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": 2082.1
+    },
+    {
+     "row": "DINOv3-7B",
+     "script": "scripts/python/c5_autohier_v10_multiresolution.py",
+     "input": [
+      "DINOv3-7B [CLS] embeddings, 391,374 x 4,096 (Zenodo record)"
+     ],
+     "output": "scripts/python/v10_results/v10_7b_cls_average_K5000_seed*.json",
+     "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+     ],
+     "run_time_seconds": {
+      "42": 18349.794151067734,
+      "123": 22378.741801977158,
+      "456": 22883.633583307266,
+      "789": 24790.962378263474,
+      "2024": 24813.996827602386
+     }
+    }
+   ]
+  }
+ ]
+}

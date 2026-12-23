@@ -1,0 +1,39 @@
+# ============================================================================
+# experiment.yaml - canonical MSDA-UPGMA experiment configuration (RUN config)
+# ============================================================================
+# Single source of truth for the PORTABLE runner (scripts/python/msda_config.py reads
+# this). Values match the paper; tests/test_config.py
+# cross-checks this file against config/manuscript_truth.yaml so the run config and the
+# paper's reported values cannot drift. Centralises what the frozen scripts hardcode;
+# the frozen as-ran scripts are the provenance record; this file does not change them.
+
+seed: 42
+seeds: [42, 123, 456, 789, 2024]
+
+backbone:
+  name: DINOv3-7B            # facebook/dinov3-vit7b16-pretrain-lvd1689m
+  model_tag: "7b"           # the bundle's internal config identifier
+  feature: cls
+  embedding_dim: 4096
+  input_resolution: 512      # 512x512
+
+# MSDA / OC-UPGMA algorithm hyper-parameters - dataset-INDEPENDENT (Alg 1 + Alg 2).
+msda:
+  distance: cosine
+  linkage: average           # UPGMA
+  k_discovery: elbow_on_inertia+ISJ
+  n_sigma: 5
+  smoothing_scales: [1.0, 1.5, 2.0, 3.0, 5.0]
+  consensus_floor: 3
+  L_star: 3                  # discovered cascade depth (a RESULT; not the # of ranks)
+
+# Per-dataset configuration. The Ensemble Fishes set evaluates 4 ranks.
+default_dataset: fishes
+datasets:
+
+  fishes:
+    description: Ensemble Fishes (391,374 images, 2,540 species)
+    levels: [order, family, genus, species]
+    oracle_K: {order: 68, family: 252, genus: 982, species: 2540}
+    k_micro: 5000
+    erank: 2646              # K_species anchor = erank(Z), DINOv3-7B

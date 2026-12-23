@@ -1,0 +1,5 @@
+{
+  "source": "oracle_genus_labels",
+  "n_genera": 982,
+  "path": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/data/ground_truth/ground_truth_genus.npy"
+}

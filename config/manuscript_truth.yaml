@@ -1,0 +1,93 @@
+# ============================================================================
+# manuscript_truth.yaml: reference values from the manuscript (what the tests check)
+# ============================================================================
+# Single home for every reference number the test suite asserts against. Values are
+# transcribed from the manuscript, with the table named in the comments;
+# tests reference these by NAME (via manuscript_truth.py), never as inline literals.
+#
+# Separate from config/experiment.yaml (the RUN config): test_config.py asserts the two
+# AGREE, so the run config cannot silently drift from the paper. Do not edit a value here
+# to make a test pass - a mismatch is a finding.
+
+# Taxonomic ranks are PER DATASET - the Fishes set evaluates 4 ranks. (Distinct from the
+# discovered cascade depth L*=3, which is a result, not the number of ranks.)
+default_dataset: fishes
+levels:
+  fishes: [order, family, genus, species]
+
+# --- dataset / model constants ------------------------------------------------------------
+dataset:
+  n_images_fishes: 391374
+  n_species: 2540
+  n_species_premerge: 2546
+  n_families: 252                # Family_Updated
+  n_families_premerge: 255       # Family_Original
+  n_genera: 982
+  n_orders_betancur: 68          # Betancur-R 2017
+  n_orders_ecof: 62              # ECoF 2026
+  seed_canonical: 42
+  seeds: [42, 123, 456, 789, 2024]
+  erank_fishes: 2646             # erank(Z), DINOv3-7B  (== K_species anchor)
+  erank_over_K_fishes_7b: 1.04
+  cpcc_fishes: 0.840
+  knn1_species_acc_7b: 87.08
+
+backbone:
+  name: DINOv3-7B                # facebook/dinov3-vit7b16-pretrain-lvd1689m
+  model_tag: "7b"               # the bundle's config identifier
+  feature: cls
+  embedding_dim: 4096
+  input_resolution: 512
+
+# --- Tab. 2: oracle K and MSDA-UPGMA results ----------------------------------------------
+oracle_K:
+  order: 68
+  family: 252
+  genus: 982
+  species: 2540
+
+table_2:
+  MSDA_UPGMA_oracle:            # oracle K, 5 seeds
+    NMI: {order: 0.582, family: 0.688, genus: 0.688, species: 0.716}
+    ARI: {order: 0.275, family: 0.423, genus: 0.293, species: 0.212}
+  MSDA_UPGMA_autok:             # K from MSDA, 25 seeds
+    NMI: {order: 0.594, family: 0.685, genus: 0.688, species: 0.716}
+    ARI: {order: 0.323, family: 0.407, genus: 0.287, species: 0.206}
+
+# --- MSDA / OC-UPGMA algorithm specification (Algorithms 1 and 2, Tab. S12 and S15) -------
+algorithm:
+  distance_metric: cosine
+  linkage: average              # UPGMA
+  n_sigma: 5
+  smoothing_scales: [1.0, 1.5, 2.0, 3.0, 5.0]
+  go_threshold_pct: 20.0        # |K_err| GO gate
+  consensus_floor: 3
+  L_star: 3
+  k_micro_fishes: 5000
+
+autok_canonical:                # Tab. 3: medians of the discovered K over the 25 runs
+  K_disc: {order: 65, family: 242, genus: 949, species: 2646}
+  success_rate: 1.0
+
+operating_criterion_1:          # Operating Criterion 1
+  c1: 0.5
+  bracket: [0.39, 1.04]         # erank/K in (0.39, 1.04], across backbones
+
+conjecture_1:                   # conjecture of the supplementary material
+  c1: 0.5
+  c2: 1.5
+
+# --- recursive-MSDA control (recursive_msda_fish_oracle_aggregate_v1.json) ---------------
+recursive:
+  k_hat_total: 6115             # outside gate [1778,3810] -> FAIL
+  nmi: 0.829
+
+# --- assertion tolerances ---------------------------------------------------------------
+tolerances:
+  nmi: 0.0015
+  ari: 0.0015
+  nmi_repro: 0.005            # cross-artifact reproduction (e.g. J1 raw vs Tab. 2)
+  delta: 0.001
+  ratio: 0.001
+  pval: 0.001
+  recursive_nmi: 0.002

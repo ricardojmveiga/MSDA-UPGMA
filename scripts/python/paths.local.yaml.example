@@ -1,0 +1,14 @@
+# Portable reuse path - local data configuration (EXAMPLE).
+#
+# Copy this file to  paths.local.yaml  (which is gitignored) and edit the value,
+# OR simply export the environment variable instead:
+#
+#     export MSDA_DATA_ROOT=/path/to/your/MSDA_data
+#
+# bundle_paths.data_root() resolves $MSDA_DATA_ROOT first, then paths.local.{yaml,yml,json}.
+#
+# `data_root` is the directory under which embeddings/, staircases/ and results/ live.
+# Heavy inputs (DINOv3 embeddings, NMI/INP staircases) are NOT shipped with the bundle;
+# the embeddings are deposited on Zenodo - see README.md.
+
+data_root: /path/to/your/MSDA_data

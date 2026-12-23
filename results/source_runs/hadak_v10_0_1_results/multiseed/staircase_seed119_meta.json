@@ -1,0 +1,17 @@
+{
+  "seed": 119,
+  "K_species": 2646,
+  "rankme": 2645.7212764381447,
+  "n_candidates": 235,
+  "n_valid": 235,
+  "K_range": [
+    5,
+    2645
+  ],
+  "timing": {
+    "stage3_s": 40226.97220039368,
+    "total_s": 41086.56625986099,
+    "total_h": 11.41293507218361
+  },
+  "embeddings": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/00_embeddings/dinov3_7b_ssl_v2.3_512px/cls_embeddings.npy"
+}

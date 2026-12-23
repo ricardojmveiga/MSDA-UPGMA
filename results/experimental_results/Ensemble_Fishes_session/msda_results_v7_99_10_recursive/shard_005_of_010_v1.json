@@ -1,0 +1,902 @@
+{
+  "shard_id": 5,
+  "n_shards": 10,
+  "shard_range": [
+    495,
+    594
+  ],
+  "n_subclusters": 99,
+  "results": [
+    {
+      "subcluster_id": 495,
+      "n_images": 247,
+      "local_erank": 159.86883544921875,
+      "local_K_max": 49,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 496,
+      "n_images": 22,
+      "local_erank": 12.132171630859375,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 497,
+      "n_images": 22,
+      "local_erank": 15.302520751953125,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 498,
+      "n_images": 53,
+      "local_erank": 31.346763610839844,
+      "local_K_max": 10,
+      "local_K_hat": 1,
+      "flag": "UNDER",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 499,
+      "n_images": 24,
+      "local_erank": 14.41377067565918,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 500,
+      "n_images": 37,
+      "local_erank": 20.893558502197266,
+      "local_K_max": 7,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 501,
+      "n_images": 20,
+      "local_erank": 14.429933547973633,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 502,
+      "n_images": 82,
+      "local_erank": 61.565338134765625,
+      "local_K_max": 16,
+      "local_K_hat": 10,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 503,
+      "n_images": 186,
+      "local_erank": 102.4802017211914,
+      "local_K_max": 37,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 504,
+      "n_images": 20,
+      "local_erank": 12.389717102050781,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 505,
+      "n_images": 41,
+      "local_erank": 27.909896850585938,
+      "local_K_max": 8,
+      "local_K_hat": 7,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 506,
+      "n_images": 21,
+      "local_erank": 12.627686500549316,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 507,
+      "n_images": 1002,
+      "local_erank": 560.145751953125,
+      "local_K_max": 50,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 508,
+      "n_images": 2450,
+      "local_erank": 1027.5599365234375,
+      "local_K_max": 50,
+      "local_K_hat": 24,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 509,
+      "n_images": 25,
+      "local_erank": 16.6883544921875,
+      "local_K_max": 5,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 510,
+      "n_images": 145,
+      "local_erank": 83.22453308105469,
+      "local_K_max": 29,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 511,
+      "n_images": 189,
+      "local_erank": 122.04467010498047,
+      "local_K_max": 37,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 512,
+      "n_images": 26,
+      "local_erank": 18.08005142211914,
+      "local_K_max": 5,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 513,
+      "n_images": 46,
+      "local_erank": 21.66876220703125,
+      "local_K_max": 9,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 514,
+      "n_images": 12877,
+      "local_erank": 2209.708740234375,
+      "local_K_max": 50,
+      "local_K_hat": 24,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 515,
+      "n_images": 39,
+      "local_erank": 20.710308074951172,
+      "local_K_max": 7,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 516,
+      "n_images": 57,
+      "local_erank": 29.873104095458984,
+      "local_K_max": 11,
+      "local_K_hat": 9,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 517,
+      "n_images": 228,
+      "local_erank": 145.0552520751953,
+      "local_K_max": 45,
+      "local_K_hat": 11,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 518,
+      "n_images": 37,
+      "local_erank": 20.22553062438965,
+      "local_K_max": 7,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 519,
+      "n_images": 64,
+      "local_erank": 39.33213806152344,
+      "local_K_max": 12,
+      "local_K_hat": 11,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 520,
+      "n_images": 35,
+      "local_erank": 21.71923828125,
+      "local_K_max": 7,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 521,
+      "n_images": 74,
+      "local_erank": 39.718387603759766,
+      "local_K_max": 14,
+      "local_K_hat": 9,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 522,
+      "n_images": 31,
+      "local_erank": 16.99609375,
+      "local_K_max": 6,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 523,
+      "n_images": 39,
+      "local_erank": 24.176387786865234,
+      "local_K_max": 7,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 524,
+      "n_images": 72,
+      "local_erank": 48.67688751220703,
+      "local_K_max": 14,
+      "local_K_hat": 12,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 525,
+      "n_images": 26,
+      "local_erank": 16.055761337280273,
+      "local_K_max": 5,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 526,
+      "n_images": 42,
+      "local_erank": 27.769004821777344,
+      "local_K_max": 8,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 527,
+      "n_images": 34,
+      "local_erank": 24.542964935302734,
+      "local_K_max": 6,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 528,
+      "n_images": 51,
+      "local_erank": 30.989831924438477,
+      "local_K_max": 10,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 529,
+      "n_images": 30,
+      "local_erank": 17.74162483215332,
+      "local_K_max": 6,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 530,
+      "n_images": 33,
+      "local_erank": 21.19057846069336,
+      "local_K_max": 6,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 531,
+      "n_images": 39,
+      "local_erank": 27.52347755432129,
+      "local_K_max": 7,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 532,
+      "n_images": 25626,
+      "local_erank": 2542.308837890625,
+      "local_K_max": 50,
+      "local_K_hat": 24,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 533,
+      "n_images": 406,
+      "local_erank": 228.62171936035156,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 534,
+      "n_images": 60,
+      "local_erank": 35.91328811645508,
+      "local_K_max": 12,
+      "local_K_hat": 11,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 535,
+      "n_images": 38,
+      "local_erank": 25.91509437561035,
+      "local_K_max": 7,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 536,
+      "n_images": 228,
+      "local_erank": 141.6796417236328,
+      "local_K_max": 45,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 537,
+      "n_images": 33,
+      "local_erank": 22.526979446411133,
+      "local_K_max": 6,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 538,
+      "n_images": 367,
+      "local_erank": 205.20193481445312,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 539,
+      "n_images": 105,
+      "local_erank": 61.416656494140625,
+      "local_K_max": 21,
+      "local_K_hat": 16,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 540,
+      "n_images": 26,
+      "local_erank": 17.17424774169922,
+      "local_K_max": 5,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 541,
+      "n_images": 1034,
+      "local_erank": 630.1375122070312,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 542,
+      "n_images": 151,
+      "local_erank": 102.0754623413086,
+      "local_K_max": 30,
+      "local_K_hat": 7,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 543,
+      "n_images": 59,
+      "local_erank": 34.03179931640625,
+      "local_K_max": 11,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 544,
+      "n_images": 53,
+      "local_erank": 27.401296615600586,
+      "local_K_max": 10,
+      "local_K_hat": 9,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 545,
+      "n_images": 33,
+      "local_erank": 13.07366943359375,
+      "local_K_max": 6,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 546,
+      "n_images": 249,
+      "local_erank": 159.99612426757812,
+      "local_K_max": 49,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 547,
+      "n_images": 184,
+      "local_erank": 85.05088806152344,
+      "local_K_max": 36,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 548,
+      "n_images": 189,
+      "local_erank": 93.76631927490234,
+      "local_K_max": 37,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 549,
+      "n_images": 316,
+      "local_erank": 183.4532470703125,
+      "local_K_max": 50,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 550,
+      "n_images": 142,
+      "local_erank": 87.59358215332031,
+      "local_K_max": 28,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 551,
+      "n_images": 49,
+      "local_erank": 24.24590301513672,
+      "local_K_max": 9,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 552,
+      "n_images": 299,
+      "local_erank": 133.8656005859375,
+      "local_K_max": 50,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 553,
+      "n_images": 1601,
+      "local_erank": 790.478515625,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 554,
+      "n_images": 51,
+      "local_erank": 27.918306350708008,
+      "local_K_max": 10,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 555,
+      "n_images": 21,
+      "local_erank": 10.13692569732666,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 556,
+      "n_images": 82,
+      "local_erank": 41.64624786376953,
+      "local_K_max": 16,
+      "local_K_hat": 13,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 557,
+      "n_images": 566,
+      "local_erank": 274.2300720214844,
+      "local_K_max": 50,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 558,
+      "n_images": 373,
+      "local_erank": 211.79188537597656,
+      "local_K_max": 50,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 559,
+      "n_images": 53,
+      "local_erank": 36.451568603515625,
+      "local_K_max": 10,
+      "local_K_hat": 9,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 560,
+      "n_images": 36,
+      "local_erank": 16.44997215270996,
+      "local_K_max": 7,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 561,
+      "n_images": 170,
+      "local_erank": 106.0279769897461,
+      "local_K_max": 34,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 562,
+      "n_images": 659,
+      "local_erank": 386.6741943359375,
+      "local_K_max": 50,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 563,
+      "n_images": 326,
+      "local_erank": 200.2928924560547,
+      "local_K_max": 50,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 564,
+      "n_images": 23,
+      "local_erank": 15.707056999206543,
+      "local_K_max": 4,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 565,
+      "n_images": 147,
+      "local_erank": 75.66544342041016,
+      "local_K_max": 29,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 566,
+      "n_images": 62,
+      "local_erank": 29.92063331604004,
+      "local_K_max": 12,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 567,
+      "n_images": 384,
+      "local_erank": 195.7703399658203,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 568,
+      "n_images": 437,
+      "local_erank": 212.775390625,
+      "local_K_max": 50,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 569,
+      "n_images": 52,
+      "local_erank": 25.725421905517578,
+      "local_K_max": 10,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 570,
+      "n_images": 52,
+      "local_erank": 35.7068977355957,
+      "local_K_max": 10,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 571,
+      "n_images": 89,
+      "local_erank": 45.80827331542969,
+      "local_K_max": 17,
+      "local_K_hat": 10,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 572,
+      "n_images": 143,
+      "local_erank": 89.27752685546875,
+      "local_K_max": 28,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 573,
+      "n_images": 518,
+      "local_erank": 285.45806884765625,
+      "local_K_max": 50,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 574,
+      "n_images": 378,
+      "local_erank": 232.59393310546875,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 575,
+      "n_images": 636,
+      "local_erank": 374.72528076171875,
+      "local_K_max": 50,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 576,
+      "n_images": 196,
+      "local_erank": 126.80088806152344,
+      "local_K_max": 39,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 577,
+      "n_images": 170,
+      "local_erank": 115.76166534423828,
+      "local_K_max": 34,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 578,
+      "n_images": 6156,
+      "local_erank": 2137.0283203125,
+      "local_K_max": 50,
+      "local_K_hat": 24,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 579,
+      "n_images": 528,
+      "local_erank": 340.8426513671875,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 580,
+      "n_images": 63,
+      "local_erank": 33.88770294189453,
+      "local_K_max": 12,
+      "local_K_hat": 7,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 581,
+      "n_images": 3521,
+      "local_erank": 1222.11865234375,
+      "local_K_max": 50,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 582,
+      "n_images": 55,
+      "local_erank": 35.16917419433594,
+      "local_K_max": 11,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 583,
+      "n_images": 45,
+      "local_erank": 23.258119583129883,
+      "local_K_max": 9,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 584,
+      "n_images": 81,
+      "local_erank": 43.06108856201172,
+      "local_K_max": 16,
+      "local_K_hat": 11,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 585,
+      "n_images": 50,
+      "local_erank": 24.718204498291016,
+      "local_K_max": 10,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 586,
+      "n_images": 33,
+      "local_erank": 16.932628631591797,
+      "local_K_max": 6,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 587,
+      "n_images": 330,
+      "local_erank": 166.65673828125,
+      "local_K_max": 50,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 588,
+      "n_images": 112,
+      "local_erank": 60.17738723754883,
+      "local_K_max": 22,
+      "local_K_hat": 4,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 589,
+      "n_images": 2422,
+      "local_erank": 1136.51171875,
+      "local_K_max": 50,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 590,
+      "n_images": 37,
+      "local_erank": 23.419301986694336,
+      "local_K_max": 7,
+      "local_K_hat": 6,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 591,
+      "n_images": 47,
+      "local_erank": 26.044700622558594,
+      "local_K_max": 9,
+      "local_K_hat": 8,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 592,
+      "n_images": 54,
+      "local_erank": 36.45511245727539,
+      "local_K_max": 10,
+      "local_K_hat": 5,
+      "flag": "OK",
+      "skip_reason": null
+    },
+    {
+      "subcluster_id": 593,
+      "n_images": 31,
+      "local_erank": 17.25220489501953,
+      "local_K_max": 6,
+      "local_K_hat": 1,
+      "flag": "OK",
+      "skip_reason": null
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "script": "erank_canonical_rankme_audit_v1.py",
+    "purpose": "Report ALL four erank formula variants under identical (L2-normalized, 50K seed=42) conditions.",
+    "formula_definitions": {
+      "A_linear_no_center": "erank(Z) = exp(H(p)), p_i=\u03c3_i/\u03a3\u03c3_j, no centering  [canonical RankMe, Garrido 2023]",
+      "B_linear_centered": "erank(Z) = exp(H(p)), p_i=\u03c3_i/\u03a3\u03c3_j, centered before SVD  [main text]",
+      "C_squared_no_center": "erank(Z) = exp(H(q)), q_i=\u03c3_i\u00b2/\u03a3\u03c3_j\u00b2, no centering  [Roy & Vetterli 2007]",
+      "D_squared_centered": "erank(Z) = exp(H(q)), q_i=\u03c3_i\u00b2/\u03a3\u03c3_j\u00b2, centered before SVD  [SpecRC / Nystr\u00f6m v1 baseline]"
+    },
+    "subsample_n": 50000,
+    "seed": 42,
+    "l2_normalized_before_svd": true,
+    "total_time_s": 666.5,
+    "references": [
+      "Garrido, Assran, Ballas, Bardes, Najman, LeCun (2023). RankMe: Assessing the downstream performance of pretrained self-supervised representations by their rank. ICML.",
+      "Roy, Vetterli (2007). The effective rank: a measure of effective dimensionality. EUSIPCO."
+    ]
+  },
+  "fish": {
+    "dataset": "fish",
+    "cls_path": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/00_embeddings/dinov3_7b_ssl_v2.3_512px/cls_embeddings.npy",
+    "n_total": 391374,
+    "n_samples": 50000,
+    "d_input": 4096,
+    "seed": 42,
+    "sigma_max_uncentered": 86.49837106716843,
+    "sigma_max_centered": 51.53678801952281,
+    "erank": {
+      "A_linear_no_center": 2593.313904298146,
+      "B_linear_centered": 2645.72127635831,
+      "C_squared_no_center": 220.9486991875747,
+      "D_squared_centered": 319.87039549585194
+    }
+  },
+  "reference_values_resolved": {
+    "fish": {
+      "manuscript_erank_2646": {
+        "formula": "B_linear_centered",
+        "source": "hadak_v10_3_pure_score_staircase.py \u2192 compute_rankme()",
+        "context": "RANKME_SPECIES constant in msda_v10_data_driven.py"
+      },
+      "twonn_baseline_320.97": {
+        "formula": "D_squared_centered",
+        "source": "compute_erank() of an earlier script (not included)"
+      },
+      "specrc_sanity_318.4": {
+        "formula": "D_squared_centered",
+        "source": "SpecRC validation step 1"
+      }
+    }
+  }
+}

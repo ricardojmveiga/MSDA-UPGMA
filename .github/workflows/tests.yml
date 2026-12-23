@@ -1,0 +1,38 @@
+# Cross-platform CI for the MSDA-UPGMA public code bundle (standalone-repo version).
+# Proves the suite runs on Linux + macOS + Windows, across Python 3.11-3.13, on CPU/MPS/CUDA.
+# The regression suite needs only the shipped in-bundle artifacts (v10_results JSONs, metadata,
+# synthetic inputs) - NOT the heavy DINOv3 embeddings - so it runs fully in CI.
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: ${{ matrix.os }} · py${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - name: Enable git long paths on Windows (260-char MAX_PATH)
+        if: runner.os == 'Windows'
+        run: git config --system core.longpaths true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install numpy scipy scikit-learn KDEpy pyyaml pytest
+      - name: Install torch (optional — device tests skip if a wheel is unavailable)
+        continue-on-error: true
+        run: python -m pip install torch
+      - name: Show detected device
+        continue-on-error: true
+        run: python -c "import sys, importlib.util as u; sys.path.insert(0,'scripts/python'); import device_utils as d; print(d.device_report() if u.find_spec('torch') else 'torch not installed')"
+      - name: Run test suite
+        run: python -m pytest tests -q -p no:cacheprovider

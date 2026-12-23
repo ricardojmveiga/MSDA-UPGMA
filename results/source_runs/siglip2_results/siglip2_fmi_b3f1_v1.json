@@ -1,0 +1,358 @@
+{
+  "experiment": "SigLIP-2 SO400M \u2014 FMI and B3-F1 at Oracle K",
+  "purpose": "Backbone comparison \u2014 FMI and B3-F1 for Tab. S19",
+  "backbone": "google/siglip-2-so400m-patch16-512",
+  "embedding_dim": 1152,
+  "input_resolution": 512,
+  "n_samples": 391374,
+  "oracle_k": {
+    "order": 68,
+    "family": 252,
+    "genus": 982,
+    "species": 2540
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2024
+  ],
+  "kmeans_config": {
+    "batch_size": 10000,
+    "max_iter": 300,
+    "n_init": 3
+  },
+  "taxonomy_source": "Betancur-R 2017 / Family_Updated dual taxonomy",
+  "embeddings_path": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/00_embeddings/siglip2_so400m/cls_embeddings.npy",
+  "metrics": [
+    "NMI (arithmetic)",
+    "ARI",
+    "FMI",
+    "B3-F1"
+  ],
+  "b3_definition": "Per-sample: P_i = |cluster(i) & class(i)| / |cluster(i)|, R_i = |class(i) & cluster(i)| / |class(i)|, B3-F1 = 2*mean(P_i)*mean(R_i) / (mean(P_i)+mean(R_i))",
+  "total_runtime_s": 6949.31,
+  "summary": {
+    "order": {
+      "nmi_mean": 0.3683,
+      "nmi_std": 0.0075,
+      "ari_mean": 0.0987,
+      "ari_std": 0.0041,
+      "fmi_mean": 0.165,
+      "fmi_std": 0.0052,
+      "b3f1_mean": 0.1832,
+      "b3f1_std": 0.0092,
+      "b3p_mean": 0.3638,
+      "b3r_mean": 0.1225
+    },
+    "family": {
+      "nmi_mean": 0.4563,
+      "nmi_std": 0.0023,
+      "ari_mean": 0.0592,
+      "ari_std": 0.0017,
+      "fmi_mean": 0.1279,
+      "fmi_std": 0.0024,
+      "b3f1_mean": 0.152,
+      "b3f1_std": 0.0015,
+      "b3p_mean": 0.4392,
+      "b3r_mean": 0.0919
+    },
+    "genus": {
+      "nmi_mean": 0.5284,
+      "nmi_std": 0.0009,
+      "ari_mean": 0.0485,
+      "ari_std": 0.0006,
+      "fmi_mean": 0.0981,
+      "fmi_std": 0.0007,
+      "b3f1_mean": 0.1308,
+      "b3f1_std": 0.0011,
+      "b3p_mean": 0.3336,
+      "b3r_mean": 0.0813
+    },
+    "species": {
+      "nmi_mean": 0.5811,
+      "nmi_std": 0.0009,
+      "ari_mean": 0.0345,
+      "ari_std": 0.0004,
+      "fmi_mean": 0.0759,
+      "fmi_std": 0.0005,
+      "b3f1_mean": 0.1234,
+      "b3f1_std": 0.001,
+      "b3p_mean": 0.2993,
+      "b3r_mean": 0.0777
+    }
+  },
+  "seed_results": [
+    {
+      "seed": 42,
+      "levels": {
+        "order": {
+          "oracle_k": 68,
+          "nmi": 0.37538709987953806,
+          "ari": 0.10399545335002881,
+          "fmi": 0.1724064841011726,
+          "b3_precision": 0.375749,
+          "b3_recall": 0.129493,
+          "b3_f1": 0.192609,
+          "inertia": 70214.0078125,
+          "unique_clusters": 68,
+          "km_time_s": 16.12
+        },
+        "family": {
+          "oracle_k": 252,
+          "nmi": 0.4536186433433301,
+          "ari": 0.058717574779768605,
+          "fmi": 0.1266561877199599,
+          "b3_precision": 0.434597,
+          "b3_recall": 0.093205,
+          "b3_f1": 0.153491,
+          "inertia": 58398.34765625,
+          "unique_clusters": 252,
+          "km_time_s": 50.61
+        },
+        "genus": {
+          "oracle_k": 982,
+          "nmi": 0.5277561372645755,
+          "ari": 0.04823005797440321,
+          "fmi": 0.09798104588536508,
+          "b3_precision": 0.334792,
+          "b3_recall": 0.080423,
+          "b3_f1": 0.129691,
+          "inertia": 48478.07421875,
+          "unique_clusters": 982,
+          "km_time_s": 209.54
+        },
+        "species": {
+          "oracle_k": 2540,
+          "nmi": 0.5803741017921618,
+          "ari": 0.03516082497552204,
+          "fmi": 0.0766280618285326,
+          "b3_precision": 0.297522,
+          "b3_recall": 0.077969,
+          "b3_f1": 0.123558,
+          "inertia": 43064.58984375,
+          "unique_clusters": 2540,
+          "km_time_s": 675.04
+        }
+      },
+      "total_time_s": 953.26
+    },
+    {
+      "seed": 123,
+      "levels": {
+        "order": {
+          "oracle_k": 68,
+          "nmi": 0.3690468250929621,
+          "ari": 0.10286329183499772,
+          "fmi": 0.16949543914942336,
+          "b3_precision": 0.362828,
+          "b3_recall": 0.125204,
+          "b3_f1": 0.186167,
+          "inertia": 70173.4765625,
+          "unique_clusters": 68,
+          "km_time_s": 15.19
+        },
+        "family": {
+          "oracle_k": 252,
+          "nmi": 0.4580854773832724,
+          "ari": 0.060451861986327494,
+          "fmi": 0.12922118574880426,
+          "b3_precision": 0.438132,
+          "b3_recall": 0.091805,
+          "b3_f1": 0.151801,
+          "inertia": 58213.23828125,
+          "unique_clusters": 252,
+          "km_time_s": 42.24
+        },
+        "genus": {
+          "oracle_k": 982,
+          "nmi": 0.5274588302885458,
+          "ari": 0.048372770913251484,
+          "fmi": 0.09739225764208301,
+          "b3_precision": 0.330373,
+          "b3_recall": 0.080423,
+          "b3_f1": 0.129356,
+          "inertia": 48540.48046875,
+          "unique_clusters": 982,
+          "km_time_s": 184.61
+        },
+        "species": {
+          "oracle_k": 2540,
+          "nmi": 0.5818026538782707,
+          "ari": 0.03445369922095731,
+          "fmi": 0.07576627414562197,
+          "b3_precision": 0.300706,
+          "b3_recall": 0.079131,
+          "b3_f1": 0.125292,
+          "inertia": 43034.51171875,
+          "unique_clusters": 2540,
+          "km_time_s": 486.87
+        }
+      },
+      "total_time_s": 731.14
+    },
+    {
+      "seed": 456,
+      "levels": {
+        "order": {
+          "oracle_k": 68,
+          "nmi": 0.3644825434686041,
+          "ari": 0.09607908199453671,
+          "fmi": 0.16150911914500812,
+          "b3_precision": 0.355753,
+          "b3_recall": 0.119755,
+          "b3_f1": 0.179191,
+          "inertia": 70396.484375,
+          "unique_clusters": 68,
+          "km_time_s": 13.11
+        },
+        "family": {
+          "oracle_k": 252,
+          "nmi": 0.45340017918779046,
+          "ari": 0.06171931782115758,
+          "fmi": 0.13189282685009251,
+          "b3_precision": 0.434053,
+          "b3_recall": 0.090547,
+          "b3_f1": 0.149837,
+          "inertia": 58495.03515625,
+          "unique_clusters": 252,
+          "km_time_s": 41.24
+        },
+        "genus": {
+          "oracle_k": 982,
+          "nmi": 0.5286395700734523,
+          "ari": 0.04888876243699233,
+          "fmi": 0.09807179017804418,
+          "b3_precision": 0.333474,
+          "b3_recall": 0.081911,
+          "b3_f1": 0.131518,
+          "inertia": 48540.8671875,
+          "unique_clusters": 982,
+          "km_time_s": 413.65
+        },
+        "species": {
+          "oracle_k": 2540,
+          "nmi": 0.581439478068125,
+          "ari": 0.03450512649771534,
+          "fmi": 0.07623518635822865,
+          "b3_precision": 0.300193,
+          "b3_recall": 0.076767,
+          "b3_f1": 0.122267,
+          "inertia": 42896.703125,
+          "unique_clusters": 2540,
+          "km_time_s": 537.8
+        }
+      },
+      "total_time_s": 1008.27
+    },
+    {
+      "seed": 789,
+      "levels": {
+        "order": {
+          "oracle_k": 68,
+          "nmi": 0.376567723570277,
+          "ari": 0.09709540988040447,
+          "fmi": 0.16316753159886482,
+          "b3_precision": 0.371857,
+          "b3_recall": 0.128251,
+          "b3_f1": 0.190723,
+          "inertia": 70074.546875,
+          "unique_clusters": 68,
+          "km_time_s": 14.08
+        },
+        "family": {
+          "oracle_k": 252,
+          "nmi": 0.45797590604329197,
+          "ari": 0.057120963829303165,
+          "fmi": 0.12493202737398011,
+          "b3_precision": 0.445263,
+          "b3_recall": 0.090917,
+          "b3_f1": 0.151001,
+          "inertia": 58350.203125,
+          "unique_clusters": 252,
+          "km_time_s": 42.99
+        },
+        "genus": {
+          "oracle_k": 982,
+          "nmi": 0.5300852906664371,
+          "ari": 0.0494393009731569,
+          "fmi": 0.0994322822375315,
+          "b3_precision": 0.33543,
+          "b3_recall": 0.081628,
+          "b3_f1": 0.131304,
+          "inertia": 48546.58984375,
+          "unique_clusters": 982,
+          "km_time_s": 394.48
+        },
+        "species": {
+          "oracle_k": 2540,
+          "nmi": 0.5819075347438346,
+          "ari": 0.03420688203940898,
+          "fmi": 0.07556228192867256,
+          "b3_precision": 0.300044,
+          "b3_recall": 0.077312,
+          "b3_f1": 0.122945,
+          "inertia": 42890.62109375,
+          "unique_clusters": 2540,
+          "km_time_s": 523.96
+        }
+      },
+      "total_time_s": 977.88
+    },
+    {
+      "seed": 2024,
+      "levels": {
+        "order": {
+          "oracle_k": 68,
+          "nmi": 0.35618228850590467,
+          "ari": 0.09332401405289742,
+          "fmi": 0.15847267399097814,
+          "b3_precision": 0.352759,
+          "b3_recall": 0.109654,
+          "b3_f1": 0.167302,
+          "inertia": 70515.9921875,
+          "unique_clusters": 68,
+          "km_time_s": 14.31
+        },
+        "family": {
+          "oracle_k": 252,
+          "nmi": 0.4583079238505841,
+          "ari": 0.05805285481816867,
+          "fmi": 0.12691069951627637,
+          "b3_precision": 0.443832,
+          "b3_recall": 0.093075,
+          "b3_f1": 0.153881,
+          "inertia": 58039.19140625,
+          "unique_clusters": 252,
+          "km_time_s": 67.18
+        },
+        "genus": {
+          "oracle_k": 982,
+          "nmi": 0.5278475318800925,
+          "ari": 0.04778904292161654,
+          "fmi": 0.09779246919721919,
+          "b3_precision": 0.333958,
+          "b3_recall": 0.082331,
+          "b3_f1": 0.132096,
+          "inertia": 48379.48046875,
+          "unique_clusters": 982,
+          "km_time_s": 569.79
+        },
+        "species": {
+          "oracle_k": 2540,
+          "nmi": 0.5797268724753196,
+          "ari": 0.03413554612829833,
+          "fmi": 0.07517036114233011,
+          "b3_precision": 0.298084,
+          "b3_recall": 0.077308,
+          "b3_f1": 0.122775,
+          "inertia": 42979.1015625,
+          "unique_clusters": 2540,
+          "km_time_s": 2610.48
+        }
+      },
+      "total_time_s": 3278.5
+    }
+  ]
+}

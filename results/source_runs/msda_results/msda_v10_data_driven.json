@@ -1,0 +1,2283 @@
+{
+  "method": "MSDA_v10_data_driven",
+  "description": "v10: Elbow L (no floor) + ISJ n_sigma=5 bandwidth (no alpha)",
+  "n_staircases": 25,
+  "oracle_K": {
+    "order": 68,
+    "family": 252,
+    "genus": 982,
+    "species": 2540
+  },
+  "v10_changes": {
+    "P1_L_selection": {
+      "v9": "coverage_efficiency with L>=3 floor",
+      "v10": "elbow method on K-means inertia (no floor)",
+      "result": "25/25 seeds \u2192 L=3 (robust for L_max=6,8,10,12)"
+    },
+    "P3_bandwidth": {
+      "v9": "m = exp(alpha * mean_spacing), alpha=2/3",
+      "v10": "m = exp(n_sigma * h_ISJ), n_sigma=5",
+      "result": "25/25 GO, genus median 5.3% vs 6.8%"
+    },
+    "P4_scales": {
+      "tested": "ISJ-derived scales [1.9, 3.8, 7.6, 15.1, 30.2]",
+      "result": "FAILED (0/25 GO \u2014 oversmoothing), kept v9 scales"
+    },
+    "P2_K_species": {
+      "tested": "50+ alternatives including FINCH, K*-Means, Prediction Strength",
+      "result": "ALL FAILED cross-dataset, erank retained with regime diagnostic"
+    }
+  },
+  "v9_results": {
+    "go_rate": "25/25",
+    "results": [
+      {
+        "seed": 42,
+        "version": "v9",
+        "discovered": {
+          "order": 70,
+          "family": 257,
+          "genus": 1049,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 1.98,
+          "genus": 6.82,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6224,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          55,
+          225,
+          989
+        ]
+      },
+      {
+        "seed": 123,
+        "version": "v9",
+        "discovered": {
+          "order": 64,
+          "family": 227,
+          "genus": 848,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 9.92,
+          "genus": 13.65,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6883,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          47,
+          202,
+          918
+        ]
+      },
+      {
+        "seed": 456,
+        "version": "v9",
+        "discovered": {
+          "order": 65,
+          "family": 244,
+          "genus": 928,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 3.17,
+          "genus": 5.5,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.7693,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          48,
+          212,
+          1010
+        ]
+      },
+      {
+        "seed": 789,
+        "version": "v9",
+        "discovered": {
+          "order": 72,
+          "family": 245,
+          "genus": 897,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 2.78,
+          "genus": 8.66,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6624,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          48,
+          192,
+          904
+        ]
+      },
+      {
+        "seed": 2024,
+        "version": "v9",
+        "discovered": {
+          "order": 69,
+          "family": 226,
+          "genus": 853,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 10.32,
+          "genus": 13.14,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6249,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          52,
+          239,
+          947
+        ]
+      },
+      {
+        "seed": 100,
+        "version": "v9",
+        "discovered": {
+          "order": 66,
+          "family": 247,
+          "genus": 930,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 1.98,
+          "genus": 5.3,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6925,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          50,
+          210,
+          976
+        ]
+      },
+      {
+        "seed": 101,
+        "version": "v9",
+        "discovered": {
+          "order": 66,
+          "family": 251,
+          "genus": 996,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 0.4,
+          "genus": 1.43,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6345,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          50,
+          205,
+          914
+        ]
+      },
+      {
+        "seed": 102,
+        "version": "v9",
+        "discovered": {
+          "order": 75,
+          "family": 274,
+          "genus": 990,
+          "species": 2646
+        },
+        "errors": {
+          "order": 10.29,
+          "family": 8.73,
+          "genus": 0.81,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6238,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          55,
+          232,
+          989
+        ]
+      },
+      {
+        "seed": 103,
+        "version": "v9",
+        "discovered": {
+          "order": 65,
+          "family": 242,
+          "genus": 935,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 3.97,
+          "genus": 4.79,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6881,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          50,
+          221,
+          973
+        ]
+      },
+      {
+        "seed": 104,
+        "version": "v9",
+        "discovered": {
+          "order": 63,
+          "family": 234,
+          "genus": 890,
+          "species": 2646
+        },
+        "errors": {
+          "order": 7.35,
+          "family": 7.14,
+          "genus": 9.37,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.7195,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          45,
+          195,
+          913
+        ]
+      },
+      {
+        "seed": 105,
+        "version": "v9",
+        "discovered": {
+          "order": 66,
+          "family": 237,
+          "genus": 945,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 5.95,
+          "genus": 3.77,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.62,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          53,
+          233,
+          959
+        ]
+      },
+      {
+        "seed": 106,
+        "version": "v9",
+        "discovered": {
+          "order": 79,
+          "family": 267,
+          "genus": 978,
+          "species": 2646
+        },
+        "errors": {
+          "order": 16.18,
+          "family": 5.95,
+          "genus": 0.41,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6284,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          55,
+          243,
+          1007
+        ]
+      },
+      {
+        "seed": 107,
+        "version": "v9",
+        "discovered": {
+          "order": 67,
+          "family": 250,
+          "genus": 930,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 0.79,
+          "genus": 5.3,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.7432,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          45,
+          199,
+          931
+        ]
+      },
+      {
+        "seed": 108,
+        "version": "v9",
+        "discovered": {
+          "order": 73,
+          "family": 286,
+          "genus": 1065,
+          "species": 2646
+        },
+        "errors": {
+          "order": 7.35,
+          "family": 13.49,
+          "genus": 8.45,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6134,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          58,
+          248,
+          1041
+        ]
+      },
+      {
+        "seed": 109,
+        "version": "v9",
+        "discovered": {
+          "order": 67,
+          "family": 236,
+          "genus": 901,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 6.35,
+          "genus": 8.25,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.7181,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          46,
+          203,
+          914
+        ]
+      },
+      {
+        "seed": 110,
+        "version": "v9",
+        "discovered": {
+          "order": 64,
+          "family": 227,
+          "genus": 843,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 9.92,
+          "genus": 14.15,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.5948,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          51,
+          203,
+          897
+        ]
+      },
+      {
+        "seed": 111,
+        "version": "v9",
+        "discovered": {
+          "order": 66,
+          "family": 253,
+          "genus": 990,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 0.4,
+          "genus": 0.81,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6958,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          46,
+          190,
+          898
+        ]
+      },
+      {
+        "seed": 112,
+        "version": "v9",
+        "discovered": {
+          "order": 69,
+          "family": 241,
+          "genus": 836,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 4.37,
+          "genus": 14.87,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6338,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          50,
+          211,
+          919
+        ]
+      },
+      {
+        "seed": 113,
+        "version": "v9",
+        "discovered": {
+          "order": 71,
+          "family": 258,
+          "genus": 999,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 2.38,
+          "genus": 1.73,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6382,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          51,
+          231,
+          937
+        ]
+      },
+      {
+        "seed": 114,
+        "version": "v9",
+        "discovered": {
+          "order": 69,
+          "family": 248,
+          "genus": 915,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 1.59,
+          "genus": 6.82,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.7075,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          49,
+          212,
+          973
+        ]
+      },
+      {
+        "seed": 115,
+        "version": "v9",
+        "discovered": {
+          "order": 63,
+          "family": 237,
+          "genus": 862,
+          "species": 2646
+        },
+        "errors": {
+          "order": 7.35,
+          "family": 5.95,
+          "genus": 12.22,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.7361,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          41,
+          174,
+          847
+        ]
+      },
+      {
+        "seed": 116,
+        "version": "v9",
+        "discovered": {
+          "order": 62,
+          "family": 223,
+          "genus": 844,
+          "species": 2646
+        },
+        "errors": {
+          "order": 8.82,
+          "family": 11.51,
+          "genus": 14.05,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.776,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          40,
+          174,
+          856
+        ]
+      },
+      {
+        "seed": 117,
+        "version": "v9",
+        "discovered": {
+          "order": 64,
+          "family": 241,
+          "genus": 903,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 4.37,
+          "genus": 8.04,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.7196,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          42,
+          172,
+          841
+        ]
+      },
+      {
+        "seed": 118,
+        "version": "v9",
+        "discovered": {
+          "order": 65,
+          "family": 248,
+          "genus": 993,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 1.59,
+          "genus": 1.12,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6687,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          50,
+          201,
+          944
+        ]
+      },
+      {
+        "seed": 119,
+        "version": "v9",
+        "discovered": {
+          "order": 67,
+          "family": 225,
+          "genus": 874,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 10.71,
+          "genus": 11.0,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "coverage_efficiency_v3.1",
+        "m_adaptive": 2.6073,
+        "m_method": "alpha_2/3",
+        "centers_K": [
+          50,
+          197,
+          895
+        ]
+      }
+    ]
+  },
+  "v10_results": {
+    "go_rate": "25/25",
+    "results": [
+      {
+        "seed": 42,
+        "version": "v10",
+        "discovered": {
+          "order": 67,
+          "family": 242,
+          "genus": 1050,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 3.97,
+          "genus": 6.92,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.3164,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.168004,
+        "n_sigma": 5,
+        "centers_K": [
+          55,
+          225,
+          989
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 79.7286,
+            "3": 42.3134,
+            "4": 24.748,
+            "5": 15.6198,
+            "6": 10.4932,
+            "7": 7.3104,
+            "8": 5.7737
+          },
+          "d2_values": {
+            "3": 19.849798,
+            "4": 8.437129,
+            "5": 4.001639,
+            "6": 1.943807,
+            "7": 1.646084
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.168004,
+          "n_sigma": 5,
+          "m_v10": 2.3164,
+          "n_inflections": 171,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        }
+      },
+      {
+        "seed": 123,
+        "version": "v10",
+        "discovered": {
+          "order": 64,
+          "family": 247,
+          "genus": 913,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 1.98,
+          "genus": 7.03,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.3559,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.171387,
+        "n_sigma": 5,
+        "centers_K": [
+          47,
+          202,
+          918
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 93.4619,
+            "3": 44.5678,
+            "4": 26.5696,
+            "5": 15.3034,
+            "6": 11.1435,
+            "7": 8.1661,
+            "8": 6.0487
+          },
+          "d2_values": {
+            "3": 30.895933,
+            "4": 6.732068,
+            "5": 7.106185,
+            "6": 1.182571,
+            "7": 0.859996
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.171387,
+          "n_sigma": 5,
+          "m_v10": 2.3559,
+          "n_inflections": 181,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        }
+      },
+      {
+        "seed": 456,
+        "version": "v10",
+        "discovered": {
+          "order": 63,
+          "family": 246,
+          "genus": 949,
+          "species": 2646
+        },
+        "errors": {
+          "order": 7.35,
+          "family": 2.38,
+          "genus": 3.36,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.5401,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.18644,
+        "n_sigma": 5,
+        "centers_K": [
+          48,
+          212,
+          1010
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 87.2795,
+            "3": 43.101,
+            "4": 25.132,
+            "5": 15.8758,
+            "6": 10.2464,
+            "7": 7.3367,
+            "8": 5.744
+          },
+          "d2_values": {
+            "3": 26.209574,
+            "4": 8.712744,
+            "5": 3.626787,
+            "6": 2.719763,
+            "7": 1.316953
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.18644,
+          "n_sigma": 5,
+          "m_v10": 2.5401,
+          "n_inflections": 167,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        }
+      },
+      {
+        "seed": 789,
+        "version": "v10",
+        "discovered": {
+          "order": 70,
+          "family": 228,
+          "genus": 893,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 9.52,
+          "genus": 9.06,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4293,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.177518,
+        "n_sigma": 5,
+        "centers_K": [
+          48,
+          192,
+          904
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 87.4214,
+            "3": 42.8807,
+            "4": 26.8902,
+            "5": 14.3263,
+            "6": 9.7881,
+            "7": 7.7741,
+            "8": 5.6543
+          },
+          "d2_values": {
+            "3": 28.550235,
+            "4": 3.426483,
+            "5": 8.025783,
+            "6": 2.524225,
+            "7": -0.105884
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.177518,
+          "n_sigma": 5,
+          "m_v10": 2.4293,
+          "n_inflections": 178,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        }
+      },
+      {
+        "seed": 2024,
+        "version": "v10",
+        "discovered": {
+          "order": 66,
+          "family": 250,
+          "genus": 912,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 0.79,
+          "genus": 7.13,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4166,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.176475,
+        "n_sigma": 5,
+        "centers_K": [
+          52,
+          239,
+          947
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 84.4453,
+            "3": 46.9041,
+            "4": 25.6274,
+            "5": 15.6331,
+            "6": 11.4316,
+            "7": 8.1448,
+            "8": 6.2332
+          },
+          "d2_values": {
+            "3": 16.264522,
+            "4": 11.282413,
+            "5": 5.79281,
+            "6": 0.914724,
+            "7": 1.375118
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.176475,
+          "n_sigma": 5,
+          "m_v10": 2.4166,
+          "n_inflections": 178,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        }
+      },
+      {
+        "seed": 100,
+        "version": "v10",
+        "discovered": {
+          "order": 65,
+          "family": 254,
+          "genus": 997,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 0.79,
+          "genus": 1.53,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4969,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.183011,
+        "n_sigma": 5,
+        "centers_K": [
+          50,
+          210,
+          976
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 81.2572,
+            "3": 38.1889,
+            "4": 23.6694,
+            "5": 14.7,
+            "6": 10.2213,
+            "7": 7.5255,
+            "8": 5.2851
+          },
+          "d2_values": {
+            "3": 28.548625,
+            "4": 5.550176,
+            "5": 4.49079,
+            "6": 1.782797,
+            "7": 0.455356
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.183011,
+          "n_sigma": 5,
+          "m_v10": 2.4969,
+          "n_inflections": 172,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        }
+      },
+      {
+        "seed": 101,
+        "version": "v10",
+        "discovered": {
+          "order": 66,
+          "family": 248,
+          "genus": 974,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 1.59,
+          "genus": 0.81,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4365,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.178114,
+        "n_sigma": 5,
+        "centers_K": [
+          50,
+          205,
+          914
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 78.3753,
+            "3": 36.657,
+            "4": 23.5729,
+            "5": 13.2508,
+            "6": 8.917,
+            "7": 6.5991,
+            "8": 5.0711
+          },
+          "d2_values": {
+            "3": 28.63421,
+            "4": 2.761955,
+            "5": 5.988253,
+            "6": 2.015978,
+            "7": 0.789843
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.178114,
+          "n_sigma": 5,
+          "m_v10": 2.4365,
+          "n_inflections": 169,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        }
+      },
+      {
+        "seed": 102,
+        "version": "v10",
+        "discovered": {
+          "order": 71,
+          "family": 260,
+          "genus": 1042,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 3.17,
+          "genus": 6.11,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.3506,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.170932,
+        "n_sigma": 5,
+        "centers_K": [
+          55,
+          232,
+          989
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 81.9326,
+            "3": 41.4114,
+            "4": 25.5044,
+            "5": 14.9587,
+            "6": 9.9972,
+            "7": 7.3503,
+            "8": 5.684
+          },
+          "d2_values": {
+            "3": 24.614325,
+            "4": 5.361163,
+            "5": 5.584195,
+            "6": 2.314717,
+            "7": 0.980484
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.170932,
+          "n_sigma": 5,
+          "m_v10": 2.3506,
+          "n_inflections": 177,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        }
+      },
+      {
+        "seed": 103,
+        "version": "v10",
+        "discovered": {
+          "order": 64,
+          "family": 242,
+          "genus": 957,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 3.97,
+          "genus": 2.55,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4693,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.180788,
+        "n_sigma": 5,
+        "centers_K": [
+          50,
+          221,
+          973
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 80.8694,
+            "3": 38.6248,
+            "4": 23.5964,
+            "5": 14.5193,
+            "6": 10.3531,
+            "7": 7.5541,
+            "8": 5.5677
+          },
+          "d2_values": {
+            "3": 27.21613,
+            "4": 5.951445,
+            "5": 4.910849,
+            "6": 1.367156,
+            "7": 0.812579
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.180788,
+          "n_sigma": 5,
+          "m_v10": 2.4693,
+          "n_inflections": 179,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        }
+      },
+      {
+        "seed": 104,
+        "version": "v10",
+        "discovered": {
+          "order": 63,
+          "family": 235,
+          "genus": 891,
+          "species": 2646
+        },
+        "errors": {
+          "order": 7.35,
+          "family": 6.75,
+          "genus": 9.27,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.5161,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.184541,
+        "n_sigma": 5,
+        "centers_K": [
+          45,
+          195,
+          913
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 92.6167,
+            "3": 46.2674,
+            "4": 26.7484,
+            "5": 17.1141,
+            "6": 10.6751,
+            "7": 7.6234,
+            "8": 5.7516
+          },
+          "d2_values": {
+            "3": 26.83028,
+            "4": 9.884701,
+            "5": 3.195356,
+            "6": 3.387175,
+            "7": 1.179969
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.184541,
+          "n_sigma": 5,
+          "m_v10": 2.5161,
+          "n_inflections": 181,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        }
+      },
+      {
+        "seed": 105,
+        "version": "v10",
+        "discovered": {
+          "order": 64,
+          "family": 234,
+          "genus": 972,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 7.14,
+          "genus": 1.02,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4778,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.181475,
+        "n_sigma": 5,
+        "centers_K": [
+          53,
+          233,
+          959
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 80.9306,
+            "3": 39.3503,
+            "4": 24.1118,
+            "5": 13.9309,
+            "6": 10.1571,
+            "7": 7.6698,
+            "8": 5.3496
+          },
+          "d2_values": {
+            "3": 26.341799,
+            "4": 5.057677,
+            "5": 6.40705,
+            "6": 1.286476,
+            "7": 0.16705
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.181475,
+          "n_sigma": 5,
+          "m_v10": 2.4778,
+          "n_inflections": 172,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        }
+      },
+      {
+        "seed": 106,
+        "version": "v10",
+        "discovered": {
+          "order": 76,
+          "family": 259,
+          "genus": 1013,
+          "species": 2646
+        },
+        "errors": {
+          "order": 11.76,
+          "family": 2.78,
+          "genus": 3.16,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4134,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.17621,
+        "n_sigma": 5,
+        "centers_K": [
+          55,
+          243,
+          1007
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 79.6106,
+            "3": 40.4563,
+            "4": 24.2252,
+            "5": 15.9547,
+            "6": 9.9578,
+            "7": 7.1177,
+            "8": 5.2983
+          },
+          "d2_values": {
+            "3": 22.9233,
+            "4": 7.960524,
+            "5": 2.273671,
+            "6": 3.156813,
+            "7": 1.020626
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.17621,
+          "n_sigma": 5,
+          "m_v10": 2.4134,
+          "n_inflections": 176,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        }
+      },
+      {
+        "seed": 107,
+        "version": "v10",
+        "discovered": {
+          "order": 67,
+          "family": 261,
+          "genus": 999,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 3.57,
+          "genus": 1.73,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4812,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.181752,
+        "n_sigma": 5,
+        "centers_K": [
+          45,
+          199,
+          931
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 89.4199,
+            "3": 46.5043,
+            "4": 24.7314,
+            "5": 16.0358,
+            "6": 10.4338,
+            "7": 8.0497,
+            "8": 6.1552
+          },
+          "d2_values": {
+            "3": 21.142731,
+            "4": 13.077231,
+            "5": 3.093687,
+            "6": 3.217819,
+            "7": 0.489629
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.181752,
+          "n_sigma": 5,
+          "m_v10": 2.4812,
+          "n_inflections": 175,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        }
+      },
+      {
+        "seed": 108,
+        "version": "v10",
+        "discovered": {
+          "order": 69,
+          "family": 266,
+          "genus": 1138,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 5.56,
+          "genus": 15.89,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.2992,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.166512,
+        "n_sigma": 5,
+        "centers_K": [
+          58,
+          248,
+          1041
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 77.5582,
+            "3": 40.221,
+            "4": 23.0728,
+            "5": 14.8861,
+            "6": 9.7291,
+            "7": 6.9315,
+            "8": 5.4018
+          },
+          "d2_values": {
+            "3": 20.189012,
+            "4": 8.96149,
+            "5": 3.029648,
+            "6": 2.359417,
+            "7": 1.267986
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.166512,
+          "n_sigma": 5,
+          "m_v10": 2.2992,
+          "n_inflections": 174,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        }
+      },
+      {
+        "seed": 109,
+        "version": "v10",
+        "discovered": {
+          "order": 66,
+          "family": 233,
+          "genus": 911,
+          "species": 2646
+        },
+        "errors": {
+          "order": 2.94,
+          "family": 7.54,
+          "genus": 7.23,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.5523,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.187396,
+        "n_sigma": 5,
+        "centers_K": [
+          46,
+          203,
+          914
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 93.5769,
+            "3": 46.1525,
+            "4": 26.8601,
+            "5": 16.6541,
+            "6": 11.4355,
+            "7": 8.3,
+            "8": 6.4202
+          },
+          "d2_values": {
+            "3": 28.131965,
+            "4": 9.086342,
+            "5": 4.987471,
+            "6": 2.083139,
+            "7": 1.255578
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.187396,
+          "n_sigma": 5,
+          "m_v10": 2.5523,
+          "n_inflections": 181,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        }
+      },
+      {
+        "seed": 110,
+        "version": "v10",
+        "discovered": {
+          "order": 62,
+          "family": 230,
+          "genus": 866,
+          "species": 2646
+        },
+        "errors": {
+          "order": 8.82,
+          "family": 8.73,
+          "genus": 11.81,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4662,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.180532,
+        "n_sigma": 5,
+        "centers_K": [
+          51,
+          203,
+          897
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 77.2936,
+            "3": 36.5107,
+            "4": 22.289,
+            "5": 13.3751,
+            "6": 8.9481,
+            "7": 7.1168,
+            "8": 5.1649
+          },
+          "d2_values": {
+            "3": 26.561106,
+            "4": 5.307898,
+            "5": 4.486882,
+            "6": 2.59564,
+            "7": -0.120534
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.180532,
+          "n_sigma": 5,
+          "m_v10": 2.4662,
+          "n_inflections": 169,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        }
+      },
+      {
+        "seed": 111,
+        "version": "v10",
+        "discovered": {
+          "order": 65,
+          "family": 235,
+          "genus": 1024,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 6.75,
+          "genus": 4.28,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4004,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.175128,
+        "n_sigma": 5,
+        "centers_K": [
+          46,
+          190,
+          898
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 88.3944,
+            "3": 42.6606,
+            "4": 24.4955,
+            "5": 16.1503,
+            "6": 10.0559,
+            "7": 7.5617,
+            "8": 5.9007
+          },
+          "d2_values": {
+            "3": 27.56869,
+            "4": 9.819877,
+            "5": 2.250762,
+            "6": 3.600187,
+            "7": 0.833302
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.175128,
+          "n_sigma": 5,
+          "m_v10": 2.4004,
+          "n_inflections": 179,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        }
+      },
+      {
+        "seed": 112,
+        "version": "v10",
+        "discovered": {
+          "order": 67,
+          "family": 243,
+          "genus": 917,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 3.57,
+          "genus": 6.62,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.443,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.178641,
+        "n_sigma": 5,
+        "centers_K": [
+          50,
+          211,
+          919
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 83.1437,
+            "3": 41.3798,
+            "4": 25.4385,
+            "5": 15.4233,
+            "6": 9.7763,
+            "7": 7.5078,
+            "8": 5.4573
+          },
+          "d2_values": {
+            "3": 25.822512,
+            "4": 5.926048,
+            "5": 4.368252,
+            "6": 3.378574,
+            "7": 0.217842
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.178641,
+          "n_sigma": 5,
+          "m_v10": 2.443,
+          "n_inflections": 177,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        }
+      },
+      {
+        "seed": 113,
+        "version": "v10",
+        "discovered": {
+          "order": 71,
+          "family": 251,
+          "genus": 1018,
+          "species": 2646
+        },
+        "errors": {
+          "order": 4.41,
+          "family": 0.4,
+          "genus": 3.67,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4918,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.1826,
+        "n_sigma": 5,
+        "centers_K": [
+          51,
+          231,
+          937
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 89.9645,
+            "3": 46.0064,
+            "4": 27.1658,
+            "5": 16.2135,
+            "6": 10.5708,
+            "7": 8.0168,
+            "8": 6.1404
+          },
+          "d2_values": {
+            "3": 25.117493,
+            "4": 7.888216,
+            "5": 5.309729,
+            "6": 3.088627,
+            "7": 0.677523
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.1826,
+          "n_sigma": 5,
+          "m_v10": 2.4918,
+          "n_inflections": 184,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        }
+      },
+      {
+        "seed": 114,
+        "version": "v10",
+        "discovered": {
+          "order": 67,
+          "family": 242,
+          "genus": 937,
+          "species": 2646
+        },
+        "errors": {
+          "order": 1.47,
+          "family": 3.97,
+          "genus": 4.58,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.459,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.179951,
+        "n_sigma": 5,
+        "centers_K": [
+          49,
+          212,
+          973
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 80.6531,
+            "3": 38.7886,
+            "4": 23.9247,
+            "5": 13.7591,
+            "6": 8.9079,
+            "7": 6.8572,
+            "8": 5.0919
+          },
+          "d2_values": {
+            "3": 27.000579,
+            "4": 4.698393,
+            "5": 5.314343,
+            "6": 2.800395,
+            "7": 0.285548
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.179951,
+          "n_sigma": 5,
+          "m_v10": 2.459,
+          "n_inflections": 169,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        }
+      },
+      {
+        "seed": 115,
+        "version": "v10",
+        "discovered": {
+          "order": 60,
+          "family": 234,
+          "genus": 881,
+          "species": 2646
+        },
+        "errors": {
+          "order": 11.76,
+          "family": 7.14,
+          "genus": 10.29,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.5559,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.187682,
+        "n_sigma": 5,
+        "centers_K": [
+          41,
+          174,
+          847
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 89.8584,
+            "3": 43.7319,
+            "4": 27.0968,
+            "5": 16.1132,
+            "6": 11.2801,
+            "7": 8.6623,
+            "8": 6.3144
+          },
+          "d2_values": {
+            "3": 29.491583,
+            "4": 5.651389,
+            "5": 6.150511,
+            "6": 2.215289,
+            "7": 0.269882
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.187682,
+          "n_sigma": 5,
+          "m_v10": 2.5559,
+          "n_inflections": 179,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        }
+      },
+      {
+        "seed": 116,
+        "version": "v10",
+        "discovered": {
+          "order": 61,
+          "family": 218,
+          "genus": 856,
+          "species": 2646
+        },
+        "errors": {
+          "order": 10.29,
+          "family": 13.49,
+          "genus": 12.83,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.5916,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.190455,
+        "n_sigma": 5,
+        "centers_K": [
+          40,
+          174,
+          856
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 92.0245,
+            "3": 45.7721,
+            "4": 25.547,
+            "5": 16.5983,
+            "6": 11.2168,
+            "7": 8.5069,
+            "8": 6.2691
+          },
+          "d2_values": {
+            "3": 26.027322,
+            "4": 11.276491,
+            "5": 3.567088,
+            "6": 2.671646,
+            "7": 0.472101
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.190455,
+          "n_sigma": 5,
+          "m_v10": 2.5916,
+          "n_inflections": 174,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        }
+      },
+      {
+        "seed": 117,
+        "version": "v10",
+        "discovered": {
+          "order": 62,
+          "family": 231,
+          "genus": 933,
+          "species": 2646
+        },
+        "errors": {
+          "order": 8.82,
+          "family": 8.33,
+          "genus": 4.99,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4528,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.179448,
+        "n_sigma": 5,
+        "centers_K": [
+          42,
+          172,
+          841
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 88.7691,
+            "3": 43.2093,
+            "4": 24.2846,
+            "5": 14.2025,
+            "6": 10.7302,
+            "7": 8.1035,
+            "8": 5.9741
+          },
+          "d2_values": {
+            "3": 26.635244,
+            "4": 8.842461,
+            "5": 6.609906,
+            "6": 0.845572,
+            "7": 0.497285
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.179448,
+          "n_sigma": 5,
+          "m_v10": 2.4528,
+          "n_inflections": 172,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        }
+      },
+      {
+        "seed": 118,
+        "version": "v10",
+        "discovered": {
+          "order": 63,
+          "family": 243,
+          "genus": 1034,
+          "species": 2646
+        },
+        "errors": {
+          "order": 7.35,
+          "family": 3.57,
+          "genus": 5.3,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.4119,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.176087,
+        "n_sigma": 5,
+        "centers_K": [
+          50,
+          201,
+          944
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 87.2454,
+            "3": 41.0876,
+            "4": 24.7415,
+            "5": 15.5168,
+            "6": 9.9328,
+            "7": 7.4467,
+            "8": 5.7326
+          },
+          "d2_values": {
+            "3": 29.811716,
+            "4": 7.121308,
+            "5": 3.640838,
+            "6": 3.097773,
+            "7": 0.772056
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.176087,
+          "n_sigma": 5,
+          "m_v10": 2.4119,
+          "n_inflections": 178,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        }
+      },
+      {
+        "seed": 119,
+        "version": "v10",
+        "discovered": {
+          "order": 64,
+          "family": 228,
+          "genus": 938,
+          "species": 2646
+        },
+        "errors": {
+          "order": 5.88,
+          "family": 9.52,
+          "genus": 4.48,
+          "species": 4.17
+        },
+        "go": "GO",
+        "failed_levels": [],
+        "L_star": 3,
+        "L_method": "elbow",
+        "m_adaptive": 2.2913,
+        "m_method": "ISJ_n5",
+        "h_ISJ": 0.165822,
+        "n_sigma": 5,
+        "centers_K": [
+          50,
+          197,
+          895
+        ],
+        "L_diagnostics": {
+          "method": "elbow",
+          "L": 3,
+          "inertias": {
+            "2": 78.6263,
+            "3": 40.5763,
+            "4": 24.11,
+            "5": 14.8329,
+            "6": 10.0775,
+            "7": 7.8429,
+            "8": 5.6335
+          },
+          "d2_values": {
+            "3": 21.583745,
+            "4": 7.189141,
+            "5": 4.521745,
+            "6": 2.520795,
+            "7": 0.025181
+          },
+          "d2_argmax": 0
+        },
+        "m_diagnostics": {
+          "method": "ISJ",
+          "h_ISJ": 0.165822,
+          "n_sigma": 5,
+          "m_v10": 2.2913,
+          "n_inflections": 175,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      }
+    ]
+  },
+  "head_to_head": {
+    "v10_wins": {
+      "order": 5,
+      "family": 12,
+      "genus": 16
+    },
+    "v9_wins": {
+      "order": 13,
+      "family": 12,
+      "genus": 7
+    },
+    "ties": {
+      "order": 7,
+      "family": 1,
+      "genus": 2
+    }
+  }
+}

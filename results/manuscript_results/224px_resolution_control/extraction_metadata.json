@@ -1,0 +1,41 @@
+{
+  "experiment": "resolution_control_224px",
+  "description": "DINOv3-7B CLS embeddings at 224x224px for resolution confound control. Same model and image set as dinov3_7b_ssl_v2.3_512px, different input resolution to match BioCLIP-2 (224px).",
+  "model": "facebook/dinov3-vit7b16-pretrain-lvd1689m",
+  "embedding_dim": 4096,
+  "input_resolution": 224,
+  "patch_size": 16,
+  "grid_hw": 14,
+  "n_patches_per_image": 196,
+  "token_layout": "[CLS, REG0..REG3, PATCH0..PATCH195] = 201 tokens total",
+  "cls_index": 0,
+  "total_images": 391374,
+  "expected_total": 391374,
+  "dtype": "float32",
+  "normalization": "L2 (cast to float32 first, then F.normalize)",
+  "seed": 42,
+  "num_workers": 12,
+  "torch_dtype_inference": "bfloat16",
+  "autocast": "torch.amp.autocast(device_type='xpu', dtype=torch.bfloat16)",
+  "world_size": 4,
+  "paths_source": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/00_embeddings/dinov3_7b_ssl_v2.3_512px/paths.json",
+  "image_base": "<CRESCO8_ROOT>/PFS/ltmp/ensemble_dataset_rjmv/images",
+  "preprocessing": {
+    "resize": "224x224",
+    "resampling": "LANCZOS",
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "pipeline_version": "v1.1_tdp",
+  "node": "<HOST>",
+  "slurm_job_id": "<JOB>",
+  "slurm_nodelist": "<HOST>"
+}

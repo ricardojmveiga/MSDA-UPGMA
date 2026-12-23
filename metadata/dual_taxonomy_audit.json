@@ -1,0 +1,56 @@
+{
+  "_description": "Dual-taxonomy ground truth mapping for C5-AutoHier evaluation",
+  "_sources": {
+    "ECoF": "Eschmeyer's Catalog of Fishes, California Academy of Sciences, Feb 2 2026",
+    "BetancurR": "Betancur-R et al. 2017 (BMC Evol. Biol. 17:162) + ECoF fallback for incertae sedis",
+    "FToL": "Fish Tree of Life (fishtreeoflife.org, Rabosky et al. 2018)",
+    "WoRMS": "World Register of Marine Species (marinespecies.org)"
+  },
+  "K_values": {
+    "species": 2540,
+    "genus": 982,
+    "family": 252,
+    "order_ecof2026": 62,
+    "order_betancurr2017": 68
+  },
+  "family_synonymies_note": "K_family reduced from 255 to 252 after applying 3 universal synonymies (Scaridae->Labridae, Caesionidae->Lutjanidae, Odacidae->Labridae)",
+  "family_synonymies": {
+    "Scaridae": {
+      "merged_into": "Labridae",
+      "as": "Scarinae (subfamily)",
+      "authority": "All (ECoF, WoRMS, FToL)"
+    },
+    "Caesionidae": {
+      "merged_into": "Lutjanidae",
+      "as": "Caesioninae (subfamily)",
+      "authority": "All (ECoF, FToL)"
+    },
+    "Odacidae": {
+      "merged_into": "Labridae",
+      "as": "Odacini (tribe)",
+      "authority": "All (ECoF, FToL)"
+    }
+  },
+  "perciformes_retained": {
+    "ECoF2026": [
+      "Bathymasteridae",
+      "Channichthyidae",
+      "Percidae",
+      "Pinguipedidae",
+      "Serranidae",
+      "Trachinidae",
+      "Uranoscopidae"
+    ],
+    "BetancurR2017": [
+      "Bathymasteridae",
+      "Channichthyidae",
+      "Percidae",
+      "Serranidae",
+      "Trachinidae"
+    ]
+  },
+  "presentation_strategy": {
+    "primary": "Betancur-R 2017 (K=68) \u2014 harder benchmark, molecular phylogenetics standard, adopted by NCBI/FToL",
+    "secondary": "ECoF 2026 (K=62) \u2014 stable global standard, complete assignment, supplementary robustness check"
+  }
+}

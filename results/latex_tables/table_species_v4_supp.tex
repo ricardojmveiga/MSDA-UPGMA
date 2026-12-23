@@ -1,0 +1,71 @@
+% Species-level baseline comparison table — Supplementary version
+% Columns: BCubed F1, ELM F1, NMI, ARI, FMI, TCQ, High%, DB, K_disc, K_Err
+% In Tab. S2 of the supplementary material the row of the proposed method is labelled MSDA-UPGMA$^\star$.
+\begin{table*}[t]
+  \renewcommand{\arraystretch}{1.08}
+  \setlength{\tabcolsep}{5pt}
+  \caption{Comparison of clustering methods at Species level ($K = 2{,}540$) on the Ensemble Fishes Dataset~\cite{veiga2024marine}. All methods use frozen DINOv3-7B~\cite{oquab2025dinov3} CLS embeddings (4{,}096-dim, 512\,px) except BioCLIP and BioCLIP-2, which use their own 768-dim ViT-L/14 embeddings with K-Means at oracle~$K$.}
+  \vspace{-3mm}
+  \label{tab:species_comparison}
+  \centering
+  \small
+  \begin{tabular}{@{}llcccccccccc@{}}
+    \toprule
+    \textbf{Method} & \textbf{Type} & \textbf{B$^3$}$\uparrow$ & \textbf{ELM}$\uparrow$ & \textbf{NMI}$\uparrow$ & \textbf{ARI}$\uparrow$ & \textbf{FMI}$\uparrow$ & \textbf{TCQ}$\uparrow$ & \textbf{High\%}$\uparrow$ & \textbf{DB}$\downarrow$ & $\bm{K_{\text{disc}}}$ & $\bm{K_{\text{Err}}}$ \textbf{(\%)} \\
+    \midrule
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Proposed Method}} \\
+        \noalign{\vskip 1pt}
+        OC-UPGMA$^\star$ & SS & 0.399 & 0.397 & 0.716 & 0.216 & 0.259 & 0.412 & 69.7 & 2.30 & 2{,}540 & 0.0 \\
+        \noalign{\vskip 2pt}
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Supervised / Semi-Supervised}} \\
+        \noalign{\vskip 1pt}
+        Label Prop.~\cite{zhu2002labelprop} & Semi-Sup. & \textbf{0.587} & \textbf{0.585} & \textbf{0.825} & \textbf{0.603} & \textbf{0.607} & \textbf{0.544} & 62.9 & 2.31 & 2{,}540 & 0.0 \\
+        Proto.\ Nets~\cite{snell2017prototypical} & Few-Shot & 0.415 & 0.412 & 0.744 & \underline{0.394} & \underline{0.420} & 0.400 & 46.6 & 2.42 & 2{,}538 & -0.1 \\
+        BioCLIP-2~\cite{stevens2025bioclip2} & Supervised & 0.022 & 0.011 & 0.358 & 0.006 & 0.015 & 0.010 & 5.0 & 7.24 & 2{,}540 & 0.0 \\
+        BioCLIP~\cite{stevens2024bioclip} & Supervised & 0.019 & 0.009 & 0.333 & 0.005 & 0.012 & 0.008 & 2.4 & 7.46 & 2{,}540 & 0.0 \\
+        \noalign{\vskip 2pt}
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Classical Clustering (Oracle $K$)}} \\
+        \noalign{\vskip 1pt}
+        Agglomerative~\cite{murtagh2012algorithms} & Oracle-K & 0.354 & 0.351 & 0.732 & 0.087 & 0.167 & 0.435 & 73.4 & 2.80 & 2{,}540 & 0.0 \\
+        Spectral~\cite{ng2001spectral} & Oracle-K & 0.347 & 0.344 & 0.724 & 0.052 & 0.060 & 0.431 & 85.7 & 2.44 & 2{,}540 & 0.0 \\
+        MB K-Means~\cite{sculley2010web} & Oracle-K & 0.311 & 0.307 & 0.712 & 0.070 & 0.141 & 0.370 & 68.0 & 2.68 & 2{,}540 & 0.0 \\
+        Complete Link.~\cite{murtagh2012algorithms} & Oracle-K & 0.351 & 0.349 & 0.676 & 0.187 & 0.219 & 0.336 & 51.7 & 2.41 & 2{,}540 & 0.0 \\
+        \noalign{\vskip 2pt}
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Deep Clustering}} \\
+        \noalign{\vskip 1pt}
+        SCAN~\cite{vangansbeke2020scan} & Deep-SS & 0.323 & 0.319 & 0.717 & 0.078 & 0.148 & 0.385 & 63.4 & 2.60 & 2{,}540 & 0.0 \\
+        TURTLE~\cite{gadetsky2024turtle} & Deep-SS & 0.316 & 0.312 & 0.714 & 0.082 & 0.148 & 0.364 & 69.6 & 2.54 & 2{,}540 & 0.0 \\
+        DeepCluster~\cite{caron2018deep} & Deep-SS & 0.251 & 0.247 & 0.675 & 0.045 & 0.102 & 0.287 & 56.2 & 3.30 & 2{,}540 & 0.0 \\
+        CPP~\cite{chu2024cpp} & Deep-SS & 0.186 & 0.180 & 0.623 & 0.066 & 0.122 & 0.168 & 36.1 & 4.12 & 2{,}540 & 0.0 \\
+        CC~\cite{li2021contrastive} & Deep-SS & 0.225 & 0.221 & 0.588 & 0.115 & 0.132 & 0.179 & 36.5 & 3.98 & 2{,}116 & -16.7 \\
+        L2H~\cite{palumbo2024l2h} & Deep-SS & 0.026 & 0.016 & 0.225 & $<$0.001 & 0.028 & 0.017 & 0.0 & 7.12 & 2{,}540 & 0.0 \\
+        SwAV~\cite{caron2020swav}$^\dagger$ & Deep-SS & 0.016 & 0.016 & 0.000 & 0.000 & 0.090 & 0.039 & 100.0 & --- & 1 & -100.0 \\
+        \noalign{\vskip 2pt}
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Auto-$K$ Methods}} \\
+        \noalign{\vskip 1pt}
+        Leiden~\cite{traag2019leiden} & Auto-K & \underline{0.480} & \underline{0.479} & \underline{0.767} & 0.342 & 0.359 & \underline{0.447} & 97.4 & 2.62 & 587 & -76.9 \\
+        FINCH~\cite{sarfraz2019finch} & Auto-K & 0.397 & 0.395 & 0.741 & 0.169 & 0.233 & 0.446 & 78.2 & 2.67 & 2{,}075 & \underline{-18.3} \\
+        X-Means~\cite{pelleg2000x} & Auto-K & 0.216 & 0.210 & 0.709 & 0.024 & 0.086 & 0.000 & 55.1 & \underline{2.15} & 7{,}848 & +209.0 \\
+        Louvain~\cite{blondel2008louvain} & Auto-K & 0.383 & 0.383 & 0.698 & 0.279 & 0.341 & 0.331 & \underline{100.0} & 2.53 & 162 & -93.6 \\
+        HDBSCAN~\cite{campello2013hdbscan} & Auto-K & 0.231 & 0.231 & 0.592 & 0.181 & 0.236 & 0.208 & 73.0 & 2.91 & 204 & -92.0 \\
+        DPGMM~\cite{blei2006variational} & Auto-K & 0.293 & 0.292 & 0.526 & 0.049 & 0.102 & 0.210 & 99.0 & 2.53 & 101 & -96.0 \\
+        BIRCH~\cite{zhang1996birch} & Auto-K & 0.165 & 0.165 & 0.508 & 0.101 & 0.180 & 0.164 & \textbf{100.0} & 2.42 & 40 & -98.4 \\
+        TEMI~\cite{adaloglou2023temi} & Auto-K & 0.144 & 0.143 & 0.494 & 0.093 & 0.204 & 0.154 & 76.2 & \textbf{1.99} & 42 & -98.3 \\
+        ICCE~\cite{baydar2025icce} & Auto-K & 0.100 & 0.100 & 0.335 & 0.019 & 0.128 & 0.091 & 89.2 & 2.22 & 37 & -98.5 \\
+        DECS~\cite{cheng2024decs} & Auto-K & 0.015 & 0.009 & 0.189 & 0.002 & 0.008 & 0.004 & 6.3 & 7.39 & 2{,}215 & \textbf{-12.8} \\
+        DTIC~\cite{monnier2020dtn}$^\dagger$ & Auto-K & 0.016 & 0.016 & $<$0.001 & -0.000 & 0.090 & 0.039 & 100.0 & --- & 8 & -99.7 \\
+        DeepDPM~\cite{ronen2022deepdpm}$^\dagger$ & Auto-K & 0.016 & 0.016 & 0.000 & 0.000 & 0.090 & 0.039 & 100.0 & --- & 1 & -100.0 \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.3em}
+
+  \raggedright
+  \footnotesize
+  $^\star$Proposed method: dendrogram cut at oracle $K$ from $K_\text{micro}{=}5{,}000$ micro-clusters (seed\,$=$\,42). 5-seed NMI std $< 0.001$ at species level (Tab.~2 of the main text). Produces a \emph{single} nested hierarchy yielding all taxonomic levels simultaneously; baselines use seed\,$=$\,42 with deterministic oracle $K$. \\[2pt]
+  \textit{Note:} B$^3$ = BCubed F1~\cite{amigo2009comparison}; ELM = Element-Centric F1~\cite{vanheusden2024elm}; NMI~\cite{vinh2010information}; ARI~\cite{hubert1985comparing}; FMI = Fowlkes--Mallows~\cite{fowlkes1983method}; TCQ = Taxonomic Cluster Quality (Purity$\times$Fragmentation$\times$Retrieval, Section~\ref{sec:supp_metric_definitions}); High\% = \% clusters with PhyCoh $\geq 0.8$; DB = Davies--Bouldin~\cite{davies1979cluster}. \textbf{Bold} = best; \underline{underline} = second best (excluding $^\dagger$degenerate methods with $K \leq 10$). $K_\text{Err}$ bold/underline restricted to Auto-$K$ methods.
+\end{table*}

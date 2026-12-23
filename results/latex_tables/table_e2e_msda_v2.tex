@@ -1,0 +1,28 @@
+% table_e2e_msda_v1.tex
+% End-to-end MSDA evaluation: OC-UPGMA with MSDA-discovered K vs oracle K
+% 25 seeds, mean +/- std.
+\begin{table}[t]
+\centering
+\caption{End-to-end evaluation on the Ensemble Fishes Dataset~\cite{veiga2024marine}: OC-UPGMA clustering quality using MSDA-discovered $K$ versus oracle $K$,
+averaged over 25 independent seeds ($K_{\text{micro}} = 5{,}000$).
+$\Delta\text{NMI} = \text{NMI(MSDA)} - \text{NMI(Oracle)}$;
+positive values indicate MSDA-discovered $K$ yields equal or better clustering.
+Family, Genus, and Species NMI differences are below 0.002, confirming that the UPGMA
+dendrogram absorbs MSDA's 4--5\% $K$-estimation error.}
+\label{tab:e2e_msda}
+\setlength{\tabcolsep}{4.5pt}
+\small
+\begin{tabular}{@{}l ccc@{}}
+\toprule
+\textbf{Level}
+  & \textbf{MSDA NMI}
+  & \textbf{Oracle NMI}
+  & $\bm{\Delta}$\textbf{NMI} \\
+\midrule
+Order   & $0.594${\scriptsize$\pm 0.022$} & $0.573${\scriptsize$\pm 0.021$} & $\mathbf{+0.020}${\scriptsize$\pm 0.020$} \\
+Family  & $0.685${\scriptsize$\pm 0.004$} & $0.686${\scriptsize$\pm 0.004$} & $\mathbf{-0.002}${\scriptsize$\pm 0.002$} \\
+Genus   & $0.688${\scriptsize$\pm 0.003$} & $0.688${\scriptsize$\pm 0.002$} & $\mathbf{+0.000}${\scriptsize$\pm 0.002$} \\
+Species & $0.716${\scriptsize$\pm 0.001$} & $0.715${\scriptsize$\pm 0.001$} & $\mathbf{+0.001}${\scriptsize$\pm 0.001$} \\
+\bottomrule
+\end{tabular}
+\end{table}

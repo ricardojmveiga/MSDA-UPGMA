@@ -1,0 +1,46 @@
+# ============================================================================
+# paths.yaml - infrastructure path + device profiles
+# ============================================================================
+# Centralises the per-infrastructure roots that the frozen as-ran scripts hardcode
+# (CRESCO8 and RTX-3090; written here as placeholders). The portable layer (scripts/python/msda_config.py +
+# bundle_paths.py) resolves the ACTIVE profile so new code never hardcodes a path.
+#
+# Resolution precedence for the data root (see bundle_paths.data_root):
+#   1. $MSDA_DATA_ROOT                       (env override - highest priority)
+#   2. paths.local.yaml next to bundle_paths (gitignored machine override)
+#   3. the active profile's data_root below
+#
+# Pick the active profile with $MSDA_INFRA (cresco8 | workstation_3090 | local),
+# or leave `active: auto` to let the device decide. Editing this file does NOT
+# change the frozen scripts - it only configures the portable reuse path.
+
+active: auto        # auto | cresco8 | workstation_3090 | local
+
+profiles:
+
+  cresco8:
+    description: ENEA CRESCO8 HPC — Intel GPU (XPU), AFS filesystem, SLURM
+    device: xpu
+    data_root: <CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/00_embeddings
+    subdirs:
+      embeddings: embeddings
+      staircases: staircases
+      results: results
+
+  workstation_3090:
+    description: RTX 3090 workstation — NVIDIA CUDA, local storage
+    device: cuda
+    data_root: <DATA_ROOT>/embeddings/fish
+    subdirs:
+      embeddings: embeddings
+      staircases: staircases
+      results: results
+
+  local:
+    description: generic machine — set $MSDA_DATA_ROOT; device auto-detected
+    device: auto
+    data_root: null
+    subdirs:
+      embeddings: embeddings
+      staircases: staircases
+      results: results

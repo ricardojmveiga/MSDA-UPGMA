@@ -1,0 +1,48 @@
+% Auto-generated from parameter_matched_comparison_results_v2.json + siglip2_fmi_b3f1_v1.json
+% SigLIP-2 Order NMI std: source 0.0075, rounds to 0.008.
+% SigLIP-2 FMI and B3-F1: 5 seeds. FMI = Fowlkes-Mallows.
+\begin{table*}[t]
+\centering
+\caption{Parameter-matched backbone comparison. MiniBatchKMeans at oracle $K$, 5 seeds mean $\pm$ std. SSL = self-supervised; Sup. = supervised on TreeOfLife-200M~\cite{stevens2025bioclip2}; Sig. = sigmoid contrastive on WebLI~\cite{tschannen2025siglip2}. \textbf{Bold} = best; \underline{underline} = second best. NMI uses arithmetic averaging; V-Measure (omitted) is algebraically identical~\cite{vinh2010information}.}
+\label{tab:backbone_comparison}
+\setlength{\tabcolsep}{3.5pt}
+\small
+\begin{tabular}{@{}llcc|cccc@{}}
+\toprule
+\textbf{Model} & \textbf{Type} & \textbf{Params} & \textbf{Dim} & \textbf{Order} & \textbf{Family} & \textbf{Genus} & \textbf{Species} \\
+ & & & & (K=68) & (K=252) & (K=982) & (K=2{,}540) \\
+\midrule
+\multicolumn{8}{l}{\textit{NMI}} \\
+DINOv3-Base & SSL & 86M & 768 & 0.382{\scriptsize$\pm$0.004} & 0.474{\scriptsize$\pm$0.001} & 0.583{\scriptsize$\pm$0.001} & 0.651{\scriptsize$\pm$0.001} \\
+DINOv3-Large & SSL & 304M & 1024 & 0.465{\scriptsize$\pm$0.005} & \underline{0.543{\scriptsize$\pm$0.002}} & \underline{0.630{\scriptsize$\pm$0.001}} & \underline{0.687{\scriptsize$\pm$0.000}} \\
+BioCLIP2 & Sup. & 304M & 768 & 0.387{\scriptsize$\pm$0.005} & 0.478{\scriptsize$\pm$0.003} & 0.584{\scriptsize$\pm$0.001} & 0.651{\scriptsize$\pm$0.001} \\
+SigLIP-2 & Sig. & 400M & 1152 & 0.368{\scriptsize$\pm$0.008} & 0.456{\scriptsize$\pm$0.002} & 0.528{\scriptsize$\pm$0.001} & 0.581{\scriptsize$\pm$0.001} \\
+DINOv2-g & SSL & 1.1B & 1536 & \underline{0.480{\scriptsize$\pm$0.003}} & 0.521{\scriptsize$\pm$0.001} & 0.573{\scriptsize$\pm$0.000} & 0.627{\scriptsize$\pm$0.001} \\
+DINOv3-7B & SSL & 6.7B & 4096 & \textbf{0.562{\scriptsize$\pm$0.002}} & \textbf{0.609{\scriptsize$\pm$0.002}} & \textbf{0.665{\scriptsize$\pm$0.001}} & \textbf{0.711{\scriptsize$\pm$0.001}} \\
+\midrule
+\multicolumn{8}{l}{\textit{ARI}} \\
+DINOv3-Base & SSL & 86M & 768 & 0.100{\scriptsize$\pm$0.004} & 0.060{\scriptsize$\pm$0.002} & 0.057{\scriptsize$\pm$0.001} & 0.048{\scriptsize$\pm$0.000} \\
+DINOv3-Large & SSL & 304M & 1024 & 0.135{\scriptsize$\pm$0.007} & 0.078{\scriptsize$\pm$0.002} & \underline{0.072{\scriptsize$\pm$0.001}} & \underline{0.059{\scriptsize$\pm$0.001}} \\
+BioCLIP2 & Sup. & 304M & 768 & 0.102{\scriptsize$\pm$0.005} & 0.061{\scriptsize$\pm$0.002} & 0.059{\scriptsize$\pm$0.001} & 0.047{\scriptsize$\pm$0.001} \\
+SigLIP-2 & Sig. & 400M & 1152 & 0.099{\scriptsize$\pm$0.004} & 0.059{\scriptsize$\pm$0.002} & 0.049{\scriptsize$\pm$0.001} & 0.034{\scriptsize$\pm$0.000} \\
+DINOv2-g & SSL & 1.1B & 1536 & \underline{0.163{\scriptsize$\pm$0.001}} & \underline{0.094{\scriptsize$\pm$0.002}} & 0.068{\scriptsize$\pm$0.002} & 0.046{\scriptsize$\pm$0.001} \\
+DINOv3-7B & SSL & 6.7B & 4096 & \textbf{0.184{\scriptsize$\pm$0.003}} & \textbf{0.108{\scriptsize$\pm$0.003}} & \textbf{0.084{\scriptsize$\pm$0.002}} & \textbf{0.067{\scriptsize$\pm$0.002}} \\
+\midrule
+\multicolumn{8}{l}{\textit{FMI}} \\
+DINOv3-Base & SSL & 86M & 768 & 0.168{\scriptsize$\pm$0.005} & 0.134{\scriptsize$\pm$0.003} & 0.119{\scriptsize$\pm$0.002} & 0.103{\scriptsize$\pm$0.001} \\
+DINOv3-Large & SSL & 304M & 1024 & 0.214{\scriptsize$\pm$0.008} & 0.165{\scriptsize$\pm$0.003} & \underline{0.145{\scriptsize$\pm$0.002}} & \underline{0.124{\scriptsize$\pm$0.001}} \\
+BioCLIP2 & Sup. & 304M & 768 & 0.170{\scriptsize$\pm$0.006} & 0.131{\scriptsize$\pm$0.003} & 0.118{\scriptsize$\pm$0.002} & 0.100{\scriptsize$\pm$0.001} \\
+SigLIP-2 & Sig. & 400M & 1152 & 0.165{\scriptsize$\pm$0.005} & 0.128{\scriptsize$\pm$0.002} & 0.098{\scriptsize$\pm$0.001} & 0.076{\scriptsize$\pm$0.001} \\
+DINOv2-g & SSL & 1.1B & 1536 & \underline{0.241{\scriptsize$\pm$0.003}} & \underline{0.181{\scriptsize$\pm$0.003}} & 0.129{\scriptsize$\pm$0.002} & 0.095{\scriptsize$\pm$0.001} \\
+DINOv3-7B & SSL & 6.7B & 4096 & \textbf{0.270{\scriptsize$\pm$0.005}} & \textbf{0.213{\scriptsize$\pm$0.004}} & \textbf{0.163{\scriptsize$\pm$0.002}} & \textbf{0.136{\scriptsize$\pm$0.002}} \\
+\midrule
+\multicolumn{8}{l}{\textit{B$^3$-F1}} \\
+DINOv3-Base & SSL & 86M & 768 & 0.198{\scriptsize$\pm$0.004} & 0.170{\scriptsize$\pm$0.007} & 0.190{\scriptsize$\pm$0.002} & 0.234{\scriptsize$\pm$0.001} \\
+DINOv3-Large & SSL & 304M & 1024 & 0.259{\scriptsize$\pm$0.004} & 0.230{\scriptsize$\pm$0.007} & \underline{0.241{\scriptsize$\pm$0.002}} & \underline{0.280{\scriptsize$\pm$0.001}} \\
+BioCLIP2 & Sup. & 304M & 768 & 0.201{\scriptsize$\pm$0.004} & 0.175{\scriptsize$\pm$0.002} & 0.200{\scriptsize$\pm$0.002} & 0.242{\scriptsize$\pm$0.001} \\
+SigLIP-2 & Sig. & 400M & 1152 & 0.183{\scriptsize$\pm$0.009} & 0.152{\scriptsize$\pm$0.002} & 0.131{\scriptsize$\pm$0.001} & 0.123{\scriptsize$\pm$0.001} \\
+DINOv2-g & SSL & 1.1B & 1536 & \underline{0.283{\scriptsize$\pm$0.003}} & \underline{0.262{\scriptsize$\pm$0.002}} & 0.206{\scriptsize$\pm$0.002} & 0.199{\scriptsize$\pm$0.001} \\
+DINOv3-7B & SSL & 6.7B & 4096 & \textbf{0.336{\scriptsize$\pm$0.010}} & \textbf{0.315{\scriptsize$\pm$0.004}} & \textbf{0.294{\scriptsize$\pm$0.001}} & \textbf{0.310{\scriptsize$\pm$0.001}} \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,65 @@
+% Genus-level baseline comparison table (v2 metrics pipeline) — Supplementary Material
+% Auto-generated data from metrics/results/metrics_v2/, citation keys adapted for manuscript
+% Columns: BCubed F1, ELM F1, NMI, ARI, FMI, TCQ, High%, DB, K_disc, K_Err
+\begin{table*}[t]
+  \renewcommand{\arraystretch}{1.08}
+  \setlength{\tabcolsep}{5pt}
+  \caption{Comparison of clustering methods at Genus level ($K = 982$) on the Ensemble Fishes Dataset~\cite{veiga2024marine}. All methods use frozen DINOv3-7B~\cite{oquab2025dinov3} CLS embeddings (4{,}096-dim, 512\,px) except BioCLIP and BioCLIP-2, which use their own 768-dim ViT-L/14 embeddings with K-Means at oracle~$K$.}
+  \vspace{-3mm}
+  \label{tab:supp_genus}
+  \centering
+  \small
+  \begin{tabular}{@{}llcccccccccc@{}}
+    \toprule
+    \textbf{Method} & \textbf{Type} & \textbf{B$^3$}$\uparrow$ & \textbf{ELM}$\uparrow$ & \textbf{NMI}$\uparrow$ & \textbf{ARI}$\uparrow$ & \textbf{FMI}$\uparrow$ & \textbf{TCQ}$\uparrow$ & \textbf{High\%}$\uparrow$ & \textbf{DB}$\downarrow$ & $\bm{K_{\text{disc}}}$ & $\bm{K_{\text{Err}}}$ \textbf{(\%)} \\
+    \midrule
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Supervised / Semi-Supervised}} \\
+        \noalign{\vskip 1pt}
+        Label Prop.~\cite{zhu2002labelprop} & Semi-Sup. & \textbf{0.580} & \textbf{0.579} & \textbf{0.787} & \textbf{0.538} & \textbf{0.547} & \textbf{0.594} & 82.2 & 2.43 & 982 & 0.0 \\
+        Proto.\ Nets~\cite{snell2017prototypical} & Few-Shot & 0.403 & 0.402 & 0.693 & 0.323 & 0.352 & 0.450 & 53.3 & 2.65 & 982 & 0.0 \\
+        BioCLIP-2~\cite{stevens2025bioclip2} & Supervised & 0.018 & 0.013 & 0.250 & 0.007 & 0.018 & 0.010 & 2.4 & 11.01 & 982 & 0.0 \\
+        BioCLIP~\cite{stevens2024bioclip} & Supervised & 0.014 & 0.010 & 0.216 & 0.005 & 0.014 & 0.008 & 1.0 & 11.50 & 982 & 0.0 \\
+        \noalign{\vskip 2pt}
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Classical Clustering (Oracle $K$)}} \\
+        \noalign{\vskip 1pt}
+        Spectral~\cite{ng2001spectral} & Oracle-K & 0.361 & 0.360 & 0.703 & 0.124 & 0.139 & 0.490 & 94.4 & 2.45 & 982 & 0.0 \\
+        Agglomerative~\cite{murtagh2012algorithms} & Oracle-K & 0.347 & 0.346 & 0.697 & 0.112 & 0.199 & 0.517 & 86.0 & 3.11 & 982 & 0.0 \\
+        MB K-Means~\cite{sculley2010web} & Oracle-K & 0.296 & 0.295 & 0.664 & 0.084 & 0.161 & 0.425 & 74.4 & 3.04 & 982 & 0.0 \\
+        Complete Link.~\cite{murtagh2012algorithms} & Oracle-K & 0.365 & 0.364 & 0.651 & 0.206 & 0.247 & 0.408 & 53.4 & 2.70 & 982 & 0.0 \\
+        \noalign{\vskip 2pt}
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Deep Clustering}} \\
+        \noalign{\vskip 1pt}
+        SCAN~\cite{vangansbeke2020scan} & Deep-SS & 0.309 & 0.308 & 0.673 & 0.097 & 0.178 & 0.444 & 72.1 & 2.98 & 982 & 0.0 \\
+        TURTLE~\cite{gadetsky2024turtle} & Deep-SS & 0.292 & 0.291 & 0.672 & 0.090 & 0.166 & 0.425 & 75.7 & 2.88 & 982 & 0.0 \\
+        DeepCluster~\cite{caron2018deep} & Deep-SS & 0.239 & 0.237 & 0.628 & 0.063 & 0.131 & 0.334 & 67.1 & 3.83 & 982 & 0.0 \\
+        CPP~\cite{chu2024cpp} & Deep-SS & 0.252 & 0.251 & 0.599 & 0.079 & 0.136 & 0.297 & 51.7 & 4.39 & 982 & 0.0 \\
+        CC~\cite{li2021contrastive} & Deep-SS & 0.243 & 0.241 & 0.587 & 0.107 & 0.149 & 0.265 & 42.0 & 4.96 & 931 & -5.2 \\
+        L2H~\cite{palumbo2024l2h} & Deep-SS & 0.036 & 0.032 & 0.096 & -0.001 & 0.058 & 0.034 & 0.1 & 10.13 & 982 & 0.0 \\
+        SwAV~\cite{caron2020swav}$^\dagger$ & Deep-SS & 0.033 & 0.033 & 0.000 & 0.000 & 0.129 & 0.065 & 100.0 & --- & 1 & -99.9 \\
+        \noalign{\vskip 2pt}
+        \rowcolor{gray!10}
+        \multicolumn{12}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Auto-$K$ Methods}} \\
+        \noalign{\vskip 1pt}
+        Leiden~\cite{traag2019leiden} & Auto-K & \underline{0.477} & \underline{0.476} & \underline{0.754} & 0.268 & 0.328 & \underline{0.593} & 97.4 & 2.62 & 587 & \textbf{-40.2} \\
+        Louvain~\cite{blondel2008louvain} & Auto-K & 0.473 & 0.472 & 0.716 & \underline{0.349} & \underline{0.373} & 0.466 & 100.0 & 2.53 & 162 & -83.5 \\
+        FINCH~\cite{sarfraz2019finch} & Auto-K & 0.416 & 0.415 & 0.701 & 0.219 & 0.261 & 0.502 & 94.4 & 3.15 & 431 & \underline{-56.1} \\
+        X-Means~\cite{pelleg2000x} & Auto-K & 0.231 & 0.229 & 0.659 & 0.050 & 0.128 & 0.000 & 66.1 & 2.91 & 1{,}964 & +100.0 \\
+        HDBSCAN~\cite{campello2013hdbscan} & Auto-K & 0.325 & 0.325 & 0.614 & 0.258 & 0.300 & 0.296 & 75.9 & 2.87 & 141 & -85.6 \\
+        TEMI~\cite{adaloglou2023temi} & Auto-K & 0.287 & 0.287 & 0.582 & 0.205 & 0.308 & 0.289 & 91.3 & \textbf{2.28} & 46 & -95.3 \\
+        DPGMM~\cite{blei2006variational} & Auto-K & 0.345 & 0.345 & 0.553 & 0.072 & 0.111 & 0.308 & \underline{100.0} & 2.60 & 118 & -88.0 \\
+        BIRCH~\cite{zhang1996birch} & Auto-K & 0.266 & 0.266 & 0.546 & 0.169 & 0.234 & 0.252 & \textbf{100.0} & \underline{2.42} & 40 & -95.9 \\
+        DECS~\cite{cheng2024decs} & Auto-K & 0.048 & 0.048 & 0.129 & 0.039 & 0.159 & 0.024 & 19.4 & 12.44 & 211 & -78.5 \\
+        DTIC~\cite{monnier2020dtn}$^\dagger$ & Auto-K & 0.033 & 0.033 & $<$0.001 & -0.000 & 0.129 & 0.065 & 50.0 & --- & 2 & -99.8 \\
+        DeepDPM~\cite{ronen2022deepdpm}$^\dagger$ & Auto-K & 0.033 & 0.033 & 0.000 & 0.000 & 0.129 & 0.065 & 100.0 & --- & 1 & -99.9 \\
+        ICCE~\cite{baydar2025icce}$^\dagger$ & Auto-K & 0.033 & 0.033 & 0.000 & 0.000 & 0.129 & 0.065 & 100.0 & --- & 1 & -99.9 \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.3em}
+
+  \raggedright
+  \footnotesize
+  \textit{Note:} B$^3$ = BCubed F1~\cite{amigo2009comparison}; ELM = Element-Centric F1~\cite{vanheusden2024elm}; NMI~\cite{vinh2010information}; ARI~\cite{hubert1985comparing}; FMI = Fowlkes--Mallows~\cite{fowlkes1983method}; TCQ = Taxonomic Cluster Quality (Purity$\times$Fragmentation$\times$Retrieval, Section~\ref{sec:supp_metric_definitions}); High\% = \% clusters with PhyCoh $\geq 0.8$; DB = Davies--Bouldin~\cite{davies1979cluster}. \textbf{Bold} = best; \underline{underline} = second best (excluding $^\dagger$degenerate methods with $K \leq 10$). $K_\text{Err}$ bold/underline restricted to Auto-$K$ methods.
+\end{table*}

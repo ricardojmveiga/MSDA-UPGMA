@@ -1,0 +1,3504 @@
+{
+  "metadata": {
+    "script": "msda_v10_ablation_v1.py",
+    "n_seeds": 25,
+    "oracle_K": {
+      "order": 68,
+      "family": 252,
+      "genus": 982,
+      "species": 2540
+    },
+    "rankme_species": 2646,
+    "go_threshold_pct": 20.0,
+    "variants": [
+      "Full_v10",
+      "Ablation_A_fixedL",
+      "Ablation_B_fixedBW",
+      "Ablation_C_both"
+    ]
+  },
+  "summary": {
+    "Full_v10": {
+      "n_total": 25,
+      "n_valid": 25,
+      "n_go_all": 25,
+      "go_rate_all": "25/25",
+      "order_median_error": 4.41,
+      "order_mean_error": 5.35,
+      "order_go_rate": "25/25",
+      "family_median_error": 3.97,
+      "family_mean_error": 5.08,
+      "family_go_rate": "25/25",
+      "genus_median_error": 5.3,
+      "genus_mean_error": 6.07,
+      "genus_go_rate": "25/25",
+      "species_median_error": 4.17,
+      "species_mean_error": 4.17,
+      "species_go_rate": "25/25"
+    },
+    "Ablation_A_fixedL": {
+      "n_total": 25,
+      "n_valid": 25,
+      "n_go_all": 25,
+      "go_rate_all": "25/25",
+      "order_median_error": 4.41,
+      "order_mean_error": 5.35,
+      "order_go_rate": "25/25",
+      "family_median_error": 3.97,
+      "family_mean_error": 5.08,
+      "family_go_rate": "25/25",
+      "genus_median_error": 5.3,
+      "genus_mean_error": 6.07,
+      "genus_go_rate": "25/25",
+      "species_median_error": 4.17,
+      "species_mean_error": 4.17,
+      "species_go_rate": "25/25"
+    },
+    "Ablation_B_fixedBW": {
+      "n_total": 25,
+      "n_valid": 25,
+      "n_go_all": 25,
+      "go_rate_all": "25/25",
+      "order_median_error": 4.41,
+      "order_mean_error": 4.88,
+      "order_go_rate": "25/25",
+      "family_median_error": 4.37,
+      "family_mean_error": 5.43,
+      "family_go_rate": "25/25",
+      "genus_median_error": 6.82,
+      "genus_mean_error": 7.22,
+      "genus_go_rate": "25/25",
+      "species_median_error": 4.17,
+      "species_mean_error": 4.17,
+      "species_go_rate": "25/25"
+    },
+    "Ablation_C_both": {
+      "n_total": 25,
+      "n_valid": 25,
+      "n_go_all": 25,
+      "go_rate_all": "25/25",
+      "order_median_error": 4.41,
+      "order_mean_error": 4.88,
+      "order_go_rate": "25/25",
+      "family_median_error": 4.37,
+      "family_mean_error": 5.43,
+      "family_go_rate": "25/25",
+      "genus_median_error": 6.82,
+      "genus_mean_error": 7.22,
+      "genus_go_rate": "25/25",
+      "species_median_error": 4.17,
+      "species_mean_error": 4.17,
+      "species_go_rate": "25/25"
+    }
+  },
+  "per_seed": {
+    "Full_v10": [
+      {
+        "seed": 42,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.3164108511378436,
+        "h_ISJ": 0.16800378816842793,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1050.0,
+            "K_oracle": 982,
+            "error_pct": 6.92,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 123,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.355930356074651,
+        "h_ISJ": 0.17138714102249328,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 247.0,
+            "K_oracle": 252,
+            "error_pct": 1.98,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 913.0,
+            "K_oracle": 982,
+            "error_pct": 7.03,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 456,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.540090514868887,
+        "h_ISJ": 0.18643994323413166,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 246.0,
+            "K_oracle": 252,
+            "error_pct": 2.38,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 949.0,
+            "K_oracle": 982,
+            "error_pct": 3.36,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 789,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.42927099976362,
+        "h_ISJ": 0.17751824244923003,
+        "levels": {
+          "order": {
+            "K_discovered": 70.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 228.0,
+            "K_oracle": 252,
+            "error_pct": 9.52,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 893.0,
+            "K_oracle": 982,
+            "error_pct": 9.06,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 2024,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.416627058448395,
+        "h_ISJ": 0.1764745580913204,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 250.0,
+            "K_oracle": 252,
+            "error_pct": 0.79,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 912.0,
+            "K_oracle": 982,
+            "error_pct": 7.13,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 100,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.49690834062726,
+        "h_ISJ": 0.18301066056508689,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 254.0,
+            "K_oracle": 252,
+            "error_pct": 0.79,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 997.0,
+            "K_oracle": 982,
+            "error_pct": 1.53,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 101,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4365121740624116,
+        "h_ISJ": 0.17811351596518915,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 248.0,
+            "K_oracle": 252,
+            "error_pct": 1.59,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 974.0,
+            "K_oracle": 982,
+            "error_pct": 0.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 102,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.3505699412391854,
+        "h_ISJ": 0.17093156538754972,
+        "levels": {
+          "order": {
+            "K_discovered": 71.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 260.0,
+            "K_oracle": 252,
+            "error_pct": 3.17,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1042.0,
+            "K_oracle": 982,
+            "error_pct": 6.11,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 103,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4693134732423987,
+        "h_ISJ": 0.18078803319000258,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 957.0,
+            "K_oracle": 982,
+            "error_pct": 2.55,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 104,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.516084451466603,
+        "h_ISJ": 0.18454078080812336,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 235.0,
+            "K_oracle": 252,
+            "error_pct": 6.75,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 891.0,
+            "K_oracle": 982,
+            "error_pct": 9.27,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 105,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4778129031786635,
+        "h_ISJ": 0.18147525544002677,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 234.0,
+            "K_oracle": 252,
+            "error_pct": 7.14,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 972.0,
+            "K_oracle": 982,
+            "error_pct": 1.02,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 106,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4134361102608426,
+        "h_ISJ": 0.1762103007894736,
+        "levels": {
+          "order": {
+            "K_discovered": 76.0,
+            "K_oracle": 68,
+            "error_pct": 11.76,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 259.0,
+            "K_oracle": 252,
+            "error_pct": 2.78,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1013.0,
+            "K_oracle": 982,
+            "error_pct": 3.16,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 107,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4812457970581594,
+        "h_ISJ": 0.18175215431421726,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 261.0,
+            "K_oracle": 252,
+            "error_pct": 3.57,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 999.0,
+            "K_oracle": 982,
+            "error_pct": 1.73,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 108,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.29919433463544,
+        "h_ISJ": 0.16651175445610822,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 266.0,
+            "K_oracle": 252,
+            "error_pct": 5.56,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1138.0,
+            "K_oracle": 982,
+            "error_pct": 15.89,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 109,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.55226638942707,
+        "h_ISJ": 0.18739634892131782,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 233.0,
+            "K_oracle": 252,
+            "error_pct": 7.54,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 911.0,
+            "K_oracle": 982,
+            "error_pct": 7.23,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 110,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4661518988039983,
+        "h_ISJ": 0.1805318000178479,
+        "levels": {
+          "order": {
+            "K_discovered": 62.0,
+            "K_oracle": 68,
+            "error_pct": 8.82,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 230.0,
+            "K_oracle": 252,
+            "error_pct": 8.73,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 866.0,
+            "K_oracle": 982,
+            "error_pct": 11.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 111,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.400407101736156,
+        "h_ISJ": 0.17512766973849636,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 235.0,
+            "K_oracle": 252,
+            "error_pct": 6.75,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1024.0,
+            "K_oracle": 982,
+            "error_pct": 4.28,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 112,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.442950502714032,
+        "h_ISJ": 0.1786413062416615,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 243.0,
+            "K_oracle": 252,
+            "error_pct": 3.57,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 917.0,
+            "K_oracle": 982,
+            "error_pct": 6.62,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 113,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.491788863841758,
+        "h_ISJ": 0.18260017435012443,
+        "levels": {
+          "order": {
+            "K_discovered": 71.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 251.0,
+            "K_oracle": 252,
+            "error_pct": 0.4,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1018.0,
+            "K_oracle": 982,
+            "error_pct": 3.67,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 114,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4590019803275682,
+        "h_ISJ": 0.17995111371446224,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 937.0,
+            "K_oracle": 982,
+            "error_pct": 4.58,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 115,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.5559171458550107,
+        "h_ISJ": 0.18768222408804208,
+        "levels": {
+          "order": {
+            "K_discovered": 60.0,
+            "K_oracle": 68,
+            "error_pct": 11.76,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 234.0,
+            "K_oracle": 252,
+            "error_pct": 7.14,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 881.0,
+            "K_oracle": 982,
+            "error_pct": 10.29,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 116,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.5916048037719124,
+        "h_ISJ": 0.19045545983701212,
+        "levels": {
+          "order": {
+            "K_discovered": 61.0,
+            "K_oracle": 68,
+            "error_pct": 10.29,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 218.0,
+            "K_oracle": 252,
+            "error_pct": 13.49,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 856.0,
+            "K_oracle": 982,
+            "error_pct": 12.83,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 117,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.4528266209133656,
+        "h_ISJ": 0.1794482164703396,
+        "levels": {
+          "order": {
+            "K_discovered": 62.0,
+            "K_oracle": 68,
+            "error_pct": 8.82,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 231.0,
+            "K_oracle": 252,
+            "error_pct": 8.33,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 933.0,
+            "K_oracle": 982,
+            "error_pct": 4.99,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 118,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.411946335421656,
+        "h_ISJ": 0.17608680592428597,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 243.0,
+            "K_oracle": 252,
+            "error_pct": 3.57,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1034.0,
+            "K_oracle": 982,
+            "error_pct": 5.3,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 119,
+        "variant": "Full_v10",
+        "L_star": 3,
+        "m": 2.29127747220049,
+        "h_ISJ": 0.16582190202984223,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 228.0,
+            "K_oracle": 252,
+            "error_pct": 9.52,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 938.0,
+            "K_oracle": 982,
+            "error_pct": 4.48,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      }
+    ],
+    "Ablation_A_fixedL": [
+      {
+        "seed": 42,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.3164108511378436,
+        "h_ISJ": 0.16800378816842793,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1050.0,
+            "K_oracle": 982,
+            "error_pct": 6.92,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 123,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.355930356074651,
+        "h_ISJ": 0.17138714102249328,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 247.0,
+            "K_oracle": 252,
+            "error_pct": 1.98,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 913.0,
+            "K_oracle": 982,
+            "error_pct": 7.03,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 456,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.540090514868887,
+        "h_ISJ": 0.18643994323413166,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 246.0,
+            "K_oracle": 252,
+            "error_pct": 2.38,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 949.0,
+            "K_oracle": 982,
+            "error_pct": 3.36,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 789,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.42927099976362,
+        "h_ISJ": 0.17751824244923003,
+        "levels": {
+          "order": {
+            "K_discovered": 70.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 228.0,
+            "K_oracle": 252,
+            "error_pct": 9.52,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 893.0,
+            "K_oracle": 982,
+            "error_pct": 9.06,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 2024,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.416627058448395,
+        "h_ISJ": 0.1764745580913204,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 250.0,
+            "K_oracle": 252,
+            "error_pct": 0.79,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 912.0,
+            "K_oracle": 982,
+            "error_pct": 7.13,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 100,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.49690834062726,
+        "h_ISJ": 0.18301066056508689,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 254.0,
+            "K_oracle": 252,
+            "error_pct": 0.79,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 997.0,
+            "K_oracle": 982,
+            "error_pct": 1.53,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 101,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4365121740624116,
+        "h_ISJ": 0.17811351596518915,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 248.0,
+            "K_oracle": 252,
+            "error_pct": 1.59,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 974.0,
+            "K_oracle": 982,
+            "error_pct": 0.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 102,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.3505699412391854,
+        "h_ISJ": 0.17093156538754972,
+        "levels": {
+          "order": {
+            "K_discovered": 71.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 260.0,
+            "K_oracle": 252,
+            "error_pct": 3.17,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1042.0,
+            "K_oracle": 982,
+            "error_pct": 6.11,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 103,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4693134732423987,
+        "h_ISJ": 0.18078803319000258,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 957.0,
+            "K_oracle": 982,
+            "error_pct": 2.55,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 104,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.516084451466603,
+        "h_ISJ": 0.18454078080812336,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 235.0,
+            "K_oracle": 252,
+            "error_pct": 6.75,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 891.0,
+            "K_oracle": 982,
+            "error_pct": 9.27,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 105,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4778129031786635,
+        "h_ISJ": 0.18147525544002677,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 234.0,
+            "K_oracle": 252,
+            "error_pct": 7.14,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 972.0,
+            "K_oracle": 982,
+            "error_pct": 1.02,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 106,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4134361102608426,
+        "h_ISJ": 0.1762103007894736,
+        "levels": {
+          "order": {
+            "K_discovered": 76.0,
+            "K_oracle": 68,
+            "error_pct": 11.76,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 259.0,
+            "K_oracle": 252,
+            "error_pct": 2.78,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1013.0,
+            "K_oracle": 982,
+            "error_pct": 3.16,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 107,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4812457970581594,
+        "h_ISJ": 0.18175215431421726,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 261.0,
+            "K_oracle": 252,
+            "error_pct": 3.57,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 999.0,
+            "K_oracle": 982,
+            "error_pct": 1.73,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 108,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.29919433463544,
+        "h_ISJ": 0.16651175445610822,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 266.0,
+            "K_oracle": 252,
+            "error_pct": 5.56,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1138.0,
+            "K_oracle": 982,
+            "error_pct": 15.89,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 109,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.55226638942707,
+        "h_ISJ": 0.18739634892131782,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 233.0,
+            "K_oracle": 252,
+            "error_pct": 7.54,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 911.0,
+            "K_oracle": 982,
+            "error_pct": 7.23,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 110,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4661518988039983,
+        "h_ISJ": 0.1805318000178479,
+        "levels": {
+          "order": {
+            "K_discovered": 62.0,
+            "K_oracle": 68,
+            "error_pct": 8.82,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 230.0,
+            "K_oracle": 252,
+            "error_pct": 8.73,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 866.0,
+            "K_oracle": 982,
+            "error_pct": 11.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 111,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.400407101736156,
+        "h_ISJ": 0.17512766973849636,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 235.0,
+            "K_oracle": 252,
+            "error_pct": 6.75,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1024.0,
+            "K_oracle": 982,
+            "error_pct": 4.28,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 112,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.442950502714032,
+        "h_ISJ": 0.1786413062416615,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 243.0,
+            "K_oracle": 252,
+            "error_pct": 3.57,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 917.0,
+            "K_oracle": 982,
+            "error_pct": 6.62,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 113,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.491788863841758,
+        "h_ISJ": 0.18260017435012443,
+        "levels": {
+          "order": {
+            "K_discovered": 71.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 251.0,
+            "K_oracle": 252,
+            "error_pct": 0.4,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1018.0,
+            "K_oracle": 982,
+            "error_pct": 3.67,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 114,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4590019803275682,
+        "h_ISJ": 0.17995111371446224,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 937.0,
+            "K_oracle": 982,
+            "error_pct": 4.58,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 115,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.5559171458550107,
+        "h_ISJ": 0.18768222408804208,
+        "levels": {
+          "order": {
+            "K_discovered": 60.0,
+            "K_oracle": 68,
+            "error_pct": 11.76,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 234.0,
+            "K_oracle": 252,
+            "error_pct": 7.14,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 881.0,
+            "K_oracle": 982,
+            "error_pct": 10.29,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 116,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.5916048037719124,
+        "h_ISJ": 0.19045545983701212,
+        "levels": {
+          "order": {
+            "K_discovered": 61.0,
+            "K_oracle": 68,
+            "error_pct": 10.29,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 218.0,
+            "K_oracle": 252,
+            "error_pct": 13.49,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 856.0,
+            "K_oracle": 982,
+            "error_pct": 12.83,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 117,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.4528266209133656,
+        "h_ISJ": 0.1794482164703396,
+        "levels": {
+          "order": {
+            "K_discovered": 62.0,
+            "K_oracle": 68,
+            "error_pct": 8.82,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 231.0,
+            "K_oracle": 252,
+            "error_pct": 8.33,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 933.0,
+            "K_oracle": 982,
+            "error_pct": 4.99,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 118,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.411946335421656,
+        "h_ISJ": 0.17608680592428597,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 243.0,
+            "K_oracle": 252,
+            "error_pct": 3.57,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1034.0,
+            "K_oracle": 982,
+            "error_pct": 5.3,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 119,
+        "variant": "Ablation_A_fixedL",
+        "L_star": 3,
+        "m": 2.29127747220049,
+        "h_ISJ": 0.16582190202984223,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 228.0,
+            "K_oracle": 252,
+            "error_pct": 9.52,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 938.0,
+            "K_oracle": 982,
+            "error_pct": 4.48,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      }
+    ],
+    "Ablation_B_fixedBW": [
+      {
+        "seed": 42,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6223988786855545,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 70.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 257.0,
+            "K_oracle": 252,
+            "error_pct": 1.98,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1049.0,
+            "K_oracle": 982,
+            "error_pct": 6.82,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 123,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6882811733574017,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 227.0,
+            "K_oracle": 252,
+            "error_pct": 9.92,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 848.0,
+            "K_oracle": 982,
+            "error_pct": 13.65,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 456,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.769263390452076,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 244.0,
+            "K_oracle": 252,
+            "error_pct": 3.17,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 928.0,
+            "K_oracle": 982,
+            "error_pct": 5.5,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 789,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6623770234607824,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 72.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 245.0,
+            "K_oracle": 252,
+            "error_pct": 2.78,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 897.0,
+            "K_oracle": 982,
+            "error_pct": 8.66,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 2024,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.624859407501858,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 226.0,
+            "K_oracle": 252,
+            "error_pct": 10.32,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 853.0,
+            "K_oracle": 982,
+            "error_pct": 13.14,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 100,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.692539209070311,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 247.0,
+            "K_oracle": 252,
+            "error_pct": 1.98,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 930.0,
+            "K_oracle": 982,
+            "error_pct": 5.3,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 101,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6344666467784394,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 251.0,
+            "K_oracle": 252,
+            "error_pct": 0.4,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 996.0,
+            "K_oracle": 982,
+            "error_pct": 1.43,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 102,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6238433128608714,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 75.0,
+            "K_oracle": 68,
+            "error_pct": 10.29,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 274.0,
+            "K_oracle": 252,
+            "error_pct": 8.73,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 990.0,
+            "K_oracle": 982,
+            "error_pct": 0.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 103,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6881273699391697,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 935.0,
+            "K_oracle": 982,
+            "error_pct": 4.79,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 104,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.7195390893461533,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 234.0,
+            "K_oracle": 252,
+            "error_pct": 7.14,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 890.0,
+            "K_oracle": 982,
+            "error_pct": 9.37,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 105,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.619965780410424,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 237.0,
+            "K_oracle": 252,
+            "error_pct": 5.95,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 945.0,
+            "K_oracle": 982,
+            "error_pct": 3.77,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 106,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6284308746747165,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 79.0,
+            "K_oracle": 68,
+            "error_pct": 16.18,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 267.0,
+            "K_oracle": 252,
+            "error_pct": 5.95,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 978.0,
+            "K_oracle": 982,
+            "error_pct": 0.41,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 107,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.743237478539212,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 250.0,
+            "K_oracle": 252,
+            "error_pct": 0.79,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 930.0,
+            "K_oracle": 982,
+            "error_pct": 5.3,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 108,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6134168795891934,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 73.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 286.0,
+            "K_oracle": 252,
+            "error_pct": 13.49,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1065.0,
+            "K_oracle": 982,
+            "error_pct": 8.45,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 109,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.7180719540373453,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 236.0,
+            "K_oracle": 252,
+            "error_pct": 6.35,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 901.0,
+            "K_oracle": 982,
+            "error_pct": 8.25,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 110,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.594840030509178,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 227.0,
+            "K_oracle": 252,
+            "error_pct": 9.92,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 843.0,
+            "K_oracle": 982,
+            "error_pct": 14.15,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 111,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.695844727661398,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 253.0,
+            "K_oracle": 252,
+            "error_pct": 0.4,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 990.0,
+            "K_oracle": 982,
+            "error_pct": 0.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 112,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6337604022466694,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 241.0,
+            "K_oracle": 252,
+            "error_pct": 4.37,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 836.0,
+            "K_oracle": 982,
+            "error_pct": 14.87,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 113,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6381657756338344,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 71.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 258.0,
+            "K_oracle": 252,
+            "error_pct": 2.38,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 999.0,
+            "K_oracle": 982,
+            "error_pct": 1.73,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 114,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.707546447504472,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 248.0,
+            "K_oracle": 252,
+            "error_pct": 1.59,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 915.0,
+            "K_oracle": 982,
+            "error_pct": 6.82,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 115,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.7360732972225974,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 237.0,
+            "K_oracle": 252,
+            "error_pct": 5.95,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 862.0,
+            "K_oracle": 982,
+            "error_pct": 12.22,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 116,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.7760170570769747,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 62.0,
+            "K_oracle": 68,
+            "error_pct": 8.82,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 223.0,
+            "K_oracle": 252,
+            "error_pct": 11.51,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 844.0,
+            "K_oracle": 982,
+            "error_pct": 14.05,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 117,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.7196243710332455,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 241.0,
+            "K_oracle": 252,
+            "error_pct": 4.37,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 903.0,
+            "K_oracle": 982,
+            "error_pct": 8.04,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 118,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6686865098796857,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 248.0,
+            "K_oracle": 252,
+            "error_pct": 1.59,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 993.0,
+            "K_oracle": 982,
+            "error_pct": 1.12,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 119,
+        "variant": "Ablation_B_fixedBW",
+        "L_star": 3,
+        "m": 2.6073401544774057,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 225.0,
+            "K_oracle": 252,
+            "error_pct": 10.71,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 874.0,
+            "K_oracle": 982,
+            "error_pct": 11.0,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      }
+    ],
+    "Ablation_C_both": [
+      {
+        "seed": 42,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6223988786855545,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 70.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 257.0,
+            "K_oracle": 252,
+            "error_pct": 1.98,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1049.0,
+            "K_oracle": 982,
+            "error_pct": 6.82,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 123,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6882811733574017,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 227.0,
+            "K_oracle": 252,
+            "error_pct": 9.92,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 848.0,
+            "K_oracle": 982,
+            "error_pct": 13.65,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 456,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.769263390452076,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 244.0,
+            "K_oracle": 252,
+            "error_pct": 3.17,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 928.0,
+            "K_oracle": 982,
+            "error_pct": 5.5,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 789,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6623770234607824,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 72.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 245.0,
+            "K_oracle": 252,
+            "error_pct": 2.78,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 897.0,
+            "K_oracle": 982,
+            "error_pct": 8.66,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 2024,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.624859407501858,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 226.0,
+            "K_oracle": 252,
+            "error_pct": 10.32,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 853.0,
+            "K_oracle": 982,
+            "error_pct": 13.14,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 100,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.692539209070311,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 247.0,
+            "K_oracle": 252,
+            "error_pct": 1.98,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 930.0,
+            "K_oracle": 982,
+            "error_pct": 5.3,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 101,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6344666467784394,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 251.0,
+            "K_oracle": 252,
+            "error_pct": 0.4,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 996.0,
+            "K_oracle": 982,
+            "error_pct": 1.43,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 102,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6238433128608714,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 75.0,
+            "K_oracle": 68,
+            "error_pct": 10.29,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 274.0,
+            "K_oracle": 252,
+            "error_pct": 8.73,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 990.0,
+            "K_oracle": 982,
+            "error_pct": 0.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 103,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6881273699391697,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 242.0,
+            "K_oracle": 252,
+            "error_pct": 3.97,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 935.0,
+            "K_oracle": 982,
+            "error_pct": 4.79,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 104,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.7195390893461533,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 234.0,
+            "K_oracle": 252,
+            "error_pct": 7.14,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 890.0,
+            "K_oracle": 982,
+            "error_pct": 9.37,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 105,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.619965780410424,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 237.0,
+            "K_oracle": 252,
+            "error_pct": 5.95,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 945.0,
+            "K_oracle": 982,
+            "error_pct": 3.77,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 106,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6284308746747165,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 79.0,
+            "K_oracle": 68,
+            "error_pct": 16.18,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 267.0,
+            "K_oracle": 252,
+            "error_pct": 5.95,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 978.0,
+            "K_oracle": 982,
+            "error_pct": 0.41,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 107,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.743237478539212,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 250.0,
+            "K_oracle": 252,
+            "error_pct": 0.79,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 930.0,
+            "K_oracle": 982,
+            "error_pct": 5.3,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 108,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6134168795891934,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 73.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 286.0,
+            "K_oracle": 252,
+            "error_pct": 13.49,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 1065.0,
+            "K_oracle": 982,
+            "error_pct": 8.45,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 109,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.7180719540373453,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 236.0,
+            "K_oracle": 252,
+            "error_pct": 6.35,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 901.0,
+            "K_oracle": 982,
+            "error_pct": 8.25,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 110,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.594840030509178,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 227.0,
+            "K_oracle": 252,
+            "error_pct": 9.92,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 843.0,
+            "K_oracle": 982,
+            "error_pct": 14.15,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 111,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.695844727661398,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 66.0,
+            "K_oracle": 68,
+            "error_pct": 2.94,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 253.0,
+            "K_oracle": 252,
+            "error_pct": 0.4,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 990.0,
+            "K_oracle": 982,
+            "error_pct": 0.81,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 112,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6337604022466694,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 241.0,
+            "K_oracle": 252,
+            "error_pct": 4.37,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 836.0,
+            "K_oracle": 982,
+            "error_pct": 14.87,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 113,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6381657756338344,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 71.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 258.0,
+            "K_oracle": 252,
+            "error_pct": 2.38,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 999.0,
+            "K_oracle": 982,
+            "error_pct": 1.73,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 114,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.707546447504472,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 69.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 248.0,
+            "K_oracle": 252,
+            "error_pct": 1.59,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 915.0,
+            "K_oracle": 982,
+            "error_pct": 6.82,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 115,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.7360732972225974,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 63.0,
+            "K_oracle": 68,
+            "error_pct": 7.35,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 237.0,
+            "K_oracle": 252,
+            "error_pct": 5.95,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 862.0,
+            "K_oracle": 982,
+            "error_pct": 12.22,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 116,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.7760170570769747,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 62.0,
+            "K_oracle": 68,
+            "error_pct": 8.82,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 223.0,
+            "K_oracle": 252,
+            "error_pct": 11.51,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 844.0,
+            "K_oracle": 982,
+            "error_pct": 14.05,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 117,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.7196243710332455,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 64.0,
+            "K_oracle": 68,
+            "error_pct": 5.88,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 241.0,
+            "K_oracle": 252,
+            "error_pct": 4.37,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 903.0,
+            "K_oracle": 982,
+            "error_pct": 8.04,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 118,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6686865098796857,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 65.0,
+            "K_oracle": 68,
+            "error_pct": 4.41,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 248.0,
+            "K_oracle": 252,
+            "error_pct": 1.59,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 993.0,
+            "K_oracle": 982,
+            "error_pct": 1.12,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      },
+      {
+        "seed": 119,
+        "variant": "Ablation_C_both",
+        "L_star": 3,
+        "m": 2.6073401544774057,
+        "h_ISJ": null,
+        "levels": {
+          "order": {
+            "K_discovered": 67.0,
+            "K_oracle": 68,
+            "error_pct": 1.47,
+            "go": true
+          },
+          "family": {
+            "K_discovered": 225.0,
+            "K_oracle": 252,
+            "error_pct": 10.71,
+            "go": true
+          },
+          "genus": {
+            "K_discovered": 874.0,
+            "K_oracle": 982,
+            "error_pct": 11.0,
+            "go": true
+          },
+          "species": {
+            "K_discovered": 2646.0,
+            "K_oracle": 2540,
+            "error_pct": 4.17,
+            "go": true
+          }
+        },
+        "go_all": true
+      }
+    ]
+  }
+}

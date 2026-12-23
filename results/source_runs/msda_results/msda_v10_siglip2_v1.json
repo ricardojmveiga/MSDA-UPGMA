@@ -1,0 +1,175 @@
+{
+  "method": "MSDA_v10_SigLIP2",
+  "backbone": "SigLIP-2 So400m (google/siglip2-so400m-patch14-384)",
+  "dim": 1152,
+  "description": "Contrastive vision-language, 400M params, 384px",
+  "oracle_K": {
+    "order": 68,
+    "family": 252,
+    "genus": 982,
+    "species": 2540
+  },
+  "go_rate": "0/5",
+  "results": [
+    {
+      "seed": 42,
+      "version": "v10",
+      "discovered": {
+        "order": 29,
+        "family": 92,
+        "genus": 224,
+        "species": 504
+      },
+      "errors": {
+        "order": 57.35,
+        "family": 63.49,
+        "genus": 77.19,
+        "species": 80.16
+      },
+      "go": "NO-GO",
+      "failed_levels": [
+        "order",
+        "family",
+        "genus"
+      ],
+      "L_star": 3,
+      "K_species": 504,
+      "h_ISJ": 0.088211,
+      "m_adaptive": 1.5543,
+      "centers_K": [
+        25,
+        87,
+        232
+      ],
+      "n_signals": 124
+    },
+    {
+      "seed": 123,
+      "version": "v10",
+      "discovered": {
+        "order": 27,
+        "family": 90,
+        "genus": 229,
+        "species": 504
+      },
+      "errors": {
+        "order": 60.29,
+        "family": 64.29,
+        "genus": 76.68,
+        "species": 80.16
+      },
+      "go": "NO-GO",
+      "failed_levels": [
+        "order",
+        "family",
+        "genus"
+      ],
+      "L_star": 3,
+      "K_species": 504,
+      "h_ISJ": 0.084294,
+      "m_adaptive": 1.5242,
+      "centers_K": [
+        25,
+        88,
+        239
+      ],
+      "n_signals": 127
+    },
+    {
+      "seed": 456,
+      "version": "v10",
+      "discovered": {
+        "order": 31,
+        "family": 89,
+        "genus": 238,
+        "species": 504
+      },
+      "errors": {
+        "order": 54.41,
+        "family": 64.68,
+        "genus": 75.76,
+        "species": 80.16
+      },
+      "go": "NO-GO",
+      "failed_levels": [
+        "order",
+        "family",
+        "genus"
+      ],
+      "L_star": 3,
+      "K_species": 504,
+      "h_ISJ": 0.08965,
+      "m_adaptive": 1.5656,
+      "centers_K": [
+        27,
+        96,
+        258
+      ],
+      "n_signals": 140
+    },
+    {
+      "seed": 789,
+      "version": "v10",
+      "discovered": {
+        "order": 33,
+        "family": 97,
+        "genus": 243,
+        "species": 504
+      },
+      "errors": {
+        "order": 51.47,
+        "family": 61.51,
+        "genus": 75.25,
+        "species": 80.16
+      },
+      "go": "NO-GO",
+      "failed_levels": [
+        "order",
+        "family",
+        "genus"
+      ],
+      "L_star": 3,
+      "K_species": 504,
+      "h_ISJ": 0.084109,
+      "m_adaptive": 1.5228,
+      "centers_K": [
+        30,
+        94,
+        233
+      ],
+      "n_signals": 116
+    },
+    {
+      "seed": 2024,
+      "version": "v10",
+      "discovered": {
+        "order": 35,
+        "family": 100,
+        "genus": 257,
+        "species": 504
+      },
+      "errors": {
+        "order": 48.53,
+        "family": 60.32,
+        "genus": 73.83,
+        "species": 80.16
+      },
+      "go": "NO-GO",
+      "failed_levels": [
+        "order",
+        "family",
+        "genus"
+      ],
+      "L_star": 3,
+      "K_species": 504,
+      "h_ISJ": 0.095142,
+      "m_adaptive": 1.6092,
+      "centers_K": [
+        28,
+        94,
+        256
+      ],
+      "n_signals": 126
+    }
+  ]
+}

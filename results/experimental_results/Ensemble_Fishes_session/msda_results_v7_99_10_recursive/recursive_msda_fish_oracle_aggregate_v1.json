@@ -1,0 +1,36 @@
+{
+  "dataset": "fish",
+  "source_tag": "oracle",
+  "n_subclusters": 982,
+  "n_images": 391374,
+  "oracle_K_species": 2540,
+  "K_hat_total": 6115,
+  "metrics": {
+    "NMI": 0.8294515083990343,
+    "AMI": 0.7765479271686404,
+    "ARI": 0.24407224384330045,
+    "N_valid": 391374
+  },
+  "flags": {
+    "OK": 976,
+    "SKIP": 4,
+    "UNDER": 2
+  },
+  "frac_over": 0.0,
+  "frac_under": 0.002036659877800407,
+  "frac_skip": 0.004073319755600814,
+  "gate": {
+    "NMI_min": 0.7,
+    "ARI_min": null,
+    "K_hat_range": [
+      1778,
+      3810
+    ],
+    "frac_over_max": 0.2,
+    "frac_under_max": 0.3
+  },
+  "verdict": "FAIL",
+  "gate_fail_reasons": [
+    "K_hat_total 6115 outside [1778, 3810]"
+  ]
+}

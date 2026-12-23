@@ -1,0 +1,4929 @@
+{
+  "metadata": {
+    "input_csv": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/00_embeddings/metadata/species_taxonomy_table.csv",
+    "image_dir": "<CRESCO8_ROOT>/PFS/ltmp/ensemble_dataset_rjmv/images",
+    "runtime_seconds": 10.0,
+    "script": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/00_embeddings/metadata/validate_taxonomy.py"
+  },
+  "summary": {
+    "total_species": 2540,
+    "total_genera": 982,
+    "total_families": 255,
+    "total_orders": 50,
+    "total_classes": 5,
+    "total_phyla": 1,
+    "classes": [
+      "Actinopterygii",
+      "Dipneusti",
+      "Elasmobranchii",
+      "Holocephali",
+      "Petromyzonti"
+    ],
+    "phyla": [
+      "Chordata"
+    ],
+    "avg_species_per_genus": 2.59,
+    "avg_species_per_family": 9.96,
+    "avg_species_per_order": 50.8,
+    "avg_genera_per_family": 3.85,
+    "avg_families_per_order": 5.1
+  },
+  "check_1_binomial_names": {
+    "total_species": 2540,
+    "valid_binomial": 2540,
+    "issues": [],
+    "more_than_2_words": [],
+    "starts_lowercase": [],
+    "special_characters": [],
+    "has_digits": [],
+    "single_word": [],
+    "empty_names": [],
+    "issue_count": 0
+  },
+  "check_2_genus_consistency": {
+    "total_checked": 2540,
+    "consistent": 2536,
+    "mismatches": [
+      {
+        "row": 210,
+        "species": "Antennarius coccineus",
+        "genus_from_name": "Antennarius",
+        "genus_column": "Antennatus"
+      },
+      {
+        "row": 385,
+        "species": "Caranx bartholomaei",
+        "genus_from_name": "Caranx",
+        "genus_column": "Carangoides"
+      },
+      {
+        "row": 516,
+        "species": "Chaetodon modestus",
+        "genus_from_name": "Chaetodon",
+        "genus_column": "Roa"
+      },
+      {
+        "row": 2483,
+        "species": "Urobatis halleri",
+        "genus_from_name": "Urobatis",
+        "genus_column": "Urolophus"
+      }
+    ],
+    "mismatch_count": 4
+  },
+  "check_3_family_genus": {
+    "total_genera": 982,
+    "consistent_genera": 982,
+    "inconsistent_genera": 0,
+    "inconsistencies": []
+  },
+  "check_4_order_family": {
+    "total_families": 255,
+    "consistent_families": 254,
+    "inconsistent_families": 1,
+    "inconsistencies": [
+      {
+        "family": "Osphronemidae",
+        "orders": [
+          "Anabantiformes",
+          "Perciformes"
+        ],
+        "genera_in_family": [
+          "Betta",
+          "Ctenops",
+          "Luciocephalus",
+          "Macropodus",
+          "Osphronemus",
+          "Parasphaerichthys",
+          "Sphaerichthys",
+          "Trichogaster",
+          "Trichopodus",
+          "Trichopsis"
+        ]
+      }
+    ]
+  },
+  "check_5_duplicates": {
+    "exact_duplicates": [],
+    "near_duplicates_dist1": [],
+    "near_duplicates_dist2": [
+      {
+        "species_1": "Abalistes stellaris",
+        "species_2": "Abalistes stellatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Bodianus bimaculatus",
+        "species_2": "Bodianus unimaculatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Centropyge abei",
+        "species_2": "Centropyge argi",
+        "distance": 2
+      },
+      {
+        "species_1": "Chaetodon trifascialis",
+        "species_2": "Chaetodon trifasciatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Cheilinus lunulatus",
+        "species_2": "Cheilinus undulatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Chromis agilis",
+        "species_2": "Chromis analis",
+        "distance": 2
+      },
+      {
+        "species_1": "Chromis analis",
+        "species_2": "Chromis ovalis",
+        "distance": 2
+      },
+      {
+        "species_1": "Chromis limbata",
+        "species_2": "Chromis lineata",
+        "distance": 2
+      },
+      {
+        "species_1": "Epinephelus akaara",
+        "species_2": "Epinephelus awoara",
+        "distance": 2
+      },
+      {
+        "species_1": "Hyphessobrycon rosaceus",
+        "species_2": "Hyphessobrycon roseus",
+        "distance": 2
+      },
+      {
+        "species_1": "Lutjanus biguttatus",
+        "species_2": "Lutjanus guttatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Nannostomus bifasciatus",
+        "species_2": "Nannostomus trifasciatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Nannostomus bifasciatus",
+        "species_2": "Nannostomus unifasciatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Nannostomus trifasciatus",
+        "species_2": "Nannostomus unifasciatus",
+        "distance": 2
+      },
+      {
+        "species_1": "Scolopsis bilineata",
+        "species_2": "Scolopsis lineata",
+        "distance": 2
+      },
+      {
+        "species_1": "Chaetodon fasciatus",
+        "species_2": "Choerodon fasciatus",
+        "distance": 2,
+        "cross_genus": true
+      }
+    ],
+    "total_species": 2540,
+    "unique_species": 2540,
+    "exact_duplicate_count": 0,
+    "near_duplicate_dist1_count": 0,
+    "near_duplicate_dist2_count": 16
+  },
+  "check_6_singletons": {
+    "total_genera": 982,
+    "total_families": 255,
+    "total_orders": 50,
+    "singleton_genera_count": 582,
+    "singleton_genera": [
+      {
+        "genus": "Abactochromis",
+        "species": [
+          "Abactochromis labrosus"
+        ]
+      },
+      {
+        "genus": "Ablennes",
+        "species": [
+          "Ablennes hians"
+        ]
+      },
+      {
+        "genus": "Abramis",
+        "species": [
+          "Abramis brama"
+        ]
+      },
+      {
+        "genus": "Abramites",
+        "species": [
+          "Abramites hypselonotus"
+        ]
+      },
+      {
+        "genus": "Acantharchus",
+        "species": [
+          "Acantharchus pomotis"
+        ]
+      },
+      {
+        "genus": "Acanthemblemaria",
+        "species": [
+          "Acanthemblemaria aspera"
+        ]
+      },
+      {
+        "genus": "Acanthicus",
+        "species": [
+          "Acanthicus hystrix"
+        ]
+      },
+      {
+        "genus": "Acanthochromis",
+        "species": [
+          "Acanthochromis polyacanthus"
+        ]
+      },
+      {
+        "genus": "Acanthocobitis",
+        "species": [
+          "Acanthocobitis botia"
+        ]
+      },
+      {
+        "genus": "Acanthocybium",
+        "species": [
+          "Acanthocybium solandri"
+        ]
+      },
+      {
+        "genus": "Acanthogobius",
+        "species": [
+          "Acanthogobius flavimanus"
+        ]
+      },
+      {
+        "genus": "Acantholabrus",
+        "species": [
+          "Acantholabrus palloni"
+        ]
+      },
+      {
+        "genus": "Acarichthys",
+        "species": [
+          "Acarichthys heckelii"
+        ]
+      },
+      {
+        "genus": "Acestrorhynchus",
+        "species": [
+          "Acestrorhynchus falcatus"
+        ]
+      },
+      {
+        "genus": "Aeoliscus",
+        "species": [
+          "Aeoliscus strigatus"
+        ]
+      },
+      {
+        "genus": "Aequidens",
+        "species": [
+          "Aequidens diadema"
+        ]
+      },
+      {
+        "genus": "Aetapcus",
+        "species": [
+          "Aetapcus maculatus"
+        ]
+      },
+      {
+        "genus": "Aethaloperca",
+        "species": [
+          "Aethaloperca rogaa"
+        ]
+      },
+      {
+        "genus": "Aetomylaeus",
+        "species": [
+          "Aetomylaeus vespertilio"
+        ]
+      },
+      {
+        "genus": "Alburnus",
+        "species": [
+          "Alburnus akili"
+        ]
+      },
+      {
+        "genus": "Alepocephalus",
+        "species": [
+          "Alepocephalus agassizii"
+        ]
+      },
+      {
+        "genus": "Allenbatrachus",
+        "species": [
+          "Allenbatrachus grunniens"
+        ]
+      },
+      {
+        "genus": "Allocareproctus",
+        "species": [
+          "Allocareproctus jordani"
+        ]
+      },
+      {
+        "genus": "Alloclinus",
+        "species": [
+          "Alloclinus holderi"
+        ]
+      },
+      {
+        "genus": "Allodontichthys",
+        "species": [
+          "Allodontichthys tamazulae"
+        ]
+      },
+      {
+        "genus": "Allothunnus",
+        "species": [
+          "Allothunnus fallai"
+        ]
+      },
+      {
+        "genus": "Allotoca",
+        "species": [
+          "Allotoca maculata"
+        ]
+      },
+      {
+        "genus": "Alopias",
+        "species": [
+          "Alopias pelagicus"
+        ]
+      },
+      {
+        "genus": "Alticorpus",
+        "species": [
+          "Alticorpus macrocleithrum"
+        ]
+      },
+      {
+        "genus": "Amanses",
+        "species": [
+          "Amanses scopas"
+        ]
+      },
+      {
+        "genus": "Ambastaia",
+        "species": [
+          "Ambastaia sidthimunki"
+        ]
+      },
+      {
+        "genus": "Ambloplites",
+        "species": [
+          "Ambloplites rupestris"
+        ]
+      },
+      {
+        "genus": "Amblypomacentrus",
+        "species": [
+          "Amblypomacentrus breviceps"
+        ]
+      },
+      {
+        "genus": "Amblyraja",
+        "species": [
+          "Amblyraja hyperborea"
+        ]
+      },
+      {
+        "genus": "Amia",
+        "species": [
+          "Amia calva"
+        ]
+      },
+      {
+        "genus": "Ammotretis",
+        "species": [
+          "Ammotretis elongatus"
+        ]
+      },
+      {
+        "genus": "Amoya",
+        "species": [
+          "Amoya madraspatensis"
+        ]
+      },
+      {
+        "genus": "Amphichaetodon",
+        "species": [
+          "Amphichaetodon howensis"
+        ]
+      },
+      {
+        "genus": "Anabas",
+        "species": [
+          "Anabas testudineus"
+        ]
+      },
+      {
+        "genus": "Anableps",
+        "species": [
+          "Anableps microlepis"
+        ]
+      },
+      {
+        "genus": "Anablepsoides",
+        "species": [
+          "Anablepsoides hartii"
+        ]
+      },
+      {
+        "genus": "Anacanthus",
+        "species": [
+          "Anacanthus barbatus"
+        ]
+      },
+      {
+        "genus": "Anodontostoma",
+        "species": [
+          "Anodontostoma chacunda"
+        ]
+      },
+      {
+        "genus": "Anomalops",
+        "species": [
+          "Anomalops katoptron"
+        ]
+      },
+      {
+        "genus": "Anoplogaster",
+        "species": [
+          "Anoplogaster cornuta"
+        ]
+      },
+      {
+        "genus": "Anoxypristis",
+        "species": [
+          "Anoxypristis cuspidata"
+        ]
+      },
+      {
+        "genus": "Antennatus",
+        "species": [
+          "Antennarius coccineus"
+        ]
+      },
+      {
+        "genus": "Antigonia",
+        "species": [
+          "Antigonia capros"
+        ]
+      },
+      {
+        "genus": "Anyperodon",
+        "species": [
+          "Anyperodon leucogrammicus"
+        ]
+      },
+      {
+        "genus": "Apareiodon",
+        "species": [
+          "Apareiodon affinis"
+        ]
+      },
+      {
+        "genus": "Apeltes",
+        "species": [
+          "Apeltes quadracus"
+        ]
+      },
+      {
+        "genus": "Aphredoderus",
+        "species": [
+          "Aphredoderus sayanus"
+        ]
+      },
+      {
+        "genus": "Apistus",
+        "species": [
+          "Apistus carinatus"
+        ]
+      },
+      {
+        "genus": "Aplodinotus",
+        "species": [
+          "Aplodinotus grunniens"
+        ]
+      },
+      {
+        "genus": "Aporops",
+        "species": [
+          "Aporops bilinearis"
+        ]
+      },
+      {
+        "genus": "Aprion",
+        "species": [
+          "Aprion virescens"
+        ]
+      },
+      {
+        "genus": "Aptychotrema",
+        "species": [
+          "Aptychotrema rostrata"
+        ]
+      },
+      {
+        "genus": "Archosargus",
+        "species": [
+          "Archosargus probatocephalus"
+        ]
+      },
+      {
+        "genus": "Ariopsis",
+        "species": [
+          "Ariopsis felis"
+        ]
+      },
+      {
+        "genus": "Aseraggodes",
+        "species": [
+          "Aseraggodes bahamondei"
+        ]
+      },
+      {
+        "genus": "Atelomycterus",
+        "species": [
+          "Atelomycterus marmoratus"
+        ]
+      },
+      {
+        "genus": "Atule",
+        "species": [
+          "Atule mate"
+        ]
+      },
+      {
+        "genus": "Atypichthys",
+        "species": [
+          "Atypichthys strigatus"
+        ]
+      },
+      {
+        "genus": "Balistapus",
+        "species": [
+          "Balistapus undulatus"
+        ]
+      },
+      {
+        "genus": "Ballerus",
+        "species": [
+          "Ballerus sapa"
+        ]
+      },
+      {
+        "genus": "Bathyraja",
+        "species": [
+          "Bathyraja richardsoni"
+        ]
+      },
+      {
+        "genus": "Bathysaurus",
+        "species": [
+          "Bathysaurus ferox"
+        ]
+      },
+      {
+        "genus": "Bathytoshia",
+        "species": [
+          "Bathytoshia brevicaudata"
+        ]
+      },
+      {
+        "genus": "Batrachomoeus",
+        "species": [
+          "Batrachomoeus dubius"
+        ]
+      },
+      {
+        "genus": "Belonepterygion",
+        "species": [
+          "Belonepterygion fasciolatum"
+        ]
+      },
+      {
+        "genus": "Betta",
+        "species": [
+          "Betta macrostoma"
+        ]
+      },
+      {
+        "genus": "Bidyanus",
+        "species": [
+          "Bidyanus bidyanus"
+        ]
+      },
+      {
+        "genus": "Bolbometopon",
+        "species": [
+          "Bolbometopon muricatum"
+        ]
+      },
+      {
+        "genus": "Boleophthalmus",
+        "species": [
+          "Boleophthalmus caeruleomaculatus"
+        ]
+      },
+      {
+        "genus": "Boops",
+        "species": [
+          "Boops boops"
+        ]
+      },
+      {
+        "genus": "Brachaelurus",
+        "species": [
+          "Brachaelurus waddi"
+        ]
+      },
+      {
+        "genus": "Brachaluteres",
+        "species": [
+          "Brachaluteres jacksonianus"
+        ]
+      },
+      {
+        "genus": "Brachionichthys",
+        "species": [
+          "Brachionichthys hirsutus"
+        ]
+      },
+      {
+        "genus": "Brachyplatystoma",
+        "species": [
+          "Brachyplatystoma juruense"
+        ]
+      },
+      {
+        "genus": "Brachysomophis",
+        "species": [
+          "Brachysomophis crocodilinus"
+        ]
+      },
+      {
+        "genus": "Butis",
+        "species": [
+          "Butis butis"
+        ]
+      },
+      {
+        "genus": "Callechelys",
+        "species": [
+          "Callechelys marmorata"
+        ]
+      },
+      {
+        "genus": "Callogobius",
+        "species": [
+          "Callogobius maculipinnis"
+        ]
+      },
+      {
+        "genus": "Calloplesiops",
+        "species": [
+          "Calloplesiops altivelis"
+        ]
+      },
+      {
+        "genus": "Callorhinchus",
+        "species": [
+          "Callorhinchus milii"
+        ]
+      },
+      {
+        "genus": "Calophysus",
+        "species": [
+          "Calophysus macropterus"
+        ]
+      },
+      {
+        "genus": "Campostoma",
+        "species": [
+          "Campostoma anomalum"
+        ]
+      },
+      {
+        "genus": "Candidia",
+        "species": [
+          "Candidia barbata"
+        ]
+      },
+      {
+        "genus": "Caprodon",
+        "species": [
+          "Caprodon schlegelii"
+        ]
+      },
+      {
+        "genus": "Carcharias",
+        "species": [
+          "Carcharias taurus"
+        ]
+      },
+      {
+        "genus": "Carcharodon",
+        "species": [
+          "Carcharodon carcharias"
+        ]
+      },
+      {
+        "genus": "Catlocarpio",
+        "species": [
+          "Catlocarpio siamensis"
+        ]
+      },
+      {
+        "genus": "Catoprion",
+        "species": [
+          "Catoprion mento"
+        ]
+      },
+      {
+        "genus": "Catostomus",
+        "species": [
+          "Catostomus commersonii"
+        ]
+      },
+      {
+        "genus": "Centrarchus",
+        "species": [
+          "Centrarchus macropterus"
+        ]
+      },
+      {
+        "genus": "Centriscus",
+        "species": [
+          "Centriscus cristatus"
+        ]
+      },
+      {
+        "genus": "Centroberyx",
+        "species": [
+          "Centroberyx affinis"
+        ]
+      },
+      {
+        "genus": "Centrolophus",
+        "species": [
+          "Centrolophus niger"
+        ]
+      },
+      {
+        "genus": "Centrophorus",
+        "species": [
+          "Centrophorus squamosus"
+        ]
+      },
+      {
+        "genus": "Centropogon",
+        "species": [
+          "Centropogon australis"
+        ]
+      },
+      {
+        "genus": "Cercamia",
+        "species": [
+          "Cercamia eremia"
+        ]
+      },
+      {
+        "genus": "Cetorhinus",
+        "species": [
+          "Cetorhinus maximus"
+        ]
+      },
+      {
+        "genus": "Cetoscarus",
+        "species": [
+          "Cetoscarus bicolor"
+        ]
+      },
+      {
+        "genus": "Chaenocephalus",
+        "species": [
+          "Chaenocephalus aceratus"
+        ]
+      },
+      {
+        "genus": "Chaenophryne",
+        "species": [
+          "Chaenophryne longiceps"
+        ]
+      },
+      {
+        "genus": "Chaetodermis",
+        "species": [
+          "Chaetodermis penicilligerus"
+        ]
+      },
+      {
+        "genus": "Chaetodipterus",
+        "species": [
+          "Chaetodipterus faber"
+        ]
+      },
+      {
+        "genus": "Champsochromis",
+        "species": [
+          "Champsochromis caeruleus"
+        ]
+      },
+      {
+        "genus": "Chanos",
+        "species": [
+          "Chanos chanos"
+        ]
+      },
+      {
+        "genus": "Chapalichthys",
+        "species": [
+          "Chapalichthys pardalis"
+        ]
+      },
+      {
+        "genus": "Cheilio",
+        "species": [
+          "Cheilio inermis"
+        ]
+      },
+      {
+        "genus": "Cheilochromis",
+        "species": [
+          "Cheilochromis euchilus"
+        ]
+      },
+      {
+        "genus": "Cheilopogon",
+        "species": [
+          "Cheilopogon abei"
+        ]
+      },
+      {
+        "genus": "Cheiloprion",
+        "species": [
+          "Cheiloprion labiatus"
+        ]
+      },
+      {
+        "genus": "Chelidonichthys",
+        "species": [
+          "Chelidonichthys kumu"
+        ]
+      },
+      {
+        "genus": "Chelonodon",
+        "species": [
+          "Chelonodon patoca"
+        ]
+      },
+      {
+        "genus": "Chiapaheros",
+        "species": [
+          "Chiapaheros grammodes"
+        ]
+      },
+      {
+        "genus": "Chilatherina",
+        "species": [
+          "Chilatherina bleheri"
+        ]
+      },
+      {
+        "genus": "Chilodus",
+        "species": [
+          "Chilodus punctatus"
+        ]
+      },
+      {
+        "genus": "Chiloscyllium",
+        "species": [
+          "Chiloscyllium punctatum"
+        ]
+      },
+      {
+        "genus": "Chirocentrus",
+        "species": [
+          "Chirocentrus dorab"
+        ]
+      },
+      {
+        "genus": "Chlamydogobius",
+        "species": [
+          "Chlamydogobius eremius"
+        ]
+      },
+      {
+        "genus": "Chromidotilapia",
+        "species": [
+          "Chromidotilapia guntheri"
+        ]
+      },
+      {
+        "genus": "Chromobotia",
+        "species": [
+          "Chromobotia macracanthus"
+        ]
+      },
+      {
+        "genus": "Chrysoblephus",
+        "species": [
+          "Chrysoblephus laticeps"
+        ]
+      },
+      {
+        "genus": "Chrysophrys",
+        "species": [
+          "Chrysophrys auratus"
+        ]
+      },
+      {
+        "genus": "Cichla",
+        "species": [
+          "Cichla monoculus"
+        ]
+      },
+      {
+        "genus": "Cirrhitops",
+        "species": [
+          "Cirrhitops fasciatus"
+        ]
+      },
+      {
+        "genus": "Citharichthys",
+        "species": [
+          "Citharichthys macrops"
+        ]
+      },
+      {
+        "genus": "Cleidopus",
+        "species": [
+          "Cleidopus gloriamaris"
+        ]
+      },
+      {
+        "genus": "Cleithracara",
+        "species": [
+          "Cleithracara maronii"
+        ]
+      },
+      {
+        "genus": "Clepticus",
+        "species": [
+          "Clepticus parrae"
+        ]
+      },
+      {
+        "genus": "Clupea",
+        "species": [
+          "Clupea harengus"
+        ]
+      },
+      {
+        "genus": "Cnidoglanis",
+        "species": [
+          "Cnidoglanis macrocephalus"
+        ]
+      },
+      {
+        "genus": "Coelotilapia",
+        "species": [
+          "Coelotilapia joka"
+        ]
+      },
+      {
+        "genus": "Colomesus",
+        "species": [
+          "Colomesus psittacus"
+        ]
+      },
+      {
+        "genus": "Colossoma",
+        "species": [
+          "Colossoma macropomum"
+        ]
+      },
+      {
+        "genus": "Conodon",
+        "species": [
+          "Conodon nobilis"
+        ]
+      },
+      {
+        "genus": "Cookeolus",
+        "species": [
+          "Cookeolus japonicus"
+        ]
+      },
+      {
+        "genus": "Coryphaena",
+        "species": [
+          "Coryphaena hippurus"
+        ]
+      },
+      {
+        "genus": "Cosmocampus",
+        "species": [
+          "Cosmocampus elucens"
+        ]
+      },
+      {
+        "genus": "Crenicara",
+        "species": [
+          "Crenicara punctulatum"
+        ]
+      },
+      {
+        "genus": "Crenimugil",
+        "species": [
+          "Crenimugil crenilabis"
+        ]
+      },
+      {
+        "genus": "Cribroheros",
+        "species": [
+          "Cribroheros alfari"
+        ]
+      },
+      {
+        "genus": "Cromileptes",
+        "species": [
+          "Cromileptes altivelis"
+        ]
+      },
+      {
+        "genus": "Crossocheilus",
+        "species": [
+          "Crossocheilus langei"
+        ]
+      },
+      {
+        "genus": "Crossosalarias",
+        "species": [
+          "Crossosalarias macrospilus"
+        ]
+      },
+      {
+        "genus": "Cryptoheros",
+        "species": [
+          "Cryptoheros panamensis"
+        ]
+      },
+      {
+        "genus": "Cryptotomus",
+        "species": [
+          "Cryptotomus roseus"
+        ]
+      },
+      {
+        "genus": "Ctenolabrus",
+        "species": [
+          "Ctenolabrus rupestris"
+        ]
+      },
+      {
+        "genus": "Ctenolucius",
+        "species": [
+          "Ctenolucius hujeta"
+        ]
+      },
+      {
+        "genus": "Ctenopharyngodon",
+        "species": [
+          "Ctenopharyngodon idella"
+        ]
+      },
+      {
+        "genus": "Ctenops",
+        "species": [
+          "Ctenops nobilis"
+        ]
+      },
+      {
+        "genus": "Culaea",
+        "species": [
+          "Culaea inconstans"
+        ]
+      },
+      {
+        "genus": "Cyathopharynx",
+        "species": [
+          "Cyathopharynx furcifer"
+        ]
+      },
+      {
+        "genus": "Cyclichthys",
+        "species": [
+          "Cyclichthys orbicularis"
+        ]
+      },
+      {
+        "genus": "Cyclopterus",
+        "species": [
+          "Cyclopterus lumpus"
+        ]
+      },
+      {
+        "genus": "Cymatogaster",
+        "species": [
+          "Cymatogaster aggregata"
+        ]
+      },
+      {
+        "genus": "Cymbacephalus",
+        "species": [
+          "Cymbacephalus nematophthalmus"
+        ]
+      },
+      {
+        "genus": "Cymolutes",
+        "species": [
+          "Cymolutes praetextatus"
+        ]
+      },
+      {
+        "genus": "Cynoscion",
+        "species": [
+          "Cynoscion nebulosus"
+        ]
+      },
+      {
+        "genus": "Cynotilapia",
+        "species": [
+          "Cynotilapia afra"
+        ]
+      },
+      {
+        "genus": "Cypho",
+        "species": [
+          "Cypho purpurascens"
+        ]
+      },
+      {
+        "genus": "Cyphotilapia",
+        "species": [
+          "Cyphotilapia frontosa"
+        ]
+      },
+      {
+        "genus": "Cyprichromis",
+        "species": [
+          "Cyprichromis leptosoma"
+        ]
+      },
+      {
+        "genus": "Cyprinocirrhites",
+        "species": [
+          "Cyprinocirrhites polyactis"
+        ]
+      },
+      {
+        "genus": "Cyprinodon",
+        "species": [
+          "Cyprinodon variegatus"
+        ]
+      },
+      {
+        "genus": "Cypselurus",
+        "species": [
+          "Cypselurus poecilopterus"
+        ]
+      },
+      {
+        "genus": "Cyrtocara",
+        "species": [
+          "Cyrtocara moorii"
+        ]
+      },
+      {
+        "genus": "Dactylophora",
+        "species": [
+          "Dactylophora nigricans"
+        ]
+      },
+      {
+        "genus": "Dactyloptena",
+        "species": [
+          "Dactyloptena orientalis"
+        ]
+      },
+      {
+        "genus": "Dactylopterus",
+        "species": [
+          "Dactylopterus volitans"
+        ]
+      },
+      {
+        "genus": "Dawkinsia",
+        "species": [
+          "Dawkinsia filamentosa"
+        ]
+      },
+      {
+        "genus": "Dentex",
+        "species": [
+          "Dentex dentex"
+        ]
+      },
+      {
+        "genus": "Devario",
+        "species": [
+          "Devario aequipinnatus"
+        ]
+      },
+      {
+        "genus": "Diademichthys",
+        "species": [
+          "Diademichthys lineatus"
+        ]
+      },
+      {
+        "genus": "Diagramma",
+        "species": [
+          "Diagramma pictum"
+        ]
+      },
+      {
+        "genus": "Dichotomyctere",
+        "species": [
+          "Dichotomyctere nigroviridis"
+        ]
+      },
+      {
+        "genus": "Dicotylichthys",
+        "species": [
+          "Dicotylichthys punctulatus"
+        ]
+      },
+      {
+        "genus": "Dicrossus",
+        "species": [
+          "Dicrossus filamentosus"
+        ]
+      },
+      {
+        "genus": "Dimidiochromis",
+        "species": [
+          "Dimidiochromis compressiceps"
+        ]
+      },
+      {
+        "genus": "Dinolestes",
+        "species": [
+          "Dinolestes lewini"
+        ]
+      },
+      {
+        "genus": "Diplectrum",
+        "species": [
+          "Diplectrum formosum"
+        ]
+      },
+      {
+        "genus": "Diplobatis",
+        "species": [
+          "Diplobatis ommata"
+        ]
+      },
+      {
+        "genus": "Diproctacanthus",
+        "species": [
+          "Diproctacanthus xanthurus"
+        ]
+      },
+      {
+        "genus": "Discordipinna",
+        "species": [
+          "Discordipinna griessingeri"
+        ]
+      },
+      {
+        "genus": "Discotrema",
+        "species": [
+          "Discotrema crinophilum"
+        ]
+      },
+      {
+        "genus": "Dorosoma",
+        "species": [
+          "Dorosoma cepedianum"
+        ]
+      },
+      {
+        "genus": "Drepane",
+        "species": [
+          "Drepane punctata"
+        ]
+      },
+      {
+        "genus": "Dunckerocampus",
+        "species": [
+          "Dunckerocampus pessuliferus"
+        ]
+      },
+      {
+        "genus": "Eirmotus",
+        "species": [
+          "Eirmotus octozona"
+        ]
+      },
+      {
+        "genus": "Elagatis",
+        "species": [
+          "Elagatis bipinnulata"
+        ]
+      },
+      {
+        "genus": "Electrophorus",
+        "species": [
+          "Electrophorus electricus"
+        ]
+      },
+      {
+        "genus": "Eleotris",
+        "species": [
+          "Eleotris fusca"
+        ]
+      },
+      {
+        "genus": "Eleutheronema",
+        "species": [
+          "Eleutheronema tetradactylum"
+        ]
+      },
+      {
+        "genus": "Ellochelon",
+        "species": [
+          "Ellochelon vaigiensis"
+        ]
+      },
+      {
+        "genus": "Emblemaria",
+        "species": [
+          "Emblemaria pandionis"
+        ]
+      },
+      {
+        "genus": "Enneanectes",
+        "species": [
+          "Enneanectes atrorus"
+        ]
+      },
+      {
+        "genus": "Enneapterygius",
+        "species": [
+          "Enneapterygius atrogulare"
+        ]
+      },
+      {
+        "genus": "Enoplosus",
+        "species": [
+          "Enoplosus armatus"
+        ]
+      },
+      {
+        "genus": "Epibulus",
+        "species": [
+          "Epibulus insidiator"
+        ]
+      },
+      {
+        "genus": "Epiplatys",
+        "species": [
+          "Epiplatys annulatus"
+        ]
+      },
+      {
+        "genus": "Etheostoma",
+        "species": [
+          "Etheostoma caeruleum"
+        ]
+      },
+      {
+        "genus": "Eucinostomus",
+        "species": [
+          "Eucinostomus gula"
+        ]
+      },
+      {
+        "genus": "Eupetrichthys",
+        "species": [
+          "Eupetrichthys angustipes"
+        ]
+      },
+      {
+        "genus": "Eurypegasus",
+        "species": [
+          "Eurypegasus draconis"
+        ]
+      },
+      {
+        "genus": "Evistias",
+        "species": [
+          "Evistias acutirostris"
+        ]
+      },
+      {
+        "genus": "Exallias",
+        "species": [
+          "Exallias brevis"
+        ]
+      },
+      {
+        "genus": "Exochochromis",
+        "species": [
+          "Exochochromis anagenys"
+        ]
+      },
+      {
+        "genus": "Exodon",
+        "species": [
+          "Exodon paradoxus"
+        ]
+      },
+      {
+        "genus": "Farlowella",
+        "species": [
+          "Farlowella acus"
+        ]
+      },
+      {
+        "genus": "Feroxodon",
+        "species": [
+          "Feroxodon multistriatus"
+        ]
+      },
+      {
+        "genus": "Fibramia",
+        "species": [
+          "Fibramia thermalis"
+        ]
+      },
+      {
+        "genus": "Forsterygion",
+        "species": [
+          "Forsterygion lapillum"
+        ]
+      },
+      {
+        "genus": "Fossorochromis",
+        "species": [
+          "Fossorochromis rostratus"
+        ]
+      },
+      {
+        "genus": "Fowleria",
+        "species": [
+          "Fowleria vaiulae"
+        ]
+      },
+      {
+        "genus": "Fundulopanchax",
+        "species": [
+          "Fundulopanchax arnoldi"
+        ]
+      },
+      {
+        "genus": "Fusigobius",
+        "species": [
+          "Fusigobius inframaculatus"
+        ]
+      },
+      {
+        "genus": "Gadus",
+        "species": [
+          "Gadus morhua"
+        ]
+      },
+      {
+        "genus": "Galaxias",
+        "species": [
+          "Galaxias brevipinnis"
+        ]
+      },
+      {
+        "genus": "Galeocerdo",
+        "species": [
+          "Galeocerdo cuvier"
+        ]
+      },
+      {
+        "genus": "Galeorhinus",
+        "species": [
+          "Galeorhinus galeus"
+        ]
+      },
+      {
+        "genus": "Gammogobius",
+        "species": [
+          "Gammogobius steinitzi"
+        ]
+      },
+      {
+        "genus": "Gasterosteus",
+        "species": [
+          "Gasterosteus aculeatus"
+        ]
+      },
+      {
+        "genus": "Gephyroberyx",
+        "species": [
+          "Gephyroberyx darwinii"
+        ]
+      },
+      {
+        "genus": "Ginglymostoma",
+        "species": [
+          "Ginglymostoma cirratum"
+        ]
+      },
+      {
+        "genus": "Glossogobius",
+        "species": [
+          "Glossogobius giuris"
+        ]
+      },
+      {
+        "genus": "Glossolepis",
+        "species": [
+          "Glossolepis incisus"
+        ]
+      },
+      {
+        "genus": "Glyptauchen",
+        "species": [
+          "Glyptauchen panduratus"
+        ]
+      },
+      {
+        "genus": "Gnathochromis",
+        "species": [
+          "Gnathochromis permaxillaris"
+        ]
+      },
+      {
+        "genus": "Gnathodentex",
+        "species": [
+          "Gnathodentex aureolineatus"
+        ]
+      },
+      {
+        "genus": "Gnathonemus",
+        "species": [
+          "Gnathonemus petersii"
+        ]
+      },
+      {
+        "genus": "Gobiesox",
+        "species": [
+          "Gobiesox maeandricus"
+        ]
+      },
+      {
+        "genus": "Gonioplectrus",
+        "species": [
+          "Gonioplectrus hispanus"
+        ]
+      },
+      {
+        "genus": "Gorgasia",
+        "species": [
+          "Gorgasia preclara"
+        ]
+      },
+      {
+        "genus": "Gracila",
+        "species": [
+          "Gracila albomarginata"
+        ]
+      },
+      {
+        "genus": "Grammistes",
+        "species": [
+          "Grammistes sexlineatus"
+        ]
+      },
+      {
+        "genus": "Gymnarchus",
+        "species": [
+          "Gymnarchus niloticus"
+        ]
+      },
+      {
+        "genus": "Gymnocorymbus",
+        "species": [
+          "Gymnocorymbus ternetzi"
+        ]
+      },
+      {
+        "genus": "Gymnocranius",
+        "species": [
+          "Gymnocranius grandoculis"
+        ]
+      },
+      {
+        "genus": "Gymnomuraena",
+        "species": [
+          "Gymnomuraena zebra"
+        ]
+      },
+      {
+        "genus": "Gymnosarda",
+        "species": [
+          "Gymnosarda unicolor"
+        ]
+      },
+      {
+        "genus": "Halicampus",
+        "species": [
+          "Halicampus macrorhynchus"
+        ]
+      },
+      {
+        "genus": "Halophryne",
+        "species": [
+          "Halophryne diemensis"
+        ]
+      },
+      {
+        "genus": "Haludaria",
+        "species": [
+          "Haludaria fasciata"
+        ]
+      },
+      {
+        "genus": "Hasemania",
+        "species": [
+          "Hasemania nana"
+        ]
+      },
+      {
+        "genus": "Helcogramma",
+        "species": [
+          "Helcogramma maldivensis"
+        ]
+      },
+      {
+        "genus": "Helicolenus",
+        "species": [
+          "Helicolenus dactylopterus"
+        ]
+      },
+      {
+        "genus": "Helostoma",
+        "species": [
+          "Helostoma temminckii"
+        ]
+      },
+      {
+        "genus": "Hemibarbus",
+        "species": [
+          "Hemibarbus longirostris"
+        ]
+      },
+      {
+        "genus": "Hemiemblemaria",
+        "species": [
+          "Hemiemblemaria simulus"
+        ]
+      },
+      {
+        "genus": "Hemiglyphidodon",
+        "species": [
+          "Hemiglyphidodon plagiometopon"
+        ]
+      },
+      {
+        "genus": "Hemiodus",
+        "species": [
+          "Hemiodus gracilis"
+        ]
+      },
+      {
+        "genus": "Hemiramphus",
+        "species": [
+          "Hemiramphus robustus"
+        ]
+      },
+      {
+        "genus": "Hemiscyllium",
+        "species": [
+          "Hemiscyllium freycineti"
+        ]
+      },
+      {
+        "genus": "Hemisorubim",
+        "species": [
+          "Hemisorubim platyrhynchos"
+        ]
+      },
+      {
+        "genus": "Heros",
+        "species": [
+          "Heros severus"
+        ]
+      },
+      {
+        "genus": "Herotilapia",
+        "species": [
+          "Herotilapia multispinosa"
+        ]
+      },
+      {
+        "genus": "Heterandria",
+        "species": [
+          "Heterandria formosa"
+        ]
+      },
+      {
+        "genus": "Heteroconger",
+        "species": [
+          "Heteroconger hassi"
+        ]
+      },
+      {
+        "genus": "Heteropriacanthus",
+        "species": [
+          "Heteropriacanthus cruentatus"
+        ]
+      },
+      {
+        "genus": "Heteroscarus",
+        "species": [
+          "Heteroscarus acroptilus"
+        ]
+      },
+      {
+        "genus": "Heterostichus",
+        "species": [
+          "Heterostichus rostratus"
+        ]
+      },
+      {
+        "genus": "Heterotilapia",
+        "species": [
+          "Heterotilapia buttikoferi"
+        ]
+      },
+      {
+        "genus": "Heterotis",
+        "species": [
+          "Heterotis niloticus"
+        ]
+      },
+      {
+        "genus": "Hexagrammos",
+        "species": [
+          "Hexagrammos decagrammus"
+        ]
+      },
+      {
+        "genus": "Histrio",
+        "species": [
+          "Histrio histrio"
+        ]
+      },
+      {
+        "genus": "Hoplerythrinus",
+        "species": [
+          "Hoplerythrinus unitaeniatus"
+        ]
+      },
+      {
+        "genus": "Hoplopagrus",
+        "species": [
+          "Hoplopagrus guentherii"
+        ]
+      },
+      {
+        "genus": "Hoplosternum",
+        "species": [
+          "Hoplosternum littorale"
+        ]
+      },
+      {
+        "genus": "Hoplostethus",
+        "species": [
+          "Hoplostethus atlanticus"
+        ]
+      },
+      {
+        "genus": "Horabagrus",
+        "species": [
+          "Horabagrus brachysoma"
+        ]
+      },
+      {
+        "genus": "Hydrocynus",
+        "species": [
+          "Hydrocynus brevis"
+        ]
+      },
+      {
+        "genus": "Hydrolycus",
+        "species": [
+          "Hydrolycus scomberoides"
+        ]
+      },
+      {
+        "genus": "Hypanus",
+        "species": [
+          "Hypanus americanus"
+        ]
+      },
+      {
+        "genus": "Hyporhamphus",
+        "species": [
+          "Hyporhamphus dussumieri"
+        ]
+      },
+      {
+        "genus": "Hypselecara",
+        "species": [
+          "Hypselecara temporalis"
+        ]
+      },
+      {
+        "genus": "Hypsoblennius",
+        "species": [
+          "Hypsoblennius invemar"
+        ]
+      },
+      {
+        "genus": "Hypsophrys",
+        "species": [
+          "Hypsophrys nicaraguensis"
+        ]
+      },
+      {
+        "genus": "Hypsurus",
+        "species": [
+          "Hypsurus caryi"
+        ]
+      },
+      {
+        "genus": "Hypsypops",
+        "species": [
+          "Hypsypops rubicundus"
+        ]
+      },
+      {
+        "genus": "Ictalurus",
+        "species": [
+          "Ictalurus punctatus"
+        ]
+      },
+      {
+        "genus": "Inimicus",
+        "species": [
+          "Inimicus didactylus"
+        ]
+      },
+      {
+        "genus": "Inpaichthys",
+        "species": [
+          "Inpaichthys kerri"
+        ]
+      },
+      {
+        "genus": "Iracundus",
+        "species": [
+          "Iracundus signifer"
+        ]
+      },
+      {
+        "genus": "Iriatherina",
+        "species": [
+          "Iriatherina werneri"
+        ]
+      },
+      {
+        "genus": "Isurus",
+        "species": [
+          "Isurus oxyrinchus"
+        ]
+      },
+      {
+        "genus": "Johnius",
+        "species": [
+          "Johnius borneensis"
+        ]
+      },
+      {
+        "genus": "Johnrandallia",
+        "species": [
+          "Johnrandallia nigrirostris"
+        ]
+      },
+      {
+        "genus": "Jordanella",
+        "species": [
+          "Jordanella floridae"
+        ]
+      },
+      {
+        "genus": "Katsuwonus",
+        "species": [
+          "Katsuwonus pelamis"
+        ]
+      },
+      {
+        "genus": "Konosirus",
+        "species": [
+          "Konosirus punctatus"
+        ]
+      },
+      {
+        "genus": "Kronoheros",
+        "species": [
+          "Kronoheros umbriferus"
+        ]
+      },
+      {
+        "genus": "Labrichthys",
+        "species": [
+          "Labrichthys unilineatus"
+        ]
+      },
+      {
+        "genus": "Labrisomus",
+        "species": [
+          "Labrisomus nuchipinnis"
+        ]
+      },
+      {
+        "genus": "Lachnolaimus",
+        "species": [
+          "Lachnolaimus maximus"
+        ]
+      },
+      {
+        "genus": "Lagodon",
+        "species": [
+          "Lagodon rhomboides"
+        ]
+      },
+      {
+        "genus": "Lampris",
+        "species": [
+          "Lampris guttatus"
+        ]
+      },
+      {
+        "genus": "Larabicus",
+        "species": [
+          "Larabicus quadrilineatus"
+        ]
+      },
+      {
+        "genus": "Lateolabrax",
+        "species": [
+          "Lateolabrax japonicus"
+        ]
+      },
+      {
+        "genus": "Latris",
+        "species": [
+          "Latris lineata"
+        ]
+      },
+      {
+        "genus": "Latropiscis",
+        "species": [
+          "Latropiscis purpurissatus"
+        ]
+      },
+      {
+        "genus": "Laubuka",
+        "species": [
+          "Laubuka dadiburjori"
+        ]
+      },
+      {
+        "genus": "Lebetus",
+        "species": [
+          "Lebetus guilleti"
+        ]
+      },
+      {
+        "genus": "Leiarius",
+        "species": [
+          "Leiarius marmoratus"
+        ]
+      },
+      {
+        "genus": "Leiognathus",
+        "species": [
+          "Leiognathus brevirostris"
+        ]
+      },
+      {
+        "genus": "Leiostomus",
+        "species": [
+          "Leiostomus xanthurus"
+        ]
+      },
+      {
+        "genus": "Leiuranus",
+        "species": [
+          "Leiuranus semicinctus"
+        ]
+      },
+      {
+        "genus": "Lepidonectes",
+        "species": [
+          "Lepidonectes corallicola"
+        ]
+      },
+      {
+        "genus": "Lepidosiren",
+        "species": [
+          "Lepidosiren paradoxa"
+        ]
+      },
+      {
+        "genus": "Lepidozygus",
+        "species": [
+          "Lepidozygus tapeinosoma"
+        ]
+      },
+      {
+        "genus": "Leporellus",
+        "species": [
+          "Leporellus vittatus"
+        ]
+      },
+      {
+        "genus": "Leptoscarus",
+        "species": [
+          "Leptoscarus vaigiensis"
+        ]
+      },
+      {
+        "genus": "Lethrinops",
+        "species": [
+          "Lethrinops marginatus"
+        ]
+      },
+      {
+        "genus": "Lichnochromis",
+        "species": [
+          "Lichnochromis acuticeps"
+        ]
+      },
+      {
+        "genus": "Limia",
+        "species": [
+          "Limia nigrofasciata"
+        ]
+      },
+      {
+        "genus": "Liosomadoras",
+        "species": [
+          "Liosomadoras oncinus"
+        ]
+      },
+      {
+        "genus": "Lithognathus",
+        "species": [
+          "Lithognathus mormyrus"
+        ]
+      },
+      {
+        "genus": "Lobochilotes",
+        "species": [
+          "Lobochilotes labiatus"
+        ]
+      },
+      {
+        "genus": "Lobotes",
+        "species": [
+          "Lobotes surinamensis"
+        ]
+      },
+      {
+        "genus": "Lophogobius",
+        "species": [
+          "Lophogobius cyprinoides"
+        ]
+      },
+      {
+        "genus": "Lopholatilus",
+        "species": [
+          "Lopholatilus chamaeleonticeps"
+        ]
+      },
+      {
+        "genus": "Lota",
+        "species": [
+          "Lota lota"
+        ]
+      },
+      {
+        "genus": "Lotella",
+        "species": [
+          "Lotella rhacina"
+        ]
+      },
+      {
+        "genus": "Lotilia",
+        "species": [
+          "Lotilia graciliosa"
+        ]
+      },
+      {
+        "genus": "Loxodon",
+        "species": [
+          "Loxodon macrorhinus"
+        ]
+      },
+      {
+        "genus": "Lubricogobius",
+        "species": [
+          "Lubricogobius exiguus"
+        ]
+      },
+      {
+        "genus": "Lucania",
+        "species": [
+          "Lucania goodei"
+        ]
+      },
+      {
+        "genus": "Lucayablennius",
+        "species": [
+          "Lucayablennius zingaro"
+        ]
+      },
+      {
+        "genus": "Luciocephalus",
+        "species": [
+          "Luciocephalus pulcher"
+        ]
+      },
+      {
+        "genus": "Lythrypnus",
+        "species": [
+          "Lythrypnus dalli"
+        ]
+      },
+      {
+        "genus": "Maccullochella",
+        "species": [
+          "Maccullochella peelii"
+        ]
+      },
+      {
+        "genus": "Macrognathus",
+        "species": [
+          "Macrognathus aral"
+        ]
+      },
+      {
+        "genus": "Macroramphosus",
+        "species": [
+          "Macroramphosus gracilis"
+        ]
+      },
+      {
+        "genus": "Marosatherina",
+        "species": [
+          "Marosatherina ladigesi"
+        ]
+      },
+      {
+        "genus": "Masturus",
+        "species": [
+          "Masturus lanceolatus"
+        ]
+      },
+      {
+        "genus": "Mayaheros",
+        "species": [
+          "Mayaheros urophthalmus"
+        ]
+      },
+      {
+        "genus": "Mecaenichthys",
+        "species": [
+          "Mecaenichthys immaculatus"
+        ]
+      },
+      {
+        "genus": "Melanochromis",
+        "species": [
+          "Melanochromis chipokae"
+        ]
+      },
+      {
+        "genus": "Mene",
+        "species": [
+          "Mene maculata"
+        ]
+      },
+      {
+        "genus": "Mesoheros",
+        "species": [
+          "Mesoheros festae"
+        ]
+      },
+      {
+        "genus": "Microcanthus",
+        "species": [
+          "Microcanthus strigatus"
+        ]
+      },
+      {
+        "genus": "Micropoecilia",
+        "species": [
+          "Micropoecilia picta"
+        ]
+      },
+      {
+        "genus": "Micropogonias",
+        "species": [
+          "Micropogonias undulatus"
+        ]
+      },
+      {
+        "genus": "Minous",
+        "species": [
+          "Minous trachycephalus"
+        ]
+      },
+      {
+        "genus": "Mola",
+        "species": [
+          "Mola mola"
+        ]
+      },
+      {
+        "genus": "Monocentris",
+        "species": [
+          "Monocentris japonica"
+        ]
+      },
+      {
+        "genus": "Monocirrhus",
+        "species": [
+          "Monocirrhus polyacanthus"
+        ]
+      },
+      {
+        "genus": "Monotaxis",
+        "species": [
+          "Monotaxis grandoculis"
+        ]
+      },
+      {
+        "genus": "Mullus",
+        "species": [
+          "Mullus surmuletus"
+        ]
+      },
+      {
+        "genus": "Myxocyprinus",
+        "species": [
+          "Myxocyprinus asiaticus"
+        ]
+      },
+      {
+        "genus": "Naevochromis",
+        "species": [
+          "Naevochromis chrysogaster"
+        ]
+      },
+      {
+        "genus": "Nannacara",
+        "species": [
+          "Nannacara anomala"
+        ]
+      },
+      {
+        "genus": "Nannaethiops",
+        "species": [
+          "Nannaethiops unitaeniatus"
+        ]
+      },
+      {
+        "genus": "Naucrates",
+        "species": [
+          "Naucrates ductor"
+        ]
+      },
+      {
+        "genus": "Nemadactylus",
+        "species": [
+          "Nemadactylus douglasii"
+        ]
+      },
+      {
+        "genus": "Nemanthias",
+        "species": [
+          "Nemanthias carberryi"
+        ]
+      },
+      {
+        "genus": "Nematistius",
+        "species": [
+          "Nematistius pectoralis"
+        ]
+      },
+      {
+        "genus": "Neoceratodus",
+        "species": [
+          "Neoceratodus forsteri"
+        ]
+      },
+      {
+        "genus": "Neocirrhites",
+        "species": [
+          "Neocirrhites armatus"
+        ]
+      },
+      {
+        "genus": "Neogobius",
+        "species": [
+          "Neogobius melanostomus"
+        ]
+      },
+      {
+        "genus": "Neosilurus",
+        "species": [
+          "Neosilurus ater"
+        ]
+      },
+      {
+        "genus": "Neosynchiropus",
+        "species": [
+          "Neosynchiropus ocellatus"
+        ]
+      },
+      {
+        "genus": "Neotrygon",
+        "species": [
+          "Neotrygon kuhlii"
+        ]
+      },
+      {
+        "genus": "Neovespicula",
+        "species": [
+          "Neovespicula depressifrons"
+        ]
+      },
+      {
+        "genus": "Nomeus",
+        "species": [
+          "Nomeus gronovii"
+        ]
+      },
+      {
+        "genus": "Notemigonus",
+        "species": [
+          "Notemigonus crysoleucas"
+        ]
+      },
+      {
+        "genus": "Novaculichthys",
+        "species": [
+          "Novaculichthys taeniourus"
+        ]
+      },
+      {
+        "genus": "Novaculoides",
+        "species": [
+          "Novaculoides macrolepidotus"
+        ]
+      },
+      {
+        "genus": "Oblada",
+        "species": [
+          "Oblada melanura"
+        ]
+      },
+      {
+        "genus": "Ocyurus",
+        "species": [
+          "Ocyurus chrysurus"
+        ]
+      },
+      {
+        "genus": "Odonus",
+        "species": [
+          "Odonus niger"
+        ]
+      },
+      {
+        "genus": "Oligocottus",
+        "species": [
+          "Oligocottus maculosus"
+        ]
+      },
+      {
+        "genus": "Oliotius",
+        "species": [
+          "Oliotius oligolepis"
+        ]
+      },
+      {
+        "genus": "Ophthalmolepis",
+        "species": [
+          "Ophthalmolepis lineolata"
+        ]
+      },
+      {
+        "genus": "Ophthalmotilapia",
+        "species": [
+          "Ophthalmotilapia nasuta"
+        ]
+      },
+      {
+        "genus": "Oplopomus",
+        "species": [
+          "Oplopomus oplopomus"
+        ]
+      },
+      {
+        "genus": "Orthopristis",
+        "species": [
+          "Orthopristis chrysoptera"
+        ]
+      },
+      {
+        "genus": "Oscura",
+        "species": [
+          "Oscura heterospila"
+        ]
+      },
+      {
+        "genus": "Othos",
+        "species": [
+          "Othos dentex"
+        ]
+      },
+      {
+        "genus": "Oxycirrhites",
+        "species": [
+          "Oxycirrhites typus"
+        ]
+      },
+      {
+        "genus": "Oxyjulis",
+        "species": [
+          "Oxyjulis californica"
+        ]
+      },
+      {
+        "genus": "Oxylebius",
+        "species": [
+          "Oxylebius pictus"
+        ]
+      },
+      {
+        "genus": "Pagellus",
+        "species": [
+          "Pagellus bogaraveo"
+        ]
+      },
+      {
+        "genus": "Paracaesio",
+        "species": [
+          "Paracaesio xanthura"
+        ]
+      },
+      {
+        "genus": "Paracanthurus",
+        "species": [
+          "Paracanthurus hepatus"
+        ]
+      },
+      {
+        "genus": "Paracentropogon",
+        "species": [
+          "Paracentropogon longispinis"
+        ]
+      },
+      {
+        "genus": "Paracentropyge",
+        "species": [
+          "Paracentropyge multifasciata"
+        ]
+      },
+      {
+        "genus": "Parachaetodon",
+        "species": [
+          "Parachaetodon ocellatus"
+        ]
+      },
+      {
+        "genus": "Parachromis",
+        "species": [
+          "Parachromis friedrichsthalii"
+        ]
+      },
+      {
+        "genus": "Paracyprichromis",
+        "species": [
+          "Paracyprichromis nigripinnis"
+        ]
+      },
+      {
+        "genus": "Paraluteres",
+        "species": [
+          "Paraluteres prionurus"
+        ]
+      },
+      {
+        "genus": "Paramonacanthus",
+        "species": [
+          "Paramonacanthus choirocephalus"
+        ]
+      },
+      {
+        "genus": "Paranthias",
+        "species": [
+          "Paranthias furcifer"
+        ]
+      },
+      {
+        "genus": "Paraplotosus",
+        "species": [
+          "Paraplotosus butleri"
+        ]
+      },
+      {
+        "genus": "Parapriacanthus",
+        "species": [
+          "Parapriacanthus ransonneti"
+        ]
+      },
+      {
+        "genus": "Parascorpaena",
+        "species": [
+          "Parascorpaena mcadamsi"
+        ]
+      },
+      {
+        "genus": "Parascyllium",
+        "species": [
+          "Parascyllium variolatum"
+        ]
+      },
+      {
+        "genus": "Parasphaerichthys",
+        "species": [
+          "Parasphaerichthys ocellatus"
+        ]
+      },
+      {
+        "genus": "Paratilapia",
+        "species": [
+          "Paratilapia polleni"
+        ]
+      },
+      {
+        "genus": "Pardachirus",
+        "species": [
+          "Pardachirus pavoninus"
+        ]
+      },
+      {
+        "genus": "Pareques",
+        "species": [
+          "Pareques acuminatus"
+        ]
+      },
+      {
+        "genus": "Parequula",
+        "species": [
+          "Parequula melbournensis"
+        ]
+      },
+      {
+        "genus": "Pareutropius",
+        "species": [
+          "Pareutropius buffei"
+        ]
+      },
+      {
+        "genus": "Pataecus",
+        "species": [
+          "Pataecus fronto"
+        ]
+      },
+      {
+        "genus": "Pegasus",
+        "species": [
+          "Pegasus lancifer"
+        ]
+      },
+      {
+        "genus": "Pelates",
+        "species": [
+          "Pelates quadrilineatus"
+        ]
+      },
+      {
+        "genus": "Pelmatolapia",
+        "species": [
+          "Pelmatolapia mariae"
+        ]
+      },
+      {
+        "genus": "Pentaceropsis",
+        "species": [
+          "Pentaceropsis recurvirostris"
+        ]
+      },
+      {
+        "genus": "Periophthalmus",
+        "species": [
+          "Periophthalmus novaeguineaensis"
+        ]
+      },
+      {
+        "genus": "Petitella",
+        "species": [
+          "Petitella georgiae"
+        ]
+      },
+      {
+        "genus": "Petroscirtes",
+        "species": [
+          "Petroscirtes mitratus"
+        ]
+      },
+      {
+        "genus": "Phallichthys",
+        "species": [
+          "Phallichthys amates"
+        ]
+      },
+      {
+        "genus": "Pholidichthys",
+        "species": [
+          "Pholidichthys leucotaenia"
+        ]
+      },
+      {
+        "genus": "Photoblepharon",
+        "species": [
+          "Photoblepharon palpebratum"
+        ]
+      },
+      {
+        "genus": "Phractocephalus",
+        "species": [
+          "Phractocephalus hemioliopterus"
+        ]
+      },
+      {
+        "genus": "Phycodurus",
+        "species": [
+          "Phycodurus eques"
+        ]
+      },
+      {
+        "genus": "Phyllopteryx",
+        "species": [
+          "Phyllopteryx taeniolatus"
+        ]
+      },
+      {
+        "genus": "Piaractus",
+        "species": [
+          "Piaractus brachypomus"
+        ]
+      },
+      {
+        "genus": "Pictilabrus",
+        "species": [
+          "Pictilabrus laticlavius"
+        ]
+      },
+      {
+        "genus": "Platydoras",
+        "species": [
+          "Platydoras costatus"
+        ]
+      },
+      {
+        "genus": "Platynematichthys",
+        "species": [
+          "Platynematichthys notatus"
+        ]
+      },
+      {
+        "genus": "Platystomatichthys",
+        "species": [
+          "Platystomatichthys sturio"
+        ]
+      },
+      {
+        "genus": "Plotosus",
+        "species": [
+          "Plotosus lineatus"
+        ]
+      },
+      {
+        "genus": "Poecilia",
+        "species": [
+          "Poecilia reticulata"
+        ]
+      },
+      {
+        "genus": "Poecilocharax",
+        "species": [
+          "Poecilocharax weitzmani"
+        ]
+      },
+      {
+        "genus": "Pogonias",
+        "species": [
+          "Pogonias cromis"
+        ]
+      },
+      {
+        "genus": "Polycentropsis",
+        "species": [
+          "Polycentropsis abbreviata"
+        ]
+      },
+      {
+        "genus": "Polycentrus",
+        "species": [
+          "Polycentrus schomburgkii"
+        ]
+      },
+      {
+        "genus": "Polyprion",
+        "species": [
+          "Polyprion americanus"
+        ]
+      },
+      {
+        "genus": "Pomadasys",
+        "species": [
+          "Pomadasys maculatus"
+        ]
+      },
+      {
+        "genus": "Pomatomus",
+        "species": [
+          "Pomatomus saltatrix"
+        ]
+      },
+      {
+        "genus": "Poroderma",
+        "species": [
+          "Poroderma africanum"
+        ]
+      },
+      {
+        "genus": "Poropanchax",
+        "species": [
+          "Poropanchax brichardi"
+        ]
+      },
+      {
+        "genus": "Premnas",
+        "species": [
+          "Premnas biaculeatus"
+        ]
+      },
+      {
+        "genus": "Prionace",
+        "species": [
+          "Prionace glauca"
+        ]
+      },
+      {
+        "genus": "Prionobrama",
+        "species": [
+          "Prionobrama filigera"
+        ]
+      },
+      {
+        "genus": "Prionotus",
+        "species": [
+          "Prionotus ophryas"
+        ]
+      },
+      {
+        "genus": "Pristella",
+        "species": [
+          "Pristella maxillaris"
+        ]
+      },
+      {
+        "genus": "Pristicon",
+        "species": [
+          "Pristicon trimaculatus"
+        ]
+      },
+      {
+        "genus": "Pristigenys",
+        "species": [
+          "Pristigenys alta"
+        ]
+      },
+      {
+        "genus": "Pristilepis",
+        "species": [
+          "Pristilepis oligolepis"
+        ]
+      },
+      {
+        "genus": "Pristipomoides",
+        "species": [
+          "Pristipomoides aquilonaris"
+        ]
+      },
+      {
+        "genus": "Pristobrycon",
+        "species": [
+          "Pristobrycon striolatus"
+        ]
+      },
+      {
+        "genus": "Pristotis",
+        "species": [
+          "Pristotis obtusirostris"
+        ]
+      },
+      {
+        "genus": "Protomelas",
+        "species": [
+          "Protomelas annectens"
+        ]
+      },
+      {
+        "genus": "Pseudalutarius",
+        "species": [
+          "Pseudalutarius nasicornis"
+        ]
+      },
+      {
+        "genus": "Pseudanos",
+        "species": [
+          "Pseudanos trimaculatus"
+        ]
+      },
+      {
+        "genus": "Pseudodax",
+        "species": [
+          "Pseudodax moluccanus"
+        ]
+      },
+      {
+        "genus": "Pseudoplatystoma",
+        "species": [
+          "Pseudoplatystoma fasciatum"
+        ]
+      },
+      {
+        "genus": "Pseudorhombus",
+        "species": [
+          "Pseudorhombus dupliciocellatus"
+        ]
+      },
+      {
+        "genus": "Pseudupeneus",
+        "species": [
+          "Pseudupeneus maculatus"
+        ]
+      },
+      {
+        "genus": "Pterapogon",
+        "species": [
+          "Pterapogon kauderni"
+        ]
+      },
+      {
+        "genus": "Pterolebias",
+        "species": [
+          "Pterolebias longipinnis"
+        ]
+      },
+      {
+        "genus": "Pterophyllum",
+        "species": [
+          "Pterophyllum scalare"
+        ]
+      },
+      {
+        "genus": "Pygoplites",
+        "species": [
+          "Pygoplites diacanthus"
+        ]
+      },
+      {
+        "genus": "Rachycentron",
+        "species": [
+          "Rachycentron canadum"
+        ]
+      },
+      {
+        "genus": "Rainfordia",
+        "species": [
+          "Rainfordia opercularis"
+        ]
+      },
+      {
+        "genus": "Ranzania",
+        "species": [
+          "Ranzania laevis"
+        ]
+      },
+      {
+        "genus": "Rastrelliger",
+        "species": [
+          "Rastrelliger kanagurta"
+        ]
+      },
+      {
+        "genus": "Rhabdamia",
+        "species": [
+          "Rhabdamia gracilis"
+        ]
+      },
+      {
+        "genus": "Rhabdosargus",
+        "species": [
+          "Rhabdosargus sarba"
+        ]
+      },
+      {
+        "genus": "Rhamphocottus",
+        "species": [
+          "Rhamphocottus richardsonii"
+        ]
+      },
+      {
+        "genus": "Rhina",
+        "species": [
+          "Rhina ancylostoma"
+        ]
+      },
+      {
+        "genus": "Rhincodon",
+        "species": [
+          "Rhincodon typus"
+        ]
+      },
+      {
+        "genus": "Rhinichthys",
+        "species": [
+          "Rhinichthys atratulus"
+        ]
+      },
+      {
+        "genus": "Rhinogobiops",
+        "species": [
+          "Rhinogobiops nicholsii"
+        ]
+      },
+      {
+        "genus": "Rhinomuraena",
+        "species": [
+          "Rhinomuraena quaesita"
+        ]
+      },
+      {
+        "genus": "Rhinoptera",
+        "species": [
+          "Rhinoptera bonasus"
+        ]
+      },
+      {
+        "genus": "Rhizoprionodon",
+        "species": [
+          "Rhizoprionodon terraenovae"
+        ]
+      },
+      {
+        "genus": "Rhomboplites",
+        "species": [
+          "Rhomboplites aurorubens"
+        ]
+      },
+      {
+        "genus": "Rhynchobatus",
+        "species": [
+          "Rhynchobatus australiae"
+        ]
+      },
+      {
+        "genus": "Rhynchopelates",
+        "species": [
+          "Rhynchopelates oxyrhynchus"
+        ]
+      },
+      {
+        "genus": "Rhynchostracion",
+        "species": [
+          "Rhynchostracion nasus"
+        ]
+      },
+      {
+        "genus": "Richardsonichthys",
+        "species": [
+          "Richardsonichthys leucogaster"
+        ]
+      },
+      {
+        "genus": "Rocio",
+        "species": [
+          "Rocio octofasciata"
+        ]
+      },
+      {
+        "genus": "Ronquilus",
+        "species": [
+          "Ronquilus jordani"
+        ]
+      },
+      {
+        "genus": "Rudarius",
+        "species": [
+          "Rudarius excelsus"
+        ]
+      },
+      {
+        "genus": "Sabanejewia",
+        "species": [
+          "Sabanejewia aurata"
+        ]
+      },
+      {
+        "genus": "Sacura",
+        "species": [
+          "Sacura margaritacea"
+        ]
+      },
+      {
+        "genus": "Sahyadria",
+        "species": [
+          "Sahyadria denisonii"
+        ]
+      },
+      {
+        "genus": "Salaria",
+        "species": [
+          "Salaria pavo"
+        ]
+      },
+      {
+        "genus": "Sarda",
+        "species": [
+          "Sarda chiliensis"
+        ]
+      },
+      {
+        "genus": "Sardina",
+        "species": [
+          "Sardina pilchardus"
+        ]
+      },
+      {
+        "genus": "Sarpa",
+        "species": [
+          "Sarpa salpa"
+        ]
+      },
+      {
+        "genus": "Sawbwa",
+        "species": [
+          "Sawbwa resplendens"
+        ]
+      },
+      {
+        "genus": "Scaevius",
+        "species": [
+          "Scaevius milii"
+        ]
+      },
+      {
+        "genus": "Scardinius",
+        "species": [
+          "Scardinius erythrophthalmus"
+        ]
+      },
+      {
+        "genus": "Schuettea",
+        "species": [
+          "Schuettea scalaripinnis"
+        ]
+      },
+      {
+        "genus": "Sciaena",
+        "species": [
+          "Sciaena umbra"
+        ]
+      },
+      {
+        "genus": "Sciaenochromis",
+        "species": [
+          "Sciaenochromis ahli"
+        ]
+      },
+      {
+        "genus": "Sciaenops",
+        "species": [
+          "Sciaenops ocellatus"
+        ]
+      },
+      {
+        "genus": "Scomber",
+        "species": [
+          "Scomber japonicus"
+        ]
+      },
+      {
+        "genus": "Scorpaenichthys",
+        "species": [
+          "Scorpaenichthys marmoratus"
+        ]
+      },
+      {
+        "genus": "Scorpaenodes",
+        "species": [
+          "Scorpaenodes caribbaeus"
+        ]
+      },
+      {
+        "genus": "Scriptaphyosemion",
+        "species": [
+          "Scriptaphyosemion geryi"
+        ]
+      },
+      {
+        "genus": "Scuticaria",
+        "species": [
+          "Scuticaria tigrina"
+        ]
+      },
+      {
+        "genus": "Scyliorhinus",
+        "species": [
+          "Scyliorhinus canicula"
+        ]
+      },
+      {
+        "genus": "Sebastapistes",
+        "species": [
+          "Sebastapistes cyanostigma"
+        ]
+      },
+      {
+        "genus": "Selaroides",
+        "species": [
+          "Selaroides leptolepis"
+        ]
+      },
+      {
+        "genus": "Selene",
+        "species": [
+          "Selene vomer"
+        ]
+      },
+      {
+        "genus": "Selenotoca",
+        "species": [
+          "Selenotoca multifasciata"
+        ]
+      },
+      {
+        "genus": "Semotilus",
+        "species": [
+          "Semotilus atromaculatus"
+        ]
+      },
+      {
+        "genus": "Seriolina",
+        "species": [
+          "Seriolina nigrofasciata"
+        ]
+      },
+      {
+        "genus": "Serranocirrhitus",
+        "species": [
+          "Serranocirrhitus latus"
+        ]
+      },
+      {
+        "genus": "Sewellia",
+        "species": [
+          "Sewellia lineolata"
+        ]
+      },
+      {
+        "genus": "Sicyopterus",
+        "species": [
+          "Sicyopterus lagocephalus"
+        ]
+      },
+      {
+        "genus": "Signigobius",
+        "species": [
+          "Signigobius biocellatus"
+        ]
+      },
+      {
+        "genus": "Sillago",
+        "species": [
+          "Sillago sihama"
+        ]
+      },
+      {
+        "genus": "Simochromis",
+        "species": [
+          "Simochromis diagramma"
+        ]
+      },
+      {
+        "genus": "Siniperca",
+        "species": [
+          "Siniperca chuatsi"
+        ]
+      },
+      {
+        "genus": "Skiffia",
+        "species": [
+          "Skiffia multipunctata"
+        ]
+      },
+      {
+        "genus": "Sorubim",
+        "species": [
+          "Sorubim lima"
+        ]
+      },
+      {
+        "genus": "Sorubimichthys",
+        "species": [
+          "Sorubimichthys planiceps"
+        ]
+      },
+      {
+        "genus": "Sparus",
+        "species": [
+          "Sparus aurata"
+        ]
+      },
+      {
+        "genus": "Sphaeramia",
+        "species": [
+          "Sphaeramia nematoptera"
+        ]
+      },
+      {
+        "genus": "Spicara",
+        "species": [
+          "Spicara maena"
+        ]
+      },
+      {
+        "genus": "Spondyliosoma",
+        "species": [
+          "Spondyliosoma cantharus"
+        ]
+      },
+      {
+        "genus": "Squaliforma",
+        "species": [
+          "Squaliforma emarginata"
+        ]
+      },
+      {
+        "genus": "Squalius",
+        "species": [
+          "Squalius cephalus"
+        ]
+      },
+      {
+        "genus": "Stegostoma",
+        "species": [
+          "Stegostoma fasciatum"
+        ]
+      },
+      {
+        "genus": "Stenotomus",
+        "species": [
+          "Stenotomus caprinus"
+        ]
+      },
+      {
+        "genus": "Stephanolepis",
+        "species": [
+          "Stephanolepis hispidus"
+        ]
+      },
+      {
+        "genus": "Stereolepis",
+        "species": [
+          "Stereolepis gigas"
+        ]
+      },
+      {
+        "genus": "Sternarchorhynchus",
+        "species": [
+          "Sternarchorhynchus oxyrhynchus"
+        ]
+      },
+      {
+        "genus": "Syacium",
+        "species": [
+          "Syacium papillosum"
+        ]
+      },
+      {
+        "genus": "Symphorus",
+        "species": [
+          "Symphorus nematophorus"
+        ]
+      },
+      {
+        "genus": "Synanceia",
+        "species": [
+          "Synanceia verrucosa"
+        ]
+      },
+      {
+        "genus": "Synchiropus",
+        "species": [
+          "Synchiropus picturatus"
+        ]
+      },
+      {
+        "genus": "Tachysurus",
+        "species": [
+          "Tachysurus fulvidraco"
+        ]
+      },
+      {
+        "genus": "Taeniamia",
+        "species": [
+          "Taeniamia fucata"
+        ]
+      },
+      {
+        "genus": "Taenianotus",
+        "species": [
+          "Taenianotus triacanthus"
+        ]
+      },
+      {
+        "genus": "Taeniochromis",
+        "species": [
+          "Taeniochromis holotaenia"
+        ]
+      },
+      {
+        "genus": "Taeniolethrinops",
+        "species": [
+          "Taeniolethrinops furcicauda"
+        ]
+      },
+      {
+        "genus": "Taeniura",
+        "species": [
+          "Taeniura lymma"
+        ]
+      },
+      {
+        "genus": "Taeniurops",
+        "species": [
+          "Taeniurops meyeni"
+        ]
+      },
+      {
+        "genus": "Takifugu",
+        "species": [
+          "Takifugu niphobles"
+        ]
+      },
+      {
+        "genus": "Talamancaheros",
+        "species": [
+          "Talamancaheros sieboldii"
+        ]
+      },
+      {
+        "genus": "Tanganicodus",
+        "species": [
+          "Tanganicodus irsacae"
+        ]
+      },
+      {
+        "genus": "Tanichthys",
+        "species": [
+          "Tanichthys albonubes"
+        ]
+      },
+      {
+        "genus": "Tateurndina",
+        "species": [
+          "Tateurndina ocellicauda"
+        ]
+      },
+      {
+        "genus": "Teleogramma",
+        "species": [
+          "Teleogramma brichardi"
+        ]
+      },
+      {
+        "genus": "Terranatos",
+        "species": [
+          "Terranatos dolichopterus"
+        ]
+      },
+      {
+        "genus": "Tetractenos",
+        "species": [
+          "Tetractenos glaber"
+        ]
+      },
+      {
+        "genus": "Thayeria",
+        "species": [
+          "Thayeria boehlkei"
+        ]
+      },
+      {
+        "genus": "Tilodon",
+        "species": [
+          "Tilodon sexfasciatus"
+        ]
+      },
+      {
+        "genus": "Tinca",
+        "species": [
+          "Tinca tinca"
+        ]
+      },
+      {
+        "genus": "Tomocichla",
+        "species": [
+          "Tomocichla tuba"
+        ]
+      },
+      {
+        "genus": "Tor",
+        "species": [
+          "Tor khudree"
+        ]
+      },
+      {
+        "genus": "Trachelyopterus",
+        "species": [
+          "Trachelyopterus fisheri"
+        ]
+      },
+      {
+        "genus": "Trachichthys",
+        "species": [
+          "Trachichthys australis"
+        ]
+      },
+      {
+        "genus": "Trachinops",
+        "species": [
+          "Trachinops taeniatus"
+        ]
+      },
+      {
+        "genus": "Trachinus",
+        "species": [
+          "Trachinus draco"
+        ]
+      },
+      {
+        "genus": "Trachurus",
+        "species": [
+          "Trachurus novaezelandiae"
+        ]
+      },
+      {
+        "genus": "Trachypoma",
+        "species": [
+          "Trachypoma macracanthus"
+        ]
+      },
+      {
+        "genus": "Triaenodon",
+        "species": [
+          "Triaenodon obesus"
+        ]
+      },
+      {
+        "genus": "Trichiurus",
+        "species": [
+          "Trichiurus lepturus"
+        ]
+      },
+      {
+        "genus": "Trichonotus",
+        "species": [
+          "Trichonotus elegans"
+        ]
+      },
+      {
+        "genus": "Trichromis",
+        "species": [
+          "Trichromis salvini"
+        ]
+      },
+      {
+        "genus": "Trigla",
+        "species": [
+          "Trigla lyra"
+        ]
+      },
+      {
+        "genus": "Triglachromis",
+        "species": [
+          "Triglachromis otostigma"
+        ]
+      },
+      {
+        "genus": "Trigonopoma",
+        "species": [
+          "Trigonopoma pauciperforatum"
+        ]
+      },
+      {
+        "genus": "Triodon",
+        "species": [
+          "Triodon macropterus"
+        ]
+      },
+      {
+        "genus": "Trygonoptera",
+        "species": [
+          "Trygonoptera testacea"
+        ]
+      },
+      {
+        "genus": "Trygonorrhina",
+        "species": [
+          "Trygonorrhina fasciata"
+        ]
+      },
+      {
+        "genus": "Tylosurus",
+        "species": [
+          "Tylosurus crocodilus"
+        ]
+      },
+      {
+        "genus": "Uaru",
+        "species": [
+          "Uaru amphiacanthoides"
+        ]
+      },
+      {
+        "genus": "Uranoscopus",
+        "species": [
+          "Uranoscopus scaber"
+        ]
+      },
+      {
+        "genus": "Uraspis",
+        "species": [
+          "Uraspis secunda"
+        ]
+      },
+      {
+        "genus": "Variabilichromis",
+        "species": [
+          "Variabilichromis moorii"
+        ]
+      },
+      {
+        "genus": "Wallago",
+        "species": [
+          "Wallago leerii"
+        ]
+      },
+      {
+        "genus": "Wetmorella",
+        "species": [
+          "Wetmorella nigropinnata"
+        ]
+      },
+      {
+        "genus": "Xenentodon",
+        "species": [
+          "Xenentodon cancila"
+        ]
+      },
+      {
+        "genus": "Xenocys",
+        "species": [
+          "Xenocys jessiae"
+        ]
+      },
+      {
+        "genus": "Xenomystus",
+        "species": [
+          "Xenomystus nigri"
+        ]
+      },
+      {
+        "genus": "Xenotoca",
+        "species": [
+          "Xenotoca eiseni"
+        ]
+      },
+      {
+        "genus": "Zacco",
+        "species": [
+          "Zacco platypus"
+        ]
+      },
+      {
+        "genus": "Zanclus",
+        "species": [
+          "Zanclus cornutus"
+        ]
+      },
+      {
+        "genus": "Zeugopterus",
+        "species": [
+          "Zeugopterus punctatus"
+        ]
+      },
+      {
+        "genus": "Zeus",
+        "species": [
+          "Zeus faber"
+        ]
+      },
+      {
+        "genus": "Zoramia",
+        "species": [
+          "Zoramia leptacantha"
+        ]
+      },
+      {
+        "genus": "Zosterisessor",
+        "species": [
+          "Zosterisessor ophiocephalus"
+        ]
+      }
+    ],
+    "singleton_families_count": 90,
+    "singleton_families": [
+      {
+        "family": "Acestrorhynchidae",
+        "species": [
+          "Acestrorhynchus falcatus"
+        ]
+      },
+      {
+        "family": "Alepocephalidae",
+        "species": [
+          "Alepocephalus agassizii"
+        ]
+      },
+      {
+        "family": "Alopiidae",
+        "species": [
+          "Alopias pelagicus"
+        ]
+      },
+      {
+        "family": "Amiidae",
+        "species": [
+          "Amia calva"
+        ]
+      },
+      {
+        "family": "Anablepidae",
+        "species": [
+          "Anableps microlepis"
+        ]
+      },
+      {
+        "family": "Anoplogastridae",
+        "species": [
+          "Anoplogaster cornuta"
+        ]
+      },
+      {
+        "family": "Aphredoderidae",
+        "species": [
+          "Aphredoderus sayanus"
+        ]
+      },
+      {
+        "family": "Apistidae",
+        "species": [
+          "Apistus carinatus"
+        ]
+      },
+      {
+        "family": "Apteronotidae",
+        "species": [
+          "Sternarchorhynchus oxyrhynchus"
+        ]
+      },
+      {
+        "family": "Arapaimidae",
+        "species": [
+          "Heterotis niloticus"
+        ]
+      },
+      {
+        "family": "Arhynchobatidae",
+        "species": [
+          "Bathyraja richardsoni"
+        ]
+      },
+      {
+        "family": "Ariidae",
+        "species": [
+          "Ariopsis felis"
+        ]
+      },
+      {
+        "family": "Aulopidae",
+        "species": [
+          "Latropiscis purpurissatus"
+        ]
+      },
+      {
+        "family": "Balitoridae",
+        "species": [
+          "Sewellia lineolata"
+        ]
+      },
+      {
+        "family": "Bathymasteridae",
+        "species": [
+          "Ronquilus jordani"
+        ]
+      },
+      {
+        "family": "Bathysauridae",
+        "species": [
+          "Bathysaurus ferox"
+        ]
+      },
+      {
+        "family": "Berycidae",
+        "species": [
+          "Centroberyx affinis"
+        ]
+      },
+      {
+        "family": "Brachaeluridae",
+        "species": [
+          "Brachaelurus waddi"
+        ]
+      },
+      {
+        "family": "Brachionichthyidae",
+        "species": [
+          "Brachionichthys hirsutus"
+        ]
+      },
+      {
+        "family": "Callorhinchidae",
+        "species": [
+          "Callorhinchus milii"
+        ]
+      },
+      {
+        "family": "Caproidae",
+        "species": [
+          "Antigonia capros"
+        ]
+      },
+      {
+        "family": "Centrolophidae",
+        "species": [
+          "Centrolophus niger"
+        ]
+      },
+      {
+        "family": "Centrophoridae",
+        "species": [
+          "Centrophorus squamosus"
+        ]
+      },
+      {
+        "family": "Cetorhinidae",
+        "species": [
+          "Cetorhinus maximus"
+        ]
+      },
+      {
+        "family": "Chanidae",
+        "species": [
+          "Chanos chanos"
+        ]
+      },
+      {
+        "family": "Channichthyidae",
+        "species": [
+          "Chaenocephalus aceratus"
+        ]
+      },
+      {
+        "family": "Chilodontidae",
+        "species": [
+          "Chilodus punctatus"
+        ]
+      },
+      {
+        "family": "Chirocentridae",
+        "species": [
+          "Chirocentrus dorab"
+        ]
+      },
+      {
+        "family": "Clinidae",
+        "species": [
+          "Heterostichus rostratus"
+        ]
+      },
+      {
+        "family": "Coryphaenidae",
+        "species": [
+          "Coryphaena hippurus"
+        ]
+      },
+      {
+        "family": "Crenuchidae",
+        "species": [
+          "Poecilocharax weitzmani"
+        ]
+      },
+      {
+        "family": "Ctenoluciidae",
+        "species": [
+          "Ctenolucius hujeta"
+        ]
+      },
+      {
+        "family": "Cyclopteridae",
+        "species": [
+          "Cyclopterus lumpus"
+        ]
+      },
+      {
+        "family": "Cynodontidae",
+        "species": [
+          "Hydrolycus scomberoides"
+        ]
+      },
+      {
+        "family": "Dinolestidae",
+        "species": [
+          "Dinolestes lewini"
+        ]
+      },
+      {
+        "family": "Distichodontidae",
+        "species": [
+          "Nannaethiops unitaeniatus"
+        ]
+      },
+      {
+        "family": "Doradidae",
+        "species": [
+          "Platydoras costatus"
+        ]
+      },
+      {
+        "family": "Drepaneidae",
+        "species": [
+          "Drepane punctata"
+        ]
+      },
+      {
+        "family": "Enoplosidae",
+        "species": [
+          "Enoplosus armatus"
+        ]
+      },
+      {
+        "family": "Gadidae",
+        "species": [
+          "Gadus morhua"
+        ]
+      },
+      {
+        "family": "Galaxiidae",
+        "species": [
+          "Galaxias brevipinnis"
+        ]
+      },
+      {
+        "family": "Ginglymostomatidae",
+        "species": [
+          "Ginglymostoma cirratum"
+        ]
+      },
+      {
+        "family": "Gymnarchidae",
+        "species": [
+          "Gymnarchus niloticus"
+        ]
+      },
+      {
+        "family": "Gymnotidae",
+        "species": [
+          "Electrophorus electricus"
+        ]
+      },
+      {
+        "family": "Helostomatidae",
+        "species": [
+          "Helostoma temminckii"
+        ]
+      },
+      {
+        "family": "Hemiodontidae",
+        "species": [
+          "Hemiodus gracilis"
+        ]
+      },
+      {
+        "family": "Lampridae",
+        "species": [
+          "Lampris guttatus"
+        ]
+      },
+      {
+        "family": "Lateolabracidae",
+        "species": [
+          "Lateolabrax japonicus"
+        ]
+      },
+      {
+        "family": "Latridae",
+        "species": [
+          "Latris lineata"
+        ]
+      },
+      {
+        "family": "Leiognathidae",
+        "species": [
+          "Leiognathus brevirostris"
+        ]
+      },
+      {
+        "family": "Lepidosirenidae",
+        "species": [
+          "Lepidosiren paradoxa"
+        ]
+      },
+      {
+        "family": "Liparidae",
+        "species": [
+          "Allocareproctus jordani"
+        ]
+      },
+      {
+        "family": "Lobotidae",
+        "species": [
+          "Lobotes surinamensis"
+        ]
+      },
+      {
+        "family": "Lotidae",
+        "species": [
+          "Lota lota"
+        ]
+      },
+      {
+        "family": "Mastacembelidae",
+        "species": [
+          "Macrognathus aral"
+        ]
+      },
+      {
+        "family": "Menidae",
+        "species": [
+          "Mene maculata"
+        ]
+      },
+      {
+        "family": "Moridae",
+        "species": [
+          "Lotella rhacina"
+        ]
+      },
+      {
+        "family": "Mormyridae",
+        "species": [
+          "Gnathonemus petersii"
+        ]
+      },
+      {
+        "family": "Nandidae",
+        "species": [
+          "Polycentropsis abbreviata"
+        ]
+      },
+      {
+        "family": "Narcinidae",
+        "species": [
+          "Diplobatis ommata"
+        ]
+      },
+      {
+        "family": "Nematistiidae",
+        "species": [
+          "Nematistius pectoralis"
+        ]
+      },
+      {
+        "family": "Neoceratodontidae",
+        "species": [
+          "Neoceratodus forsteri"
+        ]
+      },
+      {
+        "family": "Nomeidae",
+        "species": [
+          "Nomeus gronovii"
+        ]
+      },
+      {
+        "family": "Odacidae",
+        "species": [
+          "Heteroscarus acroptilus"
+        ]
+      },
+      {
+        "family": "Odontaspididae",
+        "species": [
+          "Carcharias taurus"
+        ]
+      },
+      {
+        "family": "Oneirodidae",
+        "species": [
+          "Chaenophryne longiceps"
+        ]
+      },
+      {
+        "family": "Parascylliidae",
+        "species": [
+          "Parascyllium variolatum"
+        ]
+      },
+      {
+        "family": "Parodontidae",
+        "species": [
+          "Apareiodon affinis"
+        ]
+      },
+      {
+        "family": "Pholidichthyidae",
+        "species": [
+          "Pholidichthys leucotaenia"
+        ]
+      },
+      {
+        "family": "Pleuronectidae",
+        "species": [
+          "Ammotretis elongatus"
+        ]
+      },
+      {
+        "family": "Polynemidae",
+        "species": [
+          "Eleutheronema tetradactylum"
+        ]
+      },
+      {
+        "family": "Pomatomidae",
+        "species": [
+          "Pomatomus saltatrix"
+        ]
+      },
+      {
+        "family": "Pristidae",
+        "species": [
+          "Anoxypristis cuspidata"
+        ]
+      },
+      {
+        "family": "Rachycentridae",
+        "species": [
+          "Rachycentron canadum"
+        ]
+      },
+      {
+        "family": "Rajidae",
+        "species": [
+          "Amblyraja hyperborea"
+        ]
+      },
+      {
+        "family": "Rhamphocottidae",
+        "species": [
+          "Rhamphocottus richardsonii"
+        ]
+      },
+      {
+        "family": "Rhincodontidae",
+        "species": [
+          "Rhincodon typus"
+        ]
+      },
+      {
+        "family": "Schilbeidae",
+        "species": [
+          "Pareutropius buffei"
+        ]
+      },
+      {
+        "family": "Scophthalmidae",
+        "species": [
+          "Zeugopterus punctatus"
+        ]
+      },
+      {
+        "family": "Sillaginidae",
+        "species": [
+          "Sillago sihama"
+        ]
+      },
+      {
+        "family": "Siluridae",
+        "species": [
+          "Wallago leerii"
+        ]
+      },
+      {
+        "family": "Stegostomatidae",
+        "species": [
+          "Stegostoma fasciatum"
+        ]
+      },
+      {
+        "family": "Telmatherinidae",
+        "species": [
+          "Marosatherina ladigesi"
+        ]
+      },
+      {
+        "family": "Trachinidae",
+        "species": [
+          "Trachinus draco"
+        ]
+      },
+      {
+        "family": "Trichiuridae",
+        "species": [
+          "Trichiurus lepturus"
+        ]
+      },
+      {
+        "family": "Trichonotidae",
+        "species": [
+          "Trichonotus elegans"
+        ]
+      },
+      {
+        "family": "Triodontidae",
+        "species": [
+          "Triodon macropterus"
+        ]
+      },
+      {
+        "family": "Uranoscopidae",
+        "species": [
+          "Uranoscopus scaber"
+        ]
+      },
+      {
+        "family": "Zanclidae",
+        "species": [
+          "Zanclus cornutus"
+        ]
+      },
+      {
+        "family": "Zeidae",
+        "species": [
+          "Zeus faber"
+        ]
+      }
+    ],
+    "singleton_orders_count": 10,
+    "singleton_orders": [
+      {
+        "order": "Amiiformes",
+        "species": [
+          "Amia calva"
+        ]
+      },
+      {
+        "order": "Anabantiformes",
+        "species": [
+          "Trichogaster fasciata"
+        ]
+      },
+      {
+        "order": "Chimaeriformes",
+        "species": [
+          "Callorhinchus milii"
+        ]
+      },
+      {
+        "order": "Gonorynchiformes",
+        "species": [
+          "Chanos chanos"
+        ]
+      },
+      {
+        "order": "Lampriformes",
+        "species": [
+          "Lampris guttatus"
+        ]
+      },
+      {
+        "order": "Percopsiformes",
+        "species": [
+          "Aphredoderus sayanus"
+        ]
+      },
+      {
+        "order": "Squaliformes",
+        "species": [
+          "Centrophorus squamosus"
+        ]
+      },
+      {
+        "order": "Synbranchiformes",
+        "species": [
+          "Macrognathus aral"
+        ]
+      },
+      {
+        "order": "Torpediniformes",
+        "species": [
+          "Diplobatis ommata"
+        ]
+      },
+      {
+        "order": "Zeiformes",
+        "species": [
+          "Zeus faber"
+        ]
+      }
+    ],
+    "genus_size_distribution": {
+      "max": 67,
+      "min": 1,
+      "mean": 2.59,
+      "median": 1,
+      "top_10": [
+        {
+          "genus": "Chaetodon",
+          "count": 67
+        },
+        {
+          "genus": "Epinephelus",
+          "count": 39
+        },
+        {
+          "genus": "Lutjanus",
+          "count": 37
+        },
+        {
+          "genus": "Halichoeres",
+          "count": 34
+        },
+        {
+          "genus": "Chromis",
+          "count": 33
+        },
+        {
+          "genus": "Acanthurus",
+          "count": 29
+        },
+        {
+          "genus": "Scarus",
+          "count": 28
+        },
+        {
+          "genus": "Centropyge",
+          "count": 27
+        },
+        {
+          "genus": "Corydoras",
+          "count": 25
+        },
+        {
+          "genus": "Pseudanthias",
+          "count": 23
+        }
+      ]
+    },
+    "family_size_distribution": {
+      "max": 219,
+      "min": 1,
+      "mean": 9.96,
+      "median": 2,
+      "top_10": [
+        {
+          "family": "Labridae",
+          "count": 219
+        },
+        {
+          "family": "Cichlidae",
+          "count": 185
+        },
+        {
+          "family": "Pomacentridae",
+          "count": 154
+        },
+        {
+          "family": "Serranidae",
+          "count": 151
+        },
+        {
+          "family": "Gobiidae",
+          "count": 98
+        },
+        {
+          "family": "Chaetodontidae",
+          "count": 97
+        },
+        {
+          "family": "Pomacanthidae",
+          "count": 71
+        },
+        {
+          "family": "Cyprinidae",
+          "count": 60
+        },
+        {
+          "family": "Acanthuridae",
+          "count": 60
+        },
+        {
+          "family": "Scaridae",
+          "count": 54
+        }
+      ]
+    },
+    "order_size_distribution": {
+      "max": 1727,
+      "min": 1,
+      "mean": 50.8,
+      "median": 5,
+      "top_10": [
+        {
+          "order": "Perciformes",
+          "count": 1727
+        },
+        {
+          "order": "Tetraodontiformes",
+          "count": 146
+        },
+        {
+          "order": "Characiformes",
+          "count": 94
+        },
+        {
+          "order": "Scorpaeniformes",
+          "count": 76
+        },
+        {
+          "order": "Siluriformes",
+          "count": 72
+        },
+        {
+          "order": "Cypriniformes",
+          "count": 71
+        },
+        {
+          "order": "Anguilliformes",
+          "count": 45
+        },
+        {
+          "order": "Cyprinodontiformes",
+          "count": 44
+        },
+        {
+          "order": "Beryciformes",
+          "count": 31
+        },
+        {
+          "order": "Carcharhiniformes",
+          "count": 26
+        }
+      ]
+    }
+  },
+  "check_7_folder_crossref": {
+    "csv_species_count": 2540,
+    "folder_species_count": 2540,
+    "matched_count": 2540,
+    "in_csv_not_folders": [],
+    "in_csv_not_folders_count": 0,
+    "in_folders_not_csv": [],
+    "in_folders_not_csv_count": 0
+  },
+  "check_8_known_problematic_genera": {
+    "known_issues_checked": 29,
+    "flagged_genera_count": 24,
+    "flagged_genera": [
+      {
+        "genus": "Antennatus",
+        "note": "Sometimes merged with Antennarius (frogfishes). Check if species correctly assigned.",
+        "species_count": 1,
+        "species": [
+          "Antennarius coccineus"
+        ]
+      },
+      {
+        "genus": "Apogon",
+        "note": "Major revision by Mabuchi et al. (2014) split into multiple genera (Ostorhinchus, Pristiapogon, etc.).",
+        "species_count": 7,
+        "species": [
+          "Apogon doryssa",
+          "Apogon maculatus",
+          "Apogon pseudomaculatus",
+          "Apogon quadrisquamatus",
+          "Apogon talboti",
+          "Apogon townsendi",
+          "Apogon unicolor"
+        ]
+      },
+      {
+        "genus": "Bodianus",
+        "note": "Hogfishes -- some species moved to/from Choerodon.",
+        "species_count": 15,
+        "species": [
+          "Bodianus anthioides",
+          "Bodianus axillaris",
+          "Bodianus bilunulatus",
+          "Bodianus bimaculatus",
+          "Bodianus diana",
+          "Bodianus diplotaenia",
+          "Bodianus izuensis",
+          "Bodianus loxozonus",
+          "Bodianus mesothorax",
+          "Bodianus perditio",
+          "Bodianus pulchellus",
+          "Bodianus rufus",
+          "Bodianus scrofa",
+          "Bodianus solatus",
+          "Bodianus unimaculatus"
+        ]
+      },
+      {
+        "genus": "Carangoides",
+        "note": "Some species historically placed in Caranx. Check Caranx/Carangoides boundary.",
+        "species_count": 11,
+        "species": [
+          "Carangoides bajad",
+          "Carangoides chrysophrys",
+          "Carangoides coeruleopinnatus",
+          "Carangoides equula",
+          "Carangoides ferdau",
+          "Carangoides fulvoguttatus",
+          "Carangoides gymnostethus",
+          "Carangoides hedlandensis",
+          "Carangoides orthogrammus",
+          "Carangoides plagiotaenia",
+          "Caranx bartholomaei"
+        ]
+      },
+      {
+        "genus": "Cheilinus",
+        "note": "Wrasses -- Oxycheilinus split off.",
+        "species_count": 6,
+        "species": [
+          "Cheilinus chlorourus",
+          "Cheilinus fasciatus",
+          "Cheilinus lunulatus",
+          "Cheilinus oxycephalus",
+          "Cheilinus trilobatus",
+          "Cheilinus undulatus"
+        ]
+      },
+      {
+        "genus": "Chromis",
+        "note": "Large genus; some species moved to Azurina, Dascyllus boundary unclear.",
+        "species_count": 33,
+        "species": [
+          "Chromis agilis",
+          "Chromis alpha",
+          "Chromis amboinensis",
+          "Chromis analis",
+          "Chromis atripectoralis",
+          "Chromis caudalis",
+          "Chromis chromis",
+          "Chromis chrysura",
+          "Chromis cinerascens",
+          "Chromis cyanea",
+          "Chromis delta",
+          "Chromis dimidiata",
+          "Chromis enchrysurus",
+          "Chromis fumea",
+          "Chromis hypsilepis",
+          "Chromis insolata",
+          "Chromis iomelas",
+          "Chromis limbata",
+          "Chromis limbaughi",
+          "Chromis lineata",
+          "Chromis margaritifer",
+          "Chromis multilineata",
+          "Chromis nigrura",
+          "Chromis nitida",
+          "Chromis opercularis",
+          "Chromis ovalis",
+          "Chromis punctipinnis",
+          "Chromis retrofasciata",
+          "Chromis scotti",
+          "Chromis ternatensis",
+          "Chromis viridis",
+          "Chromis weberi",
+          "Chromis xanthura"
+        ]
+      },
+      {
+        "genus": "Cirrhilabrus",
+        "note": "Rapidly growing genus with many recent descriptions. Check for outdated names.",
+        "species_count": 17,
+        "species": [
+          "Cirrhilabrus balteatus",
+          "Cirrhilabrus cyanopleura",
+          "Cirrhilabrus exquisitus",
+          "Cirrhilabrus filamentosus",
+          "Cirrhilabrus jordani",
+          "Cirrhilabrus laboutei",
+          "Cirrhilabrus lanceolatus",
+          "Cirrhilabrus lineatus",
+          "Cirrhilabrus lubbocki",
+          "Cirrhilabrus morrisoni",
+          "Cirrhilabrus punctatus",
+          "Cirrhilabrus randalli",
+          "Cirrhilabrus rhomboidalis",
+          "Cirrhilabrus rubrimarginatus",
+          "Cirrhilabrus rubripinnis",
+          "Cirrhilabrus scottorum",
+          "Cirrhilabrus temminckii"
+        ]
+      },
+      {
+        "genus": "Epinephelus",
+        "note": "Very large genus; some split into Hyporthodus, Mycteroperca revised.",
+        "species_count": 39,
+        "species": [
+          "Epinephelus adscensionis",
+          "Epinephelus aeneus",
+          "Epinephelus akaara",
+          "Epinephelus amblycephalus",
+          "Epinephelus areolatus",
+          "Epinephelus awoara",
+          "Epinephelus bilobatus",
+          "Epinephelus bleekeri",
+          "Epinephelus coeruleopunctatus",
+          "Epinephelus coioides",
+          "Epinephelus corallicola",
+          "Epinephelus costae",
+          "Epinephelus cyanopodus",
+          "Epinephelus daemelii",
+          "Epinephelus epistictus",
+          "Epinephelus fasciatus",
+          "Epinephelus flavocaeruleus",
+          "Epinephelus fuscoguttatus",
+          "Epinephelus guttatus",
+          "Epinephelus hexagonatus",
+          "Epinephelus itajara",
+          "Epinephelus labriformis",
+          "Epinephelus lanceolatus",
+          "Epinephelus maculatus",
+          "Epinephelus malabaricus",
+          "Epinephelus marginatus",
+          "Epinephelus merra",
+          "Epinephelus morio",
+          "Epinephelus morrhua",
+          "Epinephelus multinotatus",
+          "Epinephelus ongus",
+          "Epinephelus poecilonotus",
+          "Epinephelus polyphekadion",
+          "Epinephelus quoyanus",
+          "Epinephelus rivulatus",
+          "Epinephelus striatus",
+          "Epinephelus summana",
+          "Epinephelus tauvina",
+          "Epinephelus tukula"
+        ]
+      },
+      {
+        "genus": "Eviota",
+        "note": "Highly speciose goby genus (~120 spp); frequent taxonomic changes.",
+        "species_count": 4,
+        "species": [
+          "Eviota bifasciata",
+          "Eviota guttata",
+          "Eviota prasites",
+          "Eviota sebreei"
+        ]
+      },
+      {
+        "genus": "Gobius",
+        "note": "Historically a catch-all genus; many species moved to other genera.",
+        "species_count": 3,
+        "species": [
+          "Gobius auratus",
+          "Gobius cruentatus",
+          "Gobius fallax"
+        ]
+      },
+      {
+        "genus": "Halichoeres",
+        "note": "Very speciose wrasse genus; some splits proposed.",
+        "species_count": 34,
+        "species": [
+          "Halichoeres argus",
+          "Halichoeres binotopsis",
+          "Halichoeres biocellatus",
+          "Halichoeres bivittatus",
+          "Halichoeres caudalis",
+          "Halichoeres chierchiae",
+          "Halichoeres chloropterus",
+          "Halichoeres chrysus",
+          "Halichoeres claudia",
+          "Halichoeres cosmetus",
+          "Halichoeres cyanocephalus",
+          "Halichoeres dispilus",
+          "Halichoeres garnoti",
+          "Halichoeres hartzfeldii",
+          "Halichoeres hortulanus",
+          "Halichoeres iridis",
+          "Halichoeres maculipinna",
+          "Halichoeres marginatus",
+          "Halichoeres melanochir",
+          "Halichoeres melanurus",
+          "Halichoeres melasmapomus",
+          "Halichoeres nebulosus",
+          "Halichoeres nicholsi",
+          "Halichoeres nigrescens",
+          "Halichoeres ornatissimus",
+          "Halichoeres pictus",
+          "Halichoeres poeyi",
+          "Halichoeres prosopeion",
+          "Halichoeres radiatus",
+          "Halichoeres scapularis",
+          "Halichoeres semicinctus",
+          "Halichoeres solorensis",
+          "Halichoeres trimaculatus",
+          "Halichoeres zeylonicus"
+        ]
+      },
+      {
+        "genus": "Lutjanus",
+        "note": "Large genus with ongoing revisions. Some species moved to Ocyurus.",
+        "species_count": 37,
+        "species": [
+          "Lutjanus agennes",
+          "Lutjanus analis",
+          "Lutjanus apodus",
+          "Lutjanus argentimaculatus",
+          "Lutjanus argentiventris",
+          "Lutjanus bengalensis",
+          "Lutjanus biguttatus",
+          "Lutjanus bohar",
+          "Lutjanus buccanella",
+          "Lutjanus campechanus",
+          "Lutjanus carponotatus",
+          "Lutjanus cyanopterus",
+          "Lutjanus decussatus",
+          "Lutjanus ehrenbergii",
+          "Lutjanus erythropterus",
+          "Lutjanus fulviflamma",
+          "Lutjanus fulvus",
+          "Lutjanus gibbus",
+          "Lutjanus griseus",
+          "Lutjanus guttatus",
+          "Lutjanus jocu",
+          "Lutjanus johnii",
+          "Lutjanus kasmira",
+          "Lutjanus lemniscatus",
+          "Lutjanus lutjanus",
+          "Lutjanus mahogoni",
+          "Lutjanus malabaricus",
+          "Lutjanus monostigma",
+          "Lutjanus quinquelineatus",
+          "Lutjanus rivulatus",
+          "Lutjanus russellii",
+          "Lutjanus sebae",
+          "Lutjanus semicinctus",
+          "Lutjanus synagris",
+          "Lutjanus viridis",
+          "Lutjanus vitta",
+          "Lutjanus vivanus"
+        ]
+      },
+      {
+        "genus": "Neopomacentrus",
+        "note": "Split from Pomacentrus. Check boundary species.",
+        "species_count": 2,
+        "species": [
+          "Neopomacentrus cyanomos",
+          "Neopomacentrus filamentosus"
+        ]
+      },
+      {
+        "genus": "Ostorhinchus",
+        "note": "Split from Apogon by Mabuchi et al. (2014). Check if any still listed as Apogon.",
+        "species_count": 6,
+        "species": [
+          "Ostorhinchus angustatus",
+          "Ostorhinchus aureus",
+          "Ostorhinchus compressus",
+          "Ostorhinchus cyanosoma",
+          "Ostorhinchus doederleini",
+          "Ostorhinchus limenus"
+        ]
+      },
+      {
+        "genus": "Oxycheilinus",
+        "note": "Split from Cheilinus. Check boundary species.",
+        "species_count": 6,
+        "species": [
+          "Oxycheilinus arenatus",
+          "Oxycheilinus bimaculatus",
+          "Oxycheilinus celebicus",
+          "Oxycheilinus digramma",
+          "Oxycheilinus orientalis",
+          "Oxycheilinus unifasciatus"
+        ]
+      },
+      {
+        "genus": "Paracheilinus",
+        "note": "Flasher wrasses -- recent splits from Cirrhilabrus.",
+        "species_count": 6,
+        "species": [
+          "Paracheilinus carpenteri",
+          "Paracheilinus filamentosus",
+          "Paracheilinus flavianalis",
+          "Paracheilinus lineopunctatus",
+          "Paracheilinus mccoskeri",
+          "Paracheilinus octotaenia"
+        ]
+      },
+      {
+        "genus": "Pomacentrus",
+        "note": "Large damselfish genus; some species moved to Neopomacentrus.",
+        "species_count": 19,
+        "species": [
+          "Pomacentrus alexanderae",
+          "Pomacentrus alleni",
+          "Pomacentrus amboinensis",
+          "Pomacentrus auriventris",
+          "Pomacentrus bankanensis",
+          "Pomacentrus brachialis",
+          "Pomacentrus caeruleus",
+          "Pomacentrus coelestis",
+          "Pomacentrus lepidogenys",
+          "Pomacentrus milleri",
+          "Pomacentrus moluccensis",
+          "Pomacentrus nagasakiensis",
+          "Pomacentrus nigromanus",
+          "Pomacentrus pavo",
+          "Pomacentrus philippinus",
+          "Pomacentrus reidi",
+          "Pomacentrus simsiang",
+          "Pomacentrus sulfureus",
+          "Pomacentrus vaiuli"
+        ]
+      },
+      {
+        "genus": "Pristiapogon",
+        "note": "Split from Apogon by Mabuchi et al. (2014).",
+        "species_count": 2,
+        "species": [
+          "Pristiapogon exostigma",
+          "Pristiapogon kallopterus"
+        ]
+      },
+      {
+        "genus": "Pterois",
+        "note": "Lionfishes -- Dendrochirus boundary debated.",
+        "species_count": 7,
+        "species": [
+          "Pterois antennata",
+          "Pterois lunulata",
+          "Pterois miles",
+          "Pterois mombasae",
+          "Pterois radiata",
+          "Pterois russelii",
+          "Pterois volitans"
+        ]
+      },
+      {
+        "genus": "Roa",
+        "note": "Split from Chaetodon by Kuiter (2004). Check if Roa species still listed under Chaetodon.",
+        "species_count": 2,
+        "species": [
+          "Chaetodon modestus",
+          "Roa excelsa"
+        ]
+      },
+      {
+        "genus": "Sebastes",
+        "note": "Very large genus (~110 spp); frequently revised. Some species moved to/from Helicolenus.",
+        "species_count": 22,
+        "species": [
+          "Sebastes atrovirens",
+          "Sebastes auriculatus",
+          "Sebastes babcocki",
+          "Sebastes carnatus",
+          "Sebastes caurinus",
+          "Sebastes chrysomelas",
+          "Sebastes emphaeus",
+          "Sebastes flavidus",
+          "Sebastes maliger",
+          "Sebastes melanops",
+          "Sebastes miniatus",
+          "Sebastes mystinus",
+          "Sebastes nebulosus",
+          "Sebastes nigrocinctus",
+          "Sebastes pinniger",
+          "Sebastes rosaceus",
+          "Sebastes ruberrimus",
+          "Sebastes rubrivinctus",
+          "Sebastes semicinctus",
+          "Sebastes serriceps",
+          "Sebastes umbrosus",
+          "Sebastes viviparus"
+        ]
+      },
+      {
+        "genus": "Synodus",
+        "note": "Lizardfish genus with cryptic species complexes.",
+        "species_count": 5,
+        "species": [
+          "Synodus dermatogenys",
+          "Synodus foetens",
+          "Synodus intermedius",
+          "Synodus jaculum",
+          "Synodus variegatus"
+        ]
+      },
+      {
+        "genus": "Trimma",
+        "note": "Very speciose goby genus; many undescribed species. Names may be outdated.",
+        "species_count": 4,
+        "species": [
+          "Trimma avidori",
+          "Trimma benjamini",
+          "Trimma striatum",
+          "Trimma tevegae"
+        ]
+      },
+      {
+        "genus": "Urolophus",
+        "note": "Urobatis sometimes synonymized with Urolophus. Check round stingrays.",
+        "species_count": 3,
+        "species": [
+          "Urobatis halleri",
+          "Urolophus gigas",
+          "Urolophus javanicus"
+        ]
+      }
+    ],
+    "genera_not_in_dataset": [
+      "Atherinomorus",
+      "Haplochromis",
+      "Hyporthodus",
+      "Sardinella",
+      "Tilapia"
+    ]
+  }
+}

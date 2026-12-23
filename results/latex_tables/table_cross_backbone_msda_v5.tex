@@ -1,0 +1,86 @@
+% table_cross_backbone_msda_v5.tex
+% SigLIP-2 erank = 504 (staircase canonical value).
+% Cross-backbone MSDA v10 comparison on the Ensemble Fishes Dataset (N=391,374 images).
+% Oracle K: Order=68, Family=252, Genus=982, Species=2,540.
+% MSDA v10 pipeline: ISJ bandwidth + elbow L*-selection + n_sigma=5.
+% Success criterion: all of Order, Family, Genus errors < 20%. Species exempt (uses RankMe anchor).
+% Statistics: median and IQR over 5 independent random seeds (42, 123, 456, 789, 2024).
+% erank = spectral complexity (RankMe) of backbone embeddings (constant across seeds).
+% erank/K = erank / oracle K_species. Operating regime [0.5, 1.5] required for MSDA.
+% Data source: msda_v10_cross_backbone_v2.json + staircase metadata.
+%
+% Counterpart of Tab. S16 of the supplementary material (which has its own layout). Usage in a document:
+%   \input{tables/table_cross_backbone_msda_v5}
+
+\begin{table}[t]
+\centering
+\caption{Cross-backbone comparison of MSDA~v10 level discovery on the Ensemble Fishes
+Dataset ($N{=}391{,}374$, Oracle $K$: Order~68, Family~252, Genus~982, Species~2{,}540).
+\emph{erank} is the spectral complexity (RankMe) of backbone embeddings; the operating
+regime $\mathit{erank}/K \in [0.5, 1.5]$ is required for reliable discovery.
+Error (\%) is the relative deviation from oracle $K$ at each taxonomic level,
+reported as median~(IQR) over 5 seeds.
+\emph{Pass} requires all three levels (Order, Family, Genus) to satisfy $\leq\!20\%$ error;
+Species is anchored to $\mathit{erank}$ and exempt from the success check.
+\textbf{Bold} = best (lowest) error per column.}
+\label{tab:cross_backbone_msda}
+\setlength{\tabcolsep}{4pt}
+\small
+\begin{tabular}{@{}l c c r r c c r r r@{}}
+\toprule
+\textbf{Backbone}
+  & \textbf{Dim}
+  & \textbf{Train.}
+  & \textbf{\textit{erank}}
+  & \textbf{\textit{erank}/K}
+  & $L^{*}$
+  & \textbf{Pass}
+  & \textbf{Order Err.}$\downarrow$
+  & \textbf{Family Err.}$\downarrow$
+  & \textbf{Genus Err.}$\downarrow$ \\
+  & & & & & & & (\%) & (\%) & (\%) \\
+\midrule
+DINOv3-7B & 4096 & SSL
+  & 2646 & 1.042
+  & 3 & \textbf{5/5}
+  & \textbf{2.94}~{\footnotesize(2.94)}
+  & \textbf{2.38}~{\footnotesize(1.99)}
+  & \textbf{7.03}~{\footnotesize(0.21)} \\
+DINOv2-g/14 & 1536 & SSL
+  & 985 & 0.388
+  & 3 & 0/5
+  & 45.59~{\footnotesize(5.88)}
+  & 58.33~{\footnotesize(1.98)}
+  & 61.41~{\footnotesize(4.28)} \\
+SigLIP-2 & 1152 & Contr.
+  & 504 & 0.198
+  & 3 & 0/5
+  & 54.41~{\footnotesize(5.88)}
+  & 63.49~{\footnotesize(2.78)}
+  & 75.76~{\footnotesize(1.43)} \\
+BioCLIP-2 & 768 & Sup.
+  & 408 & 0.161
+  & 3 & 0/5
+  & 58.82~{\footnotesize(8.82)}
+  & 62.30~{\footnotesize(0.40)}
+  & 76.68~{\footnotesize(0.20)} \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{\columnwidth}
+  \smallskip
+  \footnotesize
+  \textit{Notes.}
+  Training: SSL = self-supervised (DINO + iBOT + KoLeo);
+  Contr.~= contrastive (image-text, sigmoid loss on WebLI);
+  Sup.~= supervised on TreeOfLife-200M~\cite{stevens2025bioclip2}.
+  DINOv3-7B: 6.7B params, 512\,px input~\cite{oquab2025dinov3}.
+  DINOv2-g/14: 1.1B params, 518\,px input~\cite{oquab2024dinov2}.
+  SigLIP-2: 400M params (SoViT-400M), 384\,px input~\cite{tschannen2025siglip2}.
+  BioCLIP-2: 304M params, 224\,px input~\cite{stevens2025bioclip2}.
+  $L^{*}{=}3$ (elbow) is consistent across all four backbones and seeds,
+  spanning three distinct training paradigms.
+  The operating regime $\mathit{erank}/K \in [0.5, 1.5]$ is satisfied only by DINOv3-7B
+  ($\mathit{erank}/K{=}1.04$); all other backbones fall below the
+  required range, indicating insufficient spectral complexity for taxonomic discovery.
+\end{minipage}
+\end{table}

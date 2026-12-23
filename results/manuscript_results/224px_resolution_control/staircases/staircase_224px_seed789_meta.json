@@ -1,0 +1,18 @@
+{
+  "seed": 789,
+  "K_species": 2751,
+  "K_actual": 2751,
+  "rankme": 2751.0,
+  "n_candidates": 236,
+  "n_valid": 236,
+  "K_range": [
+    5,
+    2750
+  ],
+  "timing": {
+    "stage3_s": 43975.55790519714,
+    "total_s": 44945.11424970627,
+    "total_h": 12.48475395825174
+  },
+  "embeddings": "<CRESCO8_ROOT>/PFS/ltmp/C5_EVALUATION/224px_resolution_control/cls_embeddings_224px.npy"
+}

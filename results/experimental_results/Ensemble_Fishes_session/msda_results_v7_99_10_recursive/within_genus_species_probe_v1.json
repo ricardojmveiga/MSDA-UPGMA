@@ -1,0 +1,184 @@
+{
+  "dataset": "Fish Ensemble",
+  "backbone": "DINOv3-7B CLS 512px",
+  "n_multi_species_genera": 400,
+  "nmi_mean": 0.3825157800278086,
+  "nmi_median": 0.3628709931985765,
+  "nmi_std": 0.289921283994422,
+  "nmi_quantiles": [
+    0.022187181993178373,
+    0.12442127229160163,
+    0.3628709931985765,
+    0.5930174889233291,
+    0.810544820793275
+  ],
+  "ari_mean": 0.3195654194561326,
+  "ari_median": 0.22494512797147315,
+  "per_genus_size_breakdown": {
+    "2": {
+      "n": 180,
+      "nmi_mean": 0.3297164522089515
+    },
+    "3": {
+      "n": 66,
+      "nmi_mean": 0.4041092316282759
+    },
+    "4-5": {
+      "n": 70,
+      "nmi_mean": 0.41314507336354794
+    },
+    "6-10": {
+      "n": 47,
+      "nmi_mean": 0.4479655088430661
+    },
+    "11+": {
+      "n": 37,
+      "nmi_mean": 0.4597731695938778
+    }
+  },
+  "verdict": "PARTIAL_WITHIN_GENUS_SIGNAL",
+  "note": "median within-genus NMI = 0.363 in [0.30, 0.60). Partial signal. Constrained recursive MSDA might give ~1.5-2x species count, noisy per-genus.",
+  "seed": 42,
+  "per_genus_results": [
+    {
+      "genus_id": 1,
+      "n_images": 651,
+      "n_species": 3,
+      "nmi": 0.10969344512550809,
+      "ari": 0.006851363584734061
+    },
+    {
+      "genus_id": 2,
+      "n_images": 108,
+      "n_species": 2,
+      "nmi": 0.0006608123578425649,
+      "ari": -0.005875921729623426
+    },
+    {
+      "genus_id": 6,
+      "n_images": 2804,
+      "n_species": 10,
+      "nmi": 0.23440958296459985,
+      "ari": 0.13019132630458635
+    },
+    {
+      "genus_id": 10,
+      "n_images": 95,
+      "n_species": 3,
+      "nmi": 1.0,
+      "ari": 1.0
+    },
+    {
+      "genus_id": 16,
+      "n_images": 445,
+      "n_species": 5,
+      "nmi": 0.5214241069160587,
+      "ari": 0.3992657519696818
+    },
+    {
+      "genus_id": 17,
+      "n_images": 117,
+      "n_species": 2,
+      "nmi": 0.56764176046787,
+      "ari": 0.6842024230362411
+    },
+    {
+      "genus_id": 18,
+      "n_images": 8047,
+      "n_species": 29,
+      "nmi": 0.4330161531329681,
+      "ari": 0.09670218559183481
+    },
+    {
+      "genus_id": 20,
+      "n_images": 82,
+      "n_species": 3,
+      "nmi": 0.10136900567610502,
+      "ari": 0.01928619018016687
+    },
+    {
+      "genus_id": 22,
+      "n_images": 376,
+      "n_species": 2,
+      "nmi": 0.016305813917598198,
+      "ari": -0.019818545897105834
+    },
+    {
+      "genus_id": 23,
+      "n_images": 74,
+      "n_species": 2,
+      "nmi": 0.535764837240026,
+      "ari": 0.5265738057808914
+    },
+    {
+      "genus_id": 28,
+      "n_images": 416,
+      "n_species": 2,
+      "nmi": 0.007914954424025906,
+      "ari": -0.05074840916499155
+    },
+    {
+      "genus_id": 30,
+      "n_images": 172,
+      "n_species": 3,
+      "nmi": 0.09840103957646364,
+      "ari": 0.10990686491832968
+    },
+    {
+      "genus_id": 32,
+      "n_images": 84,
+      "n_species": 2,
+      "nmi": 0.019902343485250103,
+      "ari": -0.023476903471798035
+    },
+    {
+      "genus_id": 33,
+      "n_images": 181,
+      "n_species": 2,
+      "nmi": 0.15313065567660183,
+      "ari": 0.048470088842328674
+    },
+    {
+      "genus_id": 34,
+      "n_images": 554,
+      "n_species": 4,
+      "nmi": 0.3001996919041003,
+      "ari": 0.1954000422460761
+    },
+    {
+      "genus_id": 35,
+      "n_images": 48,
+      "n_species": 2,
+      "nmi": 0.16478477546939696,
+      "ari": 0.2643258210906853
+    },
+    {
+      "genus_id": 37,
+      "n_images": 97,
+      "n_species": 5,
+      "nmi": 0.0963203853426611,
+      "ari": 0.038475435089760826
+    },
+    {
+      "genus_id": 38,
+      "n_images": 293,
+      "n_species": 9,
+      "nmi": 0.1748244734295528,
+      "ari": 0.06468228808546589
+    },
+    {
+      "genus_id": 40,
+      "n_images": 63,
+      "n_species": 2,
+      "nmi": 0.004316856117667447,
+      "ari": -0.0038518910141424824
+    },
+    {
+      "genus_id": 48,
+      "n_images": 89,
+      "n_species": 2,
+      "nmi": 0.5773367567098935,
+      "ari": 0.6690638625074466
+    }
+  ]
+}

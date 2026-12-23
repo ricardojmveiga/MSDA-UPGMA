@@ -1,0 +1,150 @@
+{
+  "experiment": "PCA-Truncation kNN Fish DINOv3-7B \u2014 Complete Results",
+  "dataset": "Ensemble Fish, 391374 images, 2540 species",
+  "embedding": "DINOv3-7B CLS 512px, 4096-dim, L2-normalized",
+  "preprocessing": "StandardScaler + covariance eigendecomposition PCA; L2-norm per slice before kNN",
+  "v2_job_id": "<JOB>",
+  "v3_job_id": "<JOB>",
+  "v3_elapsed_seconds": 14383.095072746277,
+  "ivf_config": {
+    "nlist": 1024,
+    "nprobe": 64,
+    "threshold_dims": 1000,
+    "expected_recall": ">99.5%",
+    "nprobe_over_nlist_pct": 6.25
+  },
+  "fish": {
+    "rankme": 2686.2,
+    "K_species": 2540,
+    "erank_over_K": 1.0576,
+    "N": 391374,
+    "d": 4096,
+    "cumvar": {
+      "top_50": 0.5591,
+      "top_100": 0.6563,
+      "top_200": 0.7423,
+      "top_500": 0.8414,
+      "top_1000": 0.9049,
+      "top_2000": 0.9593,
+      "top_3000": 0.9854,
+      "top_4096": 1.0
+    },
+    "pca_truncation": {
+      "full_4096": {
+        "dims": "1-4096",
+        "n_dims": 4096,
+        "knn1_accuracy": 0.8701,
+        "variance_fraction": 1.0,
+        "source": "job_<JOB>_IndexFlatIP",
+        "elapsed_seconds": 39577.2
+      },
+      "top_50": {
+        "dims": "1-50",
+        "n_dims": 50,
+        "knn1_accuracy": 0.7761,
+        "variance_fraction": 0.5591,
+        "source": "job_<JOB>_IndexFlatIP",
+        "elapsed_seconds": 581.1
+      },
+      "top_100": {
+        "dims": "1-100",
+        "n_dims": 100,
+        "knn1_accuracy": 0.819,
+        "variance_fraction": 0.6563,
+        "source": "job_<JOB>_IndexFlatIP",
+        "elapsed_seconds": 1040.1
+      },
+      "top_200": {
+        "dims": "1-200",
+        "n_dims": 200,
+        "knn1_accuracy": 0.8456,
+        "variance_fraction": 0.7423,
+        "source": "job_<JOB>_IndexFlatIP",
+        "elapsed_seconds": 1973.5
+      },
+      "top_500": {
+        "dims": "1-500",
+        "n_dims": 500,
+        "knn1_accuracy": 0.8611,
+        "variance_fraction": 0.8414,
+        "source": "job_<JOB>_IndexFlatIP",
+        "elapsed_seconds": 4819.6
+      },
+      "top_1000": {
+        "dims": "1-1000",
+        "n_dims": 1000,
+        "knn1_accuracy": 0.8661,
+        "variance_fraction": 0.9049,
+        "source": "job_<JOB>_IndexFlatIP",
+        "elapsed_seconds": 9556.5
+      },
+      "top_2000": {
+        "dims": "1-2000",
+        "n_dims": 2000,
+        "knn1_accuracy": 0.8688,
+        "variance_fraction": 0.9593,
+        "source": "job_<JOB>_IndexFlatIP",
+        "elapsed_seconds": 19190.1
+      },
+      "mid_201_1000": {
+        "dims": "201-1000",
+        "n_dims": 800,
+        "knn1_accuracy": 0.8727355419624195,
+        "variance_fraction": 0.16262826323509216,
+        "source": "job_v3_IndexFlatIP",
+        "elapsed_seconds": 10447.661270856857
+      },
+      "top_3000": {
+        "dims": "1-3000",
+        "n_dims": 3000,
+        "knn1_accuracy": 0.8696694210652726,
+        "variance_fraction": 0.9854294657707214,
+        "source": "job_v3_IndexIVFFlat_nlist1024_nprobe64",
+        "elapsed_seconds": 922.5234875679016
+      },
+      "tail_2001_4096": {
+        "dims": "2001-4096",
+        "n_dims": 2096,
+        "knn1_accuracy": 0.8436661607567186,
+        "variance_fraction": 0.04073229059576988,
+        "source": "job_v3_IndexIVFFlat_nlist1024_nprobe64",
+        "elapsed_seconds": 642.5804259777069
+      },
+      "tail_1001_4096": {
+        "dims": "1001-4096",
+        "n_dims": 3096,
+        "knn1_accuracy": 0.8629137346885588,
+        "variance_fraction": 0.09507230669260025,
+        "source": "job_v3_IndexIVFFlat_nlist1024_nprobe64",
+        "elapsed_seconds": 952.1057555675507
+      },
+      "tail_501_4096": {
+        "dims": "501-4096",
+        "n_dims": 3596,
+        "knn1_accuracy": 0.869572327236863,
+        "variance_fraction": 0.15861102938652039,
+        "source": "job_v3_IndexIVFFlat_nlist1024_nprobe64",
+        "elapsed_seconds": 1109.9408781528473
+      }
+    }
+  },
+  "provenance": {
+    "v2_completed_slices": [
+      "full_4096",
+      "top_100",
+      "top_1000",
+      "top_200",
+      "top_2000",
+      "top_50",
+      "top_500"
+    ],
+    "v3_computed_slices": [
+      "mid_201_1000",
+      "tail_1001_4096",
+      "tail_2001_4096",
+      "tail_501_4096",
+      "top_3000"
+    ],
+    "all_slices_total": 12
+  }
+}

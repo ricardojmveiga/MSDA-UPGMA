@@ -1,0 +1,4377 @@
+{
+  "experiment": "nsigma_sensitivity_sweep_v2",
+  "n_sigma_values": [
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+  ],
+  "oracle_K": {
+    "order": 68,
+    "family": 252,
+    "genus": 982,
+    "species": 2540
+  },
+  "go_threshold": 0.2,
+  "n_seeds": 25,
+  "elapsed_s": 20.4,
+  "results": {
+    "2.0": {
+      "n_sigma": 2.0,
+      "n_total": 25,
+      "n_valid": 25,
+      "go_count": 0,
+      "go_rate": 0.0,
+      "median_errors": {
+        "order": 17.65,
+        "family": 33.73,
+        "genus": 6.92
+      },
+      "m_mean": 1.4297,
+      "m_std": 0.0183,
+      "h_ISJ_mean": 0.178676,
+      "L_distribution": {
+        "3": 25
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 59,
+            "family": 163,
+            "genus": 969,
+            "species": 2646
+          },
+          "errors": {
+            "order": 13.24,
+            "family": 35.32,
+            "genus": 1.32
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.3993,
+          "h_ISJ": 0.168004,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        },
+        {
+          "seed": 123,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 57,
+            "family": 181,
+            "genus": 914,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 28.17,
+            "genus": 6.92
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4089,
+          "h_ISJ": 0.171387,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        },
+        {
+          "seed": 456,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 53,
+            "family": 173,
+            "genus": 948,
+            "species": 2646
+          },
+          "errors": {
+            "order": 22.06,
+            "family": 31.35,
+            "genus": 3.46
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4519,
+          "h_ISJ": 0.18644,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        },
+        {
+          "seed": 789,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 56,
+            "family": 158,
+            "genus": 916,
+            "species": 2646
+          },
+          "errors": {
+            "order": 17.65,
+            "family": 37.3,
+            "genus": 6.72
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4262,
+          "h_ISJ": 0.177518,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        },
+        {
+          "seed": 2024,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 58,
+            "family": 190,
+            "genus": 910,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 24.6,
+            "genus": 7.33
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4233,
+          "h_ISJ": 0.176475,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        },
+        {
+          "seed": 100,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 54,
+            "family": 167,
+            "genus": 1038,
+            "species": 2646
+          },
+          "errors": {
+            "order": 20.59,
+            "family": 33.73,
+            "genus": 5.7
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.442,
+          "h_ISJ": 0.183011,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        },
+        {
+          "seed": 101,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 56,
+            "family": 167,
+            "genus": 973,
+            "species": 2646
+          },
+          "errors": {
+            "order": 17.65,
+            "family": 33.73,
+            "genus": 0.92
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4279,
+          "h_ISJ": 0.178114,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        },
+        {
+          "seed": 102,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 58,
+            "family": 165,
+            "genus": 1031,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 34.52,
+            "genus": 4.99
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4076,
+          "h_ISJ": 0.170932,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        },
+        {
+          "seed": 103,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 53,
+            "family": 158,
+            "genus": 883,
+            "species": 2646
+          },
+          "errors": {
+            "order": 22.06,
+            "family": 37.3,
+            "genus": 10.08
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4356,
+          "h_ISJ": 0.180788,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        },
+        {
+          "seed": 104,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 50,
+            "family": 159,
+            "genus": 962,
+            "species": 2646
+          },
+          "errors": {
+            "order": 26.47,
+            "family": 36.9,
+            "genus": 2.04
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4464,
+          "h_ISJ": 0.184541,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        },
+        {
+          "seed": 105,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 57,
+            "family": 192,
+            "genus": 971,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 23.81,
+            "genus": 1.12
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4376,
+          "h_ISJ": 0.181475,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        },
+        {
+          "seed": 106,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 61,
+            "family": 184,
+            "genus": 1031,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 26.98,
+            "genus": 4.99
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4225,
+          "h_ISJ": 0.17621,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        },
+        {
+          "seed": 107,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 52,
+            "family": 150,
+            "genus": 894,
+            "species": 2646
+          },
+          "errors": {
+            "order": 23.53,
+            "family": 40.48,
+            "genus": 8.96
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4384,
+          "h_ISJ": 0.181752,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        },
+        {
+          "seed": 108,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 62,
+            "family": 195,
+            "genus": 1055,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 22.62,
+            "genus": 7.43
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.3952,
+          "h_ISJ": 0.166512,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        },
+        {
+          "seed": 109,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 51,
+            "family": 158,
+            "genus": 908,
+            "species": 2646
+          },
+          "errors": {
+            "order": 25.0,
+            "family": 37.3,
+            "genus": 7.54
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4547,
+          "h_ISJ": 0.187396,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        },
+        {
+          "seed": 110,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 57,
+            "family": 174,
+            "genus": 855,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 30.95,
+            "genus": 12.93
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4349,
+          "h_ISJ": 0.180532,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        },
+        {
+          "seed": 111,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 55,
+            "family": 170,
+            "genus": 960,
+            "species": 2646
+          },
+          "errors": {
+            "order": 19.12,
+            "family": 32.54,
+            "genus": 2.24
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4194,
+          "h_ISJ": 0.175128,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        },
+        {
+          "seed": 112,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 58,
+            "family": 173,
+            "genus": 893,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 31.35,
+            "genus": 9.06
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4294,
+          "h_ISJ": 0.178641,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        },
+        {
+          "seed": 113,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 57,
+            "family": 164,
+            "genus": 912,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 34.92,
+            "genus": 7.13
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4408,
+          "h_ISJ": 0.1826,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        },
+        {
+          "seed": 114,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 58,
+            "family": 190,
+            "genus": 1024,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 24.6,
+            "genus": 4.28
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4332,
+          "h_ISJ": 0.179951,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        },
+        {
+          "seed": 115,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 48,
+            "family": 160,
+            "genus": 839,
+            "species": 2646
+          },
+          "errors": {
+            "order": 29.41,
+            "family": 36.51,
+            "genus": 14.56
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4555,
+          "h_ISJ": 0.187682,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        },
+        {
+          "seed": 116,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 44,
+            "family": 153,
+            "genus": 855,
+            "species": 2646
+          },
+          "errors": {
+            "order": 35.29,
+            "family": 39.29,
+            "genus": 12.93
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4636,
+          "h_ISJ": 0.190455,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        },
+        {
+          "seed": 117,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 50,
+            "family": 149,
+            "genus": 862,
+            "species": 2646
+          },
+          "errors": {
+            "order": 26.47,
+            "family": 40.87,
+            "genus": 12.22
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4317,
+          "h_ISJ": 0.179448,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        },
+        {
+          "seed": 118,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 53,
+            "family": 167,
+            "genus": 956,
+            "species": 2646
+          },
+          "errors": {
+            "order": 22.06,
+            "family": 33.73,
+            "genus": 2.65
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.4222,
+          "h_ISJ": 0.176087,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        },
+        {
+          "seed": 119,
+          "n_sigma": 2.0,
+          "discovered": {
+            "order": 57,
+            "family": 169,
+            "genus": 910,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 32.94,
+            "genus": 7.33
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.3933,
+          "h_ISJ": 0.165822,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      ]
+    },
+    "3.0": {
+      "n_sigma": 3.0,
+      "n_total": 25,
+      "n_valid": 25,
+      "go_count": 15,
+      "go_rate": 0.6,
+      "median_errors": {
+        "order": 14.71,
+        "family": 18.65,
+        "genus": 5.4
+      },
+      "m_mean": 1.7095,
+      "m_std": 0.0327,
+      "h_ISJ_mean": 0.178676,
+      "L_distribution": {
+        "3": 25
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 63,
+            "family": 204,
+            "genus": 929,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 19.05,
+            "genus": 5.4
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.6553,
+          "h_ISJ": 0.168004,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        },
+        {
+          "seed": 123,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 56,
+            "family": 207,
+            "genus": 918,
+            "species": 2646
+          },
+          "errors": {
+            "order": 17.65,
+            "family": 17.86,
+            "genus": 6.52
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.6722,
+          "h_ISJ": 0.171387,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        },
+        {
+          "seed": 456,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 58,
+            "family": 209,
+            "genus": 935,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 17.06,
+            "genus": 4.79
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.7495,
+          "h_ISJ": 0.18644,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        },
+        {
+          "seed": 789,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 60,
+            "family": 201,
+            "genus": 928,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 20.24,
+            "genus": 5.5
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.7033,
+          "h_ISJ": 0.177518,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        },
+        {
+          "seed": 2024,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 63,
+            "family": 234,
+            "genus": 948,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 7.14,
+            "genus": 3.46
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.698,
+          "h_ISJ": 0.176475,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        },
+        {
+          "seed": 100,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 58,
+            "family": 215,
+            "genus": 1052,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 14.68,
+            "genus": 7.13
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.7316,
+          "h_ISJ": 0.183011,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        },
+        {
+          "seed": 101,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 59,
+            "family": 219,
+            "genus": 1011,
+            "species": 2646
+          },
+          "errors": {
+            "order": 13.24,
+            "family": 13.1,
+            "genus": 2.95
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.7063,
+          "h_ISJ": 0.178114,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        },
+        {
+          "seed": 102,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 64,
+            "family": 205,
+            "genus": 1007,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 18.65,
+            "genus": 2.55
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.67,
+          "h_ISJ": 0.170932,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        },
+        {
+          "seed": 103,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 57,
+            "family": 187,
+            "genus": 904,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 25.79,
+            "genus": 7.94
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.7201,
+          "h_ISJ": 0.180788,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        },
+        {
+          "seed": 104,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 54,
+            "family": 203,
+            "genus": 936,
+            "species": 2646
+          },
+          "errors": {
+            "order": 20.59,
+            "family": 19.44,
+            "genus": 4.68
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.7395,
+          "h_ISJ": 0.184541,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        },
+        {
+          "seed": 105,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 62,
+            "family": 221,
+            "genus": 984,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 12.3,
+            "genus": 0.2
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.7236,
+          "h_ISJ": 0.181475,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        },
+        {
+          "seed": 106,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 70,
+            "family": 227,
+            "genus": 1082,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 9.92,
+            "genus": 10.18
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.6966,
+          "h_ISJ": 0.17621,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        },
+        {
+          "seed": 107,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 57,
+            "family": 199,
+            "genus": 922,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 21.03,
+            "genus": 6.11
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.7251,
+          "h_ISJ": 0.181752,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        },
+        {
+          "seed": 108,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 67,
+            "family": 231,
+            "genus": 1078,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 8.33,
+            "genus": 9.78
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.648,
+          "h_ISJ": 0.166512,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        },
+        {
+          "seed": 109,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 55,
+            "family": 196,
+            "genus": 933,
+            "species": 2646
+          },
+          "errors": {
+            "order": 19.12,
+            "family": 22.22,
+            "genus": 4.99
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.7545,
+          "h_ISJ": 0.187396,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        },
+        {
+          "seed": 110,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 60,
+            "family": 219,
+            "genus": 905,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 13.1,
+            "genus": 7.84
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.7187,
+          "h_ISJ": 0.180532,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        },
+        {
+          "seed": 111,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 58,
+            "family": 198,
+            "genus": 990,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 21.43,
+            "genus": 0.81
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.6911,
+          "h_ISJ": 0.175128,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        },
+        {
+          "seed": 112,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 62,
+            "family": 213,
+            "genus": 854,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 15.48,
+            "genus": 13.03
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.709,
+          "h_ISJ": 0.178641,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        },
+        {
+          "seed": 113,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 64,
+            "family": 211,
+            "genus": 939,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 16.27,
+            "genus": 4.38
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.7294,
+          "h_ISJ": 0.1826,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        },
+        {
+          "seed": 114,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 61,
+            "family": 205,
+            "genus": 965,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 18.65,
+            "genus": 1.73
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.7158,
+          "h_ISJ": 0.179951,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        },
+        {
+          "seed": 115,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 53,
+            "family": 190,
+            "genus": 875,
+            "species": 2646
+          },
+          "errors": {
+            "order": 22.06,
+            "family": 24.6,
+            "genus": 10.9
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.756,
+          "h_ISJ": 0.187682,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        },
+        {
+          "seed": 116,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 52,
+            "family": 189,
+            "genus": 819,
+            "species": 2646
+          },
+          "errors": {
+            "order": 23.53,
+            "family": 25.0,
+            "genus": 16.6
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.7707,
+          "h_ISJ": 0.190455,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        },
+        {
+          "seed": 117,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 52,
+            "family": 183,
+            "genus": 909,
+            "species": 2646
+          },
+          "errors": {
+            "order": 23.53,
+            "family": 27.38,
+            "genus": 7.43
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.7132,
+          "h_ISJ": 0.179448,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        },
+        {
+          "seed": 118,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 57,
+            "family": 203,
+            "genus": 971,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 19.44,
+            "genus": 1.12
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.696,
+          "h_ISJ": 0.176087,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        },
+        {
+          "seed": 119,
+          "n_sigma": 3.0,
+          "discovered": {
+            "order": 58,
+            "family": 190,
+            "genus": 936,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 24.6,
+            "genus": 4.68
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 1.6445,
+          "h_ISJ": 0.165822,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      ]
+    },
+    "4.0": {
+      "n_sigma": 4.0,
+      "n_total": 25,
+      "n_valid": 25,
+      "go_count": 24,
+      "go_rate": 0.96,
+      "median_errors": {
+        "order": 7.35,
+        "family": 12.7,
+        "genus": 6.62
+      },
+      "m_mean": 2.0442,
+      "m_std": 0.0521,
+      "h_ISJ_mean": 0.178676,
+      "L_distribution": {
+        "3": 25
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 66,
+            "family": 224,
+            "genus": 993,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 11.11,
+            "genus": 1.12
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.9582,
+          "h_ISJ": 0.168004,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        },
+        {
+          "seed": 123,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 61,
+            "family": 217,
+            "genus": 904,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 13.89,
+            "genus": 7.94
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.9849,
+          "h_ISJ": 0.171387,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        },
+        {
+          "seed": 456,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 62,
+            "family": 235,
+            "genus": 998,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 6.75,
+            "genus": 1.63
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.108,
+          "h_ISJ": 0.18644,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        },
+        {
+          "seed": 789,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 66,
+            "family": 203,
+            "genus": 821,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 19.44,
+            "genus": 16.4
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0341,
+          "h_ISJ": 0.177518,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        },
+        {
+          "seed": 2024,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 65,
+            "family": 234,
+            "genus": 891,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 7.14,
+            "genus": 9.27
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0257,
+          "h_ISJ": 0.176475,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        },
+        {
+          "seed": 100,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 62,
+            "family": 226,
+            "genus": 1052,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 10.32,
+            "genus": 7.13
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0793,
+          "h_ISJ": 0.183011,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        },
+        {
+          "seed": 101,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 63,
+            "family": 220,
+            "genus": 983,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 12.7,
+            "genus": 0.1
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.039,
+          "h_ISJ": 0.178114,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        },
+        {
+          "seed": 102,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 68,
+            "family": 221,
+            "genus": 949,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 12.3,
+            "genus": 3.36
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.9812,
+          "h_ISJ": 0.170932,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        },
+        {
+          "seed": 103,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 62,
+            "family": 216,
+            "genus": 952,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 14.29,
+            "genus": 3.05
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0609,
+          "h_ISJ": 0.180788,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        },
+        {
+          "seed": 104,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 61,
+            "family": 211,
+            "genus": 902,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 16.27,
+            "genus": 8.15
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0921,
+          "h_ISJ": 0.184541,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        },
+        {
+          "seed": 105,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 64,
+            "family": 236,
+            "genus": 1026,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 6.35,
+            "genus": 4.48
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0666,
+          "h_ISJ": 0.181475,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        },
+        {
+          "seed": 106,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 72,
+            "family": 257,
+            "genus": 1045,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 1.98,
+            "genus": 6.42
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0235,
+          "h_ISJ": 0.17621,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        },
+        {
+          "seed": 107,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 64,
+            "family": 220,
+            "genus": 917,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 12.7,
+            "genus": 6.62
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0689,
+          "h_ISJ": 0.181752,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        },
+        {
+          "seed": 108,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 67,
+            "family": 240,
+            "genus": 1060,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 4.76,
+            "genus": 7.94
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.9465,
+          "h_ISJ": 0.166512,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        },
+        {
+          "seed": 109,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 62,
+            "family": 236,
+            "genus": 946,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 6.35,
+            "genus": 3.67
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.1161,
+          "h_ISJ": 0.187396,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        },
+        {
+          "seed": 110,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 61,
+            "family": 208,
+            "genus": 832,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 17.46,
+            "genus": 15.27
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0588,
+          "h_ISJ": 0.180532,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        },
+        {
+          "seed": 111,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 63,
+            "family": 218,
+            "genus": 970,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 13.49,
+            "genus": 1.22
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0148,
+          "h_ISJ": 0.175128,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        },
+        {
+          "seed": 112,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 67,
+            "family": 242,
+            "genus": 892,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 3.97,
+            "genus": 9.16
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0433,
+          "h_ISJ": 0.178641,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        },
+        {
+          "seed": 113,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 67,
+            "family": 229,
+            "genus": 953,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 9.13,
+            "genus": 2.95
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0759,
+          "h_ISJ": 0.1826,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        },
+        {
+          "seed": 114,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 65,
+            "family": 214,
+            "genus": 936,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 15.08,
+            "genus": 4.68
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.054,
+          "h_ISJ": 0.179951,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        },
+        {
+          "seed": 115,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 57,
+            "family": 208,
+            "genus": 859,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 17.46,
+            "genus": 12.53
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.1185,
+          "h_ISJ": 0.187682,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        },
+        {
+          "seed": 116,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 56,
+            "family": 196,
+            "genus": 793,
+            "species": 2646
+          },
+          "errors": {
+            "order": 17.65,
+            "family": 22.22,
+            "genus": 19.25
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 2.1422,
+          "h_ISJ": 0.190455,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        },
+        {
+          "seed": 117,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 57,
+            "family": 207,
+            "genus": 888,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 17.86,
+            "genus": 9.57
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0499,
+          "h_ISJ": 0.179448,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        },
+        {
+          "seed": 118,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 61,
+            "family": 215,
+            "genus": 959,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 14.68,
+            "genus": 2.34
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.0225,
+          "h_ISJ": 0.176087,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        },
+        {
+          "seed": 119,
+          "n_sigma": 4.0,
+          "discovered": {
+            "order": 62,
+            "family": 205,
+            "genus": 890,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 18.65,
+            "genus": 9.37
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 1.9412,
+          "h_ISJ": 0.165822,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      ]
+    },
+    "5.0": {
+      "n_sigma": 5.0,
+      "n_total": 25,
+      "n_valid": 25,
+      "go_count": 25,
+      "go_rate": 1.0,
+      "median_errors": {
+        "order": 4.41,
+        "family": 3.97,
+        "genus": 5.3
+      },
+      "m_mean": 2.4446,
+      "m_std": 0.0778,
+      "h_ISJ_mean": 0.178676,
+      "L_distribution": {
+        "3": 25
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 67,
+            "family": 242,
+            "genus": 1050,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 3.97,
+            "genus": 6.92
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.3164,
+          "h_ISJ": 0.168004,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        },
+        {
+          "seed": 123,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 64,
+            "family": 247,
+            "genus": 913,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 1.98,
+            "genus": 7.03
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.3559,
+          "h_ISJ": 0.171387,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        },
+        {
+          "seed": 456,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 63,
+            "family": 246,
+            "genus": 949,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 2.38,
+            "genus": 3.36
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.5401,
+          "h_ISJ": 0.18644,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        },
+        {
+          "seed": 789,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 70,
+            "family": 228,
+            "genus": 893,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 9.52,
+            "genus": 9.06
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4293,
+          "h_ISJ": 0.177518,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        },
+        {
+          "seed": 2024,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 66,
+            "family": 250,
+            "genus": 912,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 0.79,
+            "genus": 7.13
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4166,
+          "h_ISJ": 0.176475,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        },
+        {
+          "seed": 100,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 65,
+            "family": 254,
+            "genus": 997,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 0.79,
+            "genus": 1.53
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4969,
+          "h_ISJ": 0.183011,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        },
+        {
+          "seed": 101,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 66,
+            "family": 248,
+            "genus": 974,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 1.59,
+            "genus": 0.81
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4365,
+          "h_ISJ": 0.178114,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        },
+        {
+          "seed": 102,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 71,
+            "family": 260,
+            "genus": 1042,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 3.17,
+            "genus": 6.11
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.3506,
+          "h_ISJ": 0.170932,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        },
+        {
+          "seed": 103,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 64,
+            "family": 242,
+            "genus": 957,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 3.97,
+            "genus": 2.55
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4693,
+          "h_ISJ": 0.180788,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        },
+        {
+          "seed": 104,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 63,
+            "family": 235,
+            "genus": 891,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 6.75,
+            "genus": 9.27
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.5161,
+          "h_ISJ": 0.184541,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        },
+        {
+          "seed": 105,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 64,
+            "family": 234,
+            "genus": 972,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 7.14,
+            "genus": 1.02
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4778,
+          "h_ISJ": 0.181475,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        },
+        {
+          "seed": 106,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 76,
+            "family": 259,
+            "genus": 1013,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 2.78,
+            "genus": 3.16
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4134,
+          "h_ISJ": 0.17621,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        },
+        {
+          "seed": 107,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 67,
+            "family": 261,
+            "genus": 999,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 3.57,
+            "genus": 1.73
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4812,
+          "h_ISJ": 0.181752,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        },
+        {
+          "seed": 108,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 69,
+            "family": 266,
+            "genus": 1138,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 5.56,
+            "genus": 15.89
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.2992,
+          "h_ISJ": 0.166512,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        },
+        {
+          "seed": 109,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 66,
+            "family": 233,
+            "genus": 911,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 7.54,
+            "genus": 7.23
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.5523,
+          "h_ISJ": 0.187396,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        },
+        {
+          "seed": 110,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 62,
+            "family": 230,
+            "genus": 866,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 8.73,
+            "genus": 11.81
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4662,
+          "h_ISJ": 0.180532,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        },
+        {
+          "seed": 111,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 65,
+            "family": 235,
+            "genus": 1024,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 6.75,
+            "genus": 4.28
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4004,
+          "h_ISJ": 0.175128,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        },
+        {
+          "seed": 112,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 67,
+            "family": 243,
+            "genus": 917,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 3.57,
+            "genus": 6.62
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.443,
+          "h_ISJ": 0.178641,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        },
+        {
+          "seed": 113,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 71,
+            "family": 251,
+            "genus": 1018,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 0.4,
+            "genus": 3.67
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4918,
+          "h_ISJ": 0.1826,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        },
+        {
+          "seed": 114,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 67,
+            "family": 242,
+            "genus": 937,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 3.97,
+            "genus": 4.58
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.459,
+          "h_ISJ": 0.179951,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        },
+        {
+          "seed": 115,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 60,
+            "family": 234,
+            "genus": 881,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 7.14,
+            "genus": 10.29
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.5559,
+          "h_ISJ": 0.187682,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        },
+        {
+          "seed": 116,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 61,
+            "family": 218,
+            "genus": 856,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 13.49,
+            "genus": 12.83
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.5916,
+          "h_ISJ": 0.190455,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        },
+        {
+          "seed": 117,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 62,
+            "family": 231,
+            "genus": 933,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 8.33,
+            "genus": 4.99
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4528,
+          "h_ISJ": 0.179448,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        },
+        {
+          "seed": 118,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 63,
+            "family": 243,
+            "genus": 1034,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 3.57,
+            "genus": 5.3
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.4119,
+          "h_ISJ": 0.176087,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        },
+        {
+          "seed": 119,
+          "n_sigma": 5.0,
+          "discovered": {
+            "order": 64,
+            "family": 228,
+            "genus": 938,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 9.52,
+            "genus": 4.48
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.2913,
+          "h_ISJ": 0.165822,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      ]
+    },
+    "6.0": {
+      "n_sigma": 6.0,
+      "n_total": 25,
+      "n_valid": 25,
+      "go_count": 24,
+      "go_rate": 0.96,
+      "median_errors": {
+        "order": 2.94,
+        "family": 3.97,
+        "genus": 11.1
+      },
+      "m_mean": 2.9235,
+      "m_std": 0.1116,
+      "h_ISJ_mean": 0.178676,
+      "L_distribution": {
+        "3": 25
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 70,
+            "family": 259,
+            "genus": 1016,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 2.78,
+            "genus": 3.46
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.7402,
+          "h_ISJ": 0.168004,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        },
+        {
+          "seed": 123,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 67,
+            "family": 228,
+            "genus": 804,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 9.52,
+            "genus": 18.13
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.7964,
+          "h_ISJ": 0.171387,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        },
+        {
+          "seed": 456,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 67,
+            "family": 245,
+            "genus": 843,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 2.78,
+            "genus": 14.15
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.0607,
+          "h_ISJ": 0.18644,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        },
+        {
+          "seed": 789,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 75,
+            "family": 260,
+            "genus": 873,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 3.17,
+            "genus": 11.1
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9012,
+          "h_ISJ": 0.177518,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        },
+        {
+          "seed": 2024,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 71,
+            "family": 235,
+            "genus": 819,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 6.75,
+            "genus": 16.6
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.883,
+          "h_ISJ": 0.176475,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        },
+        {
+          "seed": 100,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 68,
+            "family": 257,
+            "genus": 897,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 1.98,
+            "genus": 8.66
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9984,
+          "h_ISJ": 0.183011,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        },
+        {
+          "seed": 101,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 70,
+            "family": 261,
+            "genus": 942,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 3.57,
+            "genus": 4.07
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9115,
+          "h_ISJ": 0.178114,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        },
+        {
+          "seed": 102,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 75,
+            "family": 282,
+            "genus": 984,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 11.9,
+            "genus": 0.2
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.7887,
+          "h_ISJ": 0.170932,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        },
+        {
+          "seed": 103,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 68,
+            "family": 257,
+            "genus": 859,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 1.98,
+            "genus": 12.53
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9586,
+          "h_ISJ": 0.180788,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        },
+        {
+          "seed": 104,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 64,
+            "family": 233,
+            "genus": 852,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 7.54,
+            "genus": 13.24
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.026,
+          "h_ISJ": 0.184541,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        },
+        {
+          "seed": 105,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 68,
+            "family": 241,
+            "genus": 874,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 4.37,
+            "genus": 11.0
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9709,
+          "h_ISJ": 0.181475,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        },
+        {
+          "seed": 106,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 80,
+            "family": 273,
+            "genus": 943,
+            "species": 2646
+          },
+          "errors": {
+            "order": 17.65,
+            "family": 8.33,
+            "genus": 3.97
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.8785,
+          "h_ISJ": 0.17621,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        },
+        {
+          "seed": 107,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 67,
+            "family": 244,
+            "genus": 898,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 3.17,
+            "genus": 8.55
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9758,
+          "h_ISJ": 0.181752,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        },
+        {
+          "seed": 108,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 73,
+            "family": 295,
+            "genus": 1065,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 17.06,
+            "genus": 8.45
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.7158,
+          "h_ISJ": 0.166512,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        },
+        {
+          "seed": 109,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 70,
+            "family": 246,
+            "genus": 849,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 2.38,
+            "genus": 13.54
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.0783,
+          "h_ISJ": 0.187396,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        },
+        {
+          "seed": 110,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 68,
+            "family": 240,
+            "genus": 799,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 4.76,
+            "genus": 18.64
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9541,
+          "h_ISJ": 0.180532,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        },
+        {
+          "seed": 111,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 68,
+            "family": 248,
+            "genus": 982,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 1.59,
+            "genus": 0.0
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.8598,
+          "h_ISJ": 0.175128,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        },
+        {
+          "seed": 112,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 72,
+            "family": 238,
+            "genus": 786,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 5.56,
+            "genus": 19.96
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9208,
+          "h_ISJ": 0.178641,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        },
+        {
+          "seed": 113,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 74,
+            "family": 261,
+            "genus": 919,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 3.57,
+            "genus": 6.42
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.991,
+          "h_ISJ": 0.1826,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        },
+        {
+          "seed": 114,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 72,
+            "family": 252,
+            "genus": 874,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 0.0,
+            "genus": 11.0
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9438,
+          "h_ISJ": 0.179951,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        },
+        {
+          "seed": 115,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 65,
+            "family": 242,
+            "genus": 813,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 3.97,
+            "genus": 17.21
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.0836,
+          "h_ISJ": 0.187682,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        },
+        {
+          "seed": 116,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 62,
+            "family": 225,
+            "genus": 784,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 10.71,
+            "genus": 20.16
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.1353,
+          "h_ISJ": 0.190455,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        },
+        {
+          "seed": 117,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 64,
+            "family": 235,
+            "genus": 860,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 6.75,
+            "genus": 12.42
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.9349,
+          "h_ISJ": 0.179448,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        },
+        {
+          "seed": 118,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 67,
+            "family": 244,
+            "genus": 932,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 3.17,
+            "genus": 5.09
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.8763,
+          "h_ISJ": 0.176087,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        },
+        {
+          "seed": 119,
+          "n_sigma": 6.0,
+          "discovered": {
+            "order": 68,
+            "family": 238,
+            "genus": 860,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 5.56,
+            "genus": 12.42
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 2.7045,
+          "h_ISJ": 0.165822,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      ]
+    },
+    "7.0": {
+      "n_sigma": 7.0,
+      "n_total": 25,
+      "n_valid": 25,
+      "go_count": 8,
+      "go_rate": 0.32,
+      "median_errors": {
+        "order": 5.88,
+        "family": 15.87,
+        "genus": 21.38
+      },
+      "m_mean": 3.4964,
+      "m_std": 0.1555,
+      "h_ISJ_mean": 0.178676,
+      "L_distribution": {
+        "3": 25
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 73,
+            "family": 265,
+            "genus": 928,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 5.16,
+            "genus": 5.5
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.2415,
+          "h_ISJ": 0.168004,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        },
+        {
+          "seed": 123,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 69,
+            "family": 202,
+            "genus": 731,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 19.84,
+            "genus": 25.56
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.3192,
+          "h_ISJ": 0.171387,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        },
+        {
+          "seed": 456,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 71,
+            "family": 212,
+            "genus": 763,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 15.87,
+            "genus": 22.3
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.688,
+          "h_ISJ": 0.18644,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        },
+        {
+          "seed": 789,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 77,
+            "family": 192,
+            "genus": 768,
+            "species": 2646
+          },
+          "errors": {
+            "order": 13.24,
+            "family": 23.81,
+            "genus": 21.79
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.4647,
+          "h_ISJ": 0.177518,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        },
+        {
+          "seed": 2024,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 74,
+            "family": 239,
+            "genus": 778,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 5.16,
+            "genus": 20.77
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.4395,
+          "h_ISJ": 0.176475,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        },
+        {
+          "seed": 100,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 71,
+            "family": 210,
+            "genus": 783,
+            "species": 2646
+          },
+          "errors": {
+            "order": 4.41,
+            "family": 16.67,
+            "genus": 20.26
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.6005,
+          "h_ISJ": 0.183011,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        },
+        {
+          "seed": 101,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 73,
+            "family": 205,
+            "genus": 803,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 18.65,
+            "genus": 18.23
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.4792,
+          "h_ISJ": 0.178114,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        },
+        {
+          "seed": 102,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 78,
+            "family": 262,
+            "genus": 876,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 3.97,
+            "genus": 10.79
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.3086,
+          "h_ISJ": 0.170932,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        },
+        {
+          "seed": 103,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 72,
+            "family": 221,
+            "genus": 763,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 12.3,
+            "genus": 22.3
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.5449,
+          "h_ISJ": 0.180788,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        },
+        {
+          "seed": 104,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 69,
+            "family": 195,
+            "genus": 730,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 22.62,
+            "genus": 25.66
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.6393,
+          "h_ISJ": 0.184541,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        },
+        {
+          "seed": 105,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 74,
+            "family": 233,
+            "genus": 795,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 7.54,
+            "genus": 19.04
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.562,
+          "h_ISJ": 0.181475,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        },
+        {
+          "seed": 106,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 84,
+            "family": 243,
+            "genus": 884,
+            "species": 2646
+          },
+          "errors": {
+            "order": 23.53,
+            "family": 3.57,
+            "genus": 9.98
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.4331,
+          "h_ISJ": 0.17621,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        },
+        {
+          "seed": 107,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 72,
+            "family": 199,
+            "genus": 769,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 21.03,
+            "genus": 21.69
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.5689,
+          "h_ISJ": 0.181752,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        },
+        {
+          "seed": 108,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 76,
+            "family": 261,
+            "genus": 895,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 3.57,
+            "genus": 8.86
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.2078,
+          "h_ISJ": 0.166512,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        },
+        {
+          "seed": 109,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 73,
+            "family": 203,
+            "genus": 739,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 19.44,
+            "genus": 24.75
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.7128,
+          "h_ISJ": 0.187396,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        },
+        {
+          "seed": 110,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 70,
+            "family": 203,
+            "genus": 731,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 19.44,
+            "genus": 25.56
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.5386,
+          "h_ISJ": 0.180532,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        },
+        {
+          "seed": 111,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 72,
+            "family": 256,
+            "genus": 881,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 1.59,
+            "genus": 10.29
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.4072,
+          "h_ISJ": 0.175128,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        },
+        {
+          "seed": 112,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 75,
+            "family": 211,
+            "genus": 722,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 16.27,
+            "genus": 26.48
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.4921,
+          "h_ISJ": 0.178641,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        },
+        {
+          "seed": 113,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 79,
+            "family": 231,
+            "genus": 780,
+            "species": 2646
+          },
+          "errors": {
+            "order": 16.18,
+            "family": 8.33,
+            "genus": 20.57
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.5902,
+          "h_ISJ": 0.1826,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        },
+        {
+          "seed": 114,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 74,
+            "family": 212,
+            "genus": 788,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 15.87,
+            "genus": 19.76
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.5242,
+          "h_ISJ": 0.179951,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        },
+        {
+          "seed": 115,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 69,
+            "family": 174,
+            "genus": 706,
+            "species": 2646
+          },
+          "errors": {
+            "order": 1.47,
+            "family": 30.95,
+            "genus": 28.11
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.7202,
+          "h_ISJ": 0.187682,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        },
+        {
+          "seed": 116,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 68,
+            "family": 174,
+            "genus": 685,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 30.95,
+            "genus": 30.24
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.7931,
+          "h_ISJ": 0.190455,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        },
+        {
+          "seed": 117,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 68,
+            "family": 172,
+            "genus": 763,
+            "species": 2646
+          },
+          "errors": {
+            "order": 0.0,
+            "family": 31.75,
+            "genus": 22.3
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.5118,
+          "h_ISJ": 0.179448,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        },
+        {
+          "seed": 118,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 70,
+            "family": 246,
+            "genus": 856,
+            "species": 2646
+          },
+          "errors": {
+            "order": 2.94,
+            "family": 2.38,
+            "genus": 12.83
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.4302,
+          "h_ISJ": 0.176087,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        },
+        {
+          "seed": 119,
+          "n_sigma": 7.0,
+          "discovered": {
+            "order": 72,
+            "family": 233,
+            "genus": 772,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 7.54,
+            "genus": 21.38
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.1923,
+          "h_ISJ": 0.165822,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      ]
+    },
+    "8.0": {
+      "n_sigma": 8.0,
+      "n_total": 25,
+      "n_valid": 25,
+      "go_count": 3,
+      "go_rate": 0.12,
+      "median_errors": {
+        "order": 11.76,
+        "family": 18.65,
+        "genus": 28.31
+      },
+      "m_mean": 4.1817,
+      "m_std": 0.2124,
+      "h_ISJ_mean": 0.178676,
+      "L_distribution": {
+        "3": 25
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 77,
+            "family": 225,
+            "genus": 797,
+            "species": 2646
+          },
+          "errors": {
+            "order": 13.24,
+            "family": 10.71,
+            "genus": 18.84
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.8345,
+          "h_ISJ": 0.168004,
+          "centers_K": [
+            55,
+            225,
+            989
+          ]
+        },
+        {
+          "seed": 123,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 72,
+            "family": 202,
+            "genus": 703,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 19.84,
+            "genus": 28.41
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.9397,
+          "h_ISJ": 0.171387,
+          "centers_K": [
+            47,
+            202,
+            918
+          ]
+        },
+        {
+          "seed": 456,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 74,
+            "family": 212,
+            "genus": 668,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 15.87,
+            "genus": 31.98
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.4438,
+          "h_ISJ": 0.18644,
+          "centers_K": [
+            48,
+            212,
+            1010
+          ]
+        },
+        {
+          "seed": 789,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 82,
+            "family": 192,
+            "genus": 706,
+            "species": 2646
+          },
+          "errors": {
+            "order": 20.59,
+            "family": 23.81,
+            "genus": 28.11
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.1377,
+          "h_ISJ": 0.177518,
+          "centers_K": [
+            48,
+            192,
+            904
+          ]
+        },
+        {
+          "seed": 2024,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 78,
+            "family": 239,
+            "genus": 691,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 5.16,
+            "genus": 29.63
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.1033,
+          "h_ISJ": 0.176475,
+          "centers_K": [
+            52,
+            239,
+            947
+          ]
+        },
+        {
+          "seed": 100,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 73,
+            "family": 210,
+            "genus": 724,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 16.67,
+            "genus": 26.27
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.3236,
+          "h_ISJ": 0.183011,
+          "centers_K": [
+            50,
+            210,
+            976
+          ]
+        },
+        {
+          "seed": 101,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 76,
+            "family": 205,
+            "genus": 743,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 18.65,
+            "genus": 24.34
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.1575,
+          "h_ISJ": 0.178114,
+          "centers_K": [
+            50,
+            205,
+            914
+          ]
+        },
+        {
+          "seed": 102,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 80,
+            "family": 232,
+            "genus": 792,
+            "species": 2646
+          },
+          "errors": {
+            "order": 17.65,
+            "family": 7.94,
+            "genus": 19.35
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.9253,
+          "h_ISJ": 0.170932,
+          "centers_K": [
+            55,
+            232,
+            989
+          ]
+        },
+        {
+          "seed": 103,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 75,
+            "family": 221,
+            "genus": 698,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 12.3,
+            "genus": 28.92
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.2474,
+          "h_ISJ": 0.180788,
+          "centers_K": [
+            50,
+            221,
+            973
+          ]
+        },
+        {
+          "seed": 104,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 73,
+            "family": 195,
+            "genus": 675,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 22.62,
+            "genus": 31.26
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.3768,
+          "h_ISJ": 0.184541,
+          "centers_K": [
+            45,
+            195,
+            913
+          ]
+        },
+        {
+          "seed": 105,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 77,
+            "family": 233,
+            "genus": 720,
+            "species": 2646
+          },
+          "errors": {
+            "order": 13.24,
+            "family": 7.54,
+            "genus": 26.68
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.2708,
+          "h_ISJ": 0.181475,
+          "centers_K": [
+            53,
+            233,
+            959
+          ]
+        },
+        {
+          "seed": 106,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 88,
+            "family": 243,
+            "genus": 747,
+            "species": 2646
+          },
+          "errors": {
+            "order": 29.41,
+            "family": 3.57,
+            "genus": 23.93
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.0947,
+          "h_ISJ": 0.17621,
+          "centers_K": [
+            55,
+            243,
+            1007
+          ]
+        },
+        {
+          "seed": 107,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 74,
+            "family": 199,
+            "genus": 704,
+            "species": 2646
+          },
+          "errors": {
+            "order": 8.82,
+            "family": 21.03,
+            "genus": 28.31
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.2803,
+          "h_ISJ": 0.181752,
+          "centers_K": [
+            45,
+            199,
+            931
+          ]
+        },
+        {
+          "seed": 108,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 76,
+            "family": 248,
+            "genus": 813,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 1.59,
+            "genus": 17.21
+          },
+          "go": "GO",
+          "L_star": 3,
+          "m_adaptive": 3.789,
+          "h_ISJ": 0.166512,
+          "centers_K": [
+            58,
+            248,
+            1041
+          ]
+        },
+        {
+          "seed": 109,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 75,
+            "family": 203,
+            "genus": 676,
+            "species": 2646
+          },
+          "errors": {
+            "order": 10.29,
+            "family": 19.44,
+            "genus": 31.16
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.478,
+          "h_ISJ": 0.187396,
+          "centers_K": [
+            46,
+            203,
+            914
+          ]
+        },
+        {
+          "seed": 110,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 73,
+            "family": 203,
+            "genus": 643,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 19.44,
+            "genus": 34.52
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.2387,
+          "h_ISJ": 0.180532,
+          "centers_K": [
+            51,
+            203,
+            897
+          ]
+        },
+        {
+          "seed": 111,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 76,
+            "family": 190,
+            "genus": 727,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 24.6,
+            "genus": 25.97
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.0593,
+          "h_ISJ": 0.175128,
+          "centers_K": [
+            46,
+            190,
+            898
+          ]
+        },
+        {
+          "seed": 112,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 76,
+            "family": 211,
+            "genus": 631,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 16.27,
+            "genus": 35.74
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.1751,
+          "h_ISJ": 0.178641,
+          "centers_K": [
+            50,
+            211,
+            919
+          ]
+        },
+        {
+          "seed": 113,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 82,
+            "family": 231,
+            "genus": 704,
+            "species": 2646
+          },
+          "errors": {
+            "order": 20.59,
+            "family": 8.33,
+            "genus": 28.31
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.3094,
+          "h_ISJ": 0.1826,
+          "centers_K": [
+            51,
+            231,
+            937
+          ]
+        },
+        {
+          "seed": 114,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 78,
+            "family": 212,
+            "genus": 724,
+            "species": 2646
+          },
+          "errors": {
+            "order": 14.71,
+            "family": 15.87,
+            "genus": 26.27
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.219,
+          "h_ISJ": 0.179951,
+          "centers_K": [
+            49,
+            212,
+            973
+          ]
+        },
+        {
+          "seed": 115,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 73,
+            "family": 174,
+            "genus": 651,
+            "species": 2646
+          },
+          "errors": {
+            "order": 7.35,
+            "family": 30.95,
+            "genus": 33.71
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.4882,
+          "h_ISJ": 0.187682,
+          "centers_K": [
+            41,
+            174,
+            847
+          ]
+        },
+        {
+          "seed": 116,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 72,
+            "family": 174,
+            "genus": 619,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 30.95,
+            "genus": 36.97
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.5889,
+          "h_ISJ": 0.190455,
+          "centers_K": [
+            40,
+            174,
+            856
+          ]
+        },
+        {
+          "seed": 117,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 72,
+            "family": 172,
+            "genus": 676,
+            "species": 2646
+          },
+          "errors": {
+            "order": 5.88,
+            "family": 31.75,
+            "genus": 31.16
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.2021,
+          "h_ISJ": 0.179448,
+          "centers_K": [
+            42,
+            172,
+            841
+          ]
+        },
+        {
+          "seed": 118,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 76,
+            "family": 201,
+            "genus": 738,
+            "species": 2646
+          },
+          "errors": {
+            "order": 11.76,
+            "family": 20.24,
+            "genus": 24.85
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 4.0906,
+          "h_ISJ": 0.176087,
+          "centers_K": [
+            50,
+            201,
+            944
+          ]
+        },
+        {
+          "seed": 119,
+          "n_sigma": 8.0,
+          "discovered": {
+            "order": 80,
+            "family": 197,
+            "genus": 689,
+            "species": 2646
+          },
+          "errors": {
+            "order": 17.65,
+            "family": 21.83,
+            "genus": 29.84
+          },
+          "go": "NO-GO",
+          "L_star": 3,
+          "m_adaptive": 3.7681,
+          "h_ISJ": 0.165822,
+          "centers_K": [
+            50,
+            197,
+            895
+          ]
+        }
+      ]
+    }
+  },
+  "verdict": {
+    "type": "NARROW PEAK",
+    "go_rates": {
+      "2.0": 0.0,
+      "3.0": 0.6,
+      "4.0": 0.96,
+      "5.0": 1.0,
+      "6.0": 0.96,
+      "7.0": 0.32,
+      "8.0": 0.12
+    },
+    "min_go": 0.0,
+    "max_go": 1.0
+  }
+}

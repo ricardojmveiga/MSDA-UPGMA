@@ -1,0 +1,37 @@
+{
+  "backbone": "DINOv2-g",
+  "backbone_key": "dinov2g",
+  "mode": "slow",
+  "n_images": 391374,
+  "embedding_dim": 1536,
+  "seed": 42,
+  "knn_accuracy": {
+    "knn@1_species": 78.12092780818347,
+    "knn@1_genus": 84.218164722235,
+    "knn@1_family": 89.90096429502216,
+    "knn@1_order": 90.74465856188709,
+    "knn@5_species": 89.61198240046605,
+    "knn@5_genus": 92.82374404022751,
+    "knn@5_family": 95.99820120907367,
+    "knn@5_order": 96.55521317205537,
+    "error_tax_dist_mean": 2.6059278982587677,
+    "error_pct_same_genus": 27.86789522241297,
+    "error_pct_same_family": 25.973677142089713,
+    "error_pct_same_order": 3.8561702227049253,
+    "error_pct_diff_order": 42.30225741279239,
+    "n_errors": 85629
+  },
+  "hier_ndcg": {
+    "ndcg@1": 0.9104999999632583,
+    "ndcg@5": 0.924229353281461,
+    "ndcg@10": 0.9174902861983575,
+    "ndcg@20": 0.9097936980942011
+  },
+  "map": {
+    "map@1": 0.777,
+    "map@5": 0.6580993333333334,
+    "map@10": 0.5915301666666666,
+    "map@20": 0.5241651896011426
+  },
+  "total_time_s": 15333.57840514183
+}

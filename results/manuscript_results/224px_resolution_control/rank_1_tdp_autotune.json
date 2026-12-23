@@ -1,0 +1,54 @@
+{
+  "target_tdp_pct": 0.9,
+  "target_power_w": 540.0,
+  "max_tdp_watts": 600.0,
+  "init_batch_size": 16,
+  "final_batch_size": 62,
+  "iterations": [
+    {
+      "iteration": 1,
+      "batch_size": 32,
+      "power_w": 384.51,
+      "low": 1,
+      "high": 64
+    },
+    {
+      "iteration": 2,
+      "batch_size": 48,
+      "power_w": 415.47333333333336,
+      "low": 33,
+      "high": 64
+    },
+    {
+      "iteration": 3,
+      "batch_size": 56,
+      "power_w": 416.1266666666667,
+      "low": 49,
+      "high": 64
+    },
+    {
+      "iteration": 4,
+      "batch_size": 60,
+      "power_w": 426.27,
+      "low": 57,
+      "high": 64
+    },
+    {
+      "iteration": 5,
+      "batch_size": 62,
+      "power_w": 433.99,
+      "low": 61,
+      "high": 64
+    },
+    {
+      "iteration": 6,
+      "batch_size": 63,
+      "power_w": 433.18333333333334,
+      "low": 63,
+      "high": 64
+    }
+  ],
+  "success": true,
+  "fallback_reason": null,
+  "final_power_w": 433.99
+}

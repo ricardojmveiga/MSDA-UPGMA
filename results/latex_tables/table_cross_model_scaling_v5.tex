@@ -1,0 +1,46 @@
+% Table: Cross-Model Scaling Analysis for DINOv3 variants (v5)
+% Base: 86M (HF model config: 85,816,576 params)
+% RankMe 7B 2,634 and CPCC 7B 0.840: full-dataset values
+% Data sources: v4n sanity check notebooks, EDA v2, v3n_feasibility_metrics_summary.csv
+% All verified on full 391,374 images, CLS-only embeddings, 512px resolution
+
+\begin{table*}[t]
+\centering
+\caption{Cross-model scaling analysis of DINOv3~\cite{oquab2025dinov3} variants on the Ensemble Fishes Dataset~\cite{veiga2024marine} ($N{=}391{,}374$ images, $S{=}2{,}540$ species). All models use CLS token embeddings at $512{\times}512$\,px. Clustering uses oracle $K$ (Genus $K{=}982$, Family $K{=}252$, Order Betancur-R $K{=}68$, Order ECoF $K{=}62$). \textbf{Bold} = best; \underline{underline} = second best.}
+\label{tab:cross_model}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l|ccccc}
+\toprule
+\textbf{Metric}
+& \textbf{S+} (384d, 22M)
+& \textbf{Base} (768d, 86M)
+& \textbf{Large} (1024d, 304M)
+& \textbf{H+} (1280d, 632M)
+& \textbf{7B} (4096d, 6700M) \\
+\midrule
+\multicolumn{6}{l}{\textit{Retrieval Metrics}} \\
+kNN@1 Species (\%)$\uparrow$  & 81.60 & 82.59 & \underline{84.64} & 81.85 & \textbf{87.08} \\
+kNN@1 Genus (\%)$\uparrow$    & 86.64 & 87.71 & \underline{89.46} & 87.90 & \textbf{91.73} \\
+kNN@1 Family (\%)$\uparrow$   & 91.05 & 92.01 & \underline{93.24} & 92.87 & \textbf{94.95} \\
+kNN@1 Order (\%)$\uparrow$    & 91.71 & 92.57 & \underline{93.71} & 93.46 & \textbf{95.33} \\
+MAP@5$\uparrow$               & 0.836 & 0.845 & \underline{0.864} & 0.840 & \textbf{0.886} \\
+\midrule
+\multicolumn{6}{l}{\textit{Clustering Quality (V-Measure at Oracle K)}} \\
+V-Measure Genus$\uparrow$        & 0.571 & 0.587 & 0.631 & \underline{0.626} & \textbf{0.667} \\
+V-Measure Family$\uparrow$       & 0.450 & 0.480 & 0.546 & \underline{0.578} & \textbf{0.608} \\
+V-Measure Order (BR)$\uparrow$   & 0.346 & 0.382 & 0.461 & \underline{0.524} & \textbf{0.556} \\
+V-Measure Order (ECoF)$\uparrow$ & 0.314 & 0.348 & 0.430 & \underline{0.499} & \textbf{0.521} \\
+\midrule
+\multicolumn{6}{l}{\textit{Hierarchical Structure}} \\
+CPCC (Average linkage)$\uparrow$ & 0.768 & 0.809 & 0.765 & \underline{0.824} & \textbf{0.840} \\
+Triplet Acc.\ Species$\uparrow$  & 0.821 & 0.827 & 0.851 & \underline{0.876} & \textbf{0.896} \\
+Mean INP$\uparrow$                & 0.645 & 0.658 & 0.692 & \underline{0.702} & \textbf{0.739} \\
+Separation ratio$\uparrow$       & 2.71 & 2.93 & 3.65 & \underline{6.14} & \textbf{6.93} \\
+\midrule
+\multicolumn{6}{l}{\textit{Embedding Quality}} \\
+RankMe$\uparrow$                 & 294 & 549 & 707 & \underline{813} & \textbf{2{,}634} \\
+Spearman $\rho$$\uparrow$        & 0.278 & \underline{0.352} & \textbf{0.384} & 0.341 & \textbf{0.384} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

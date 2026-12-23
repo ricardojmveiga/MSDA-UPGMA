@@ -1,0 +1,67 @@
+% Dual-taxonomy order-level comparison table (v2 metrics pipeline) — Supplementary Material
+% Auto-generated data from metrics/results/metrics_v2/, citation keys adapted for manuscript
+% Betancur-R (K=68) vs ECoF (K=62) side-by-side
+\begin{table*}[t]
+  \renewcommand{\arraystretch}{1.05}
+  \setlength{\tabcolsep}{3.5pt}
+  \caption{Dual-taxonomy order-level comparison: Betancur-R~\cite{betancurr2017phylogenetic} ($K=68$) vs.\ ECoF~\cite{fricke2026ecof} ($K=62$) on the Ensemble Fishes Dataset~\cite{veiga2024marine}. All methods use frozen DINOv3-7B~\cite{oquab2025dinov3} CLS embeddings (4{,}096-dim, 512\,px) except BioCLIP and BioCLIP-2, which use their own 768-dim ViT-L/14 embeddings with K-Means at oracle~$K$.}
+  \vspace{-3mm}
+  \label{tab:supp_order_dual}
+  \centering
+  \scriptsize
+  \begin{tabular}{@{}ll|ccccccc|ccccccc@{}}
+    \toprule
+    & & \multicolumn{7}{c|}{\textbf{Betancur-R ($K=68$)}} & \multicolumn{7}{c}{\textbf{ECoF ($K=62$)}} \\
+    \cmidrule(lr){3-9} \cmidrule(l){10-16}
+    \textbf{Method} & \textbf{Type} & \textbf{NMI}$\uparrow$ & \textbf{ARI}$\uparrow$ & \textbf{PhyCoh}$\uparrow$ & \textbf{Hi\%}$\uparrow$ & \textbf{DB}$\downarrow$ & $\bm{K_d}$ & $\bm{K_e}$\% & \textbf{NMI}$\uparrow$ & \textbf{ARI}$\uparrow$ & \textbf{PhyCoh}$\uparrow$ & \textbf{Hi\%}$\uparrow$ & \textbf{DB}$\downarrow$ & $\bm{K_d}$ & $\bm{K_e}$\% \\
+    \midrule
+    \rowcolor{gray!10}
+    \multicolumn{16}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Supervised / Semi-Supervised}} \\
+    \noalign{\vskip 1pt}
+    Label Prop.~\cite{zhu2002labelprop} & Semi-Sup. & \textbf{0.631} & \textbf{0.515} & 0.954 & 91.2 & 2.71 & 68 & 0.0 & \underline{0.580} & \underline{0.354} & 0.960 & 96.8 & 2.62 & 62 & 0.0 \\
+    Proto.\ Nets~\cite{snell2017prototypical} & Few-Shot & 0.591 & \underline{0.382} & 0.930 & 80.9 & 2.71 & 68 & 0.0 & \textbf{0.597} & \textbf{0.393} & 0.928 & 80.6 & 2.62 & 62 & 0.0 \\
+    BioCLIP-2~\cite{stevens2025bioclip2} & Supervised & 0.022 & 0.002 & 0.803 & 0.0 & 33.05 & 68 & 0.0 & 0.015 & $<$0.001 & 0.808 & 0.0 & 34.83 & 62 & 0.0 \\
+    BioCLIP~\cite{stevens2024bioclip} & Supervised & 0.017 & 0.002 & 0.791 & 0.0 & 34.51 & 68 & 0.0 & 0.012 & $<$0.001 & 0.797 & 0.0 & 36.41 & 62 & 0.0 \\
+    \noalign{\vskip 1pt}
+    \rowcolor{gray!10}
+    \multicolumn{16}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Classical Clustering (Oracle $K$)}} \\
+    \noalign{\vskip 1pt}
+    Agglomerative~\cite{murtagh2012algorithms} & Oracle-K & 0.591 & 0.205 & 0.979 & \textbf{100.0} & 2.76 & 68 & 0.0 & 0.554 & 0.117 & 0.979 & \textbf{100.0} & 2.79 & 62 & 0.0 \\
+    Spectral~\cite{ng2001spectral} & Oracle-K & 0.574 & 0.211 & 0.978 & 100.0 & \textbf{1.83} & 68 & 0.0 & 0.525 & 0.151 & 0.979 & 100.0 & \textbf{1.80} & 62 & 0.0 \\
+    Complete Link.~\cite{murtagh2012algorithms} & Oracle-K & 0.569 & 0.269 & 0.948 & 88.2 & 2.66 & 68 & 0.0 & 0.547 & 0.185 & 0.957 & 90.3 & 2.69 & 62 & 0.0 \\
+    MB K-Means~\cite{sculley2010web} & Oracle-K & 0.563 & 0.187 & 0.973 & 100.0 & 2.87 & 68 & 0.0 & 0.534 & 0.114 & 0.974 & 100.0 & 2.84 & 62 & 0.0 \\
+    \noalign{\vskip 1pt}
+    \rowcolor{gray!10}
+    \multicolumn{16}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Deep Clustering}} \\
+    \noalign{\vskip 1pt}
+    TURTLE~\cite{gadetsky2024turtle} & Deep-SS & 0.572 & 0.211 & 0.971 & 100.0 & 2.80 & 68 & 0.0 & 0.534 & 0.115 & 0.973 & 100.0 & 2.76 & 62 & 0.0 \\
+    SCAN~\cite{vangansbeke2020scan} & Deep-SS & 0.568 & 0.204 & 0.969 & 100.0 & 2.82 & 68 & 0.0 & 0.533 & 0.119 & 0.971 & 100.0 & 2.75 & 62 & 0.0 \\
+    CC~\cite{li2021contrastive} & Deep-SS & 0.555 & 0.162 & 0.972 & 100.0 & 3.93 & 68 & 0.0 & 0.512 & 0.084 & 0.974 & 100.0 & 3.21 & 62 & 0.0 \\
+    CPP~\cite{chu2024cpp} & Deep-SS & 0.555 & 0.177 & 0.969 & 100.0 & 3.62 & 68 & 0.0 & 0.509 & 0.091 & 0.972 & 100.0 & 3.72 & 62 & 0.0 \\
+    DeepCluster~\cite{caron2018deep} & Deep-SS & 0.497 & 0.138 & 0.972 & 98.5 & 3.67 & 68 & 0.0 & 0.432 & 0.063 & 0.969 & 100.0 & 4.12 & 62 & 0.0 \\
+    L2H~\cite{palumbo2024l2h} & Deep-SS & 0.003 & -0.006 & 0.698 & 1.5 & 34.19 & 68 & 0.0 & 0.003 & -0.009 & 0.708 & 1.6 & 34.66 & 62 & 0.0 \\
+    SwAV~\cite{caron2020swav}$^\dagger$ & Deep-SS & 0.000 & 0.000 & 0.994 & 100.0 & --- & 1 & -98.5 & 0.000 & 0.000 & 0.994 & 100.0 & --- & 1 & -98.4 \\
+    \noalign{\vskip 1pt}
+    \rowcolor{gray!10}
+    \multicolumn{16}{c}{\rule[-0.8ex]{0pt}{2.6ex}\textbf{Auto-$K$ Methods}} \\
+    \noalign{\vskip 1pt}
+    Louvain~\cite{blondel2008louvain} & Auto-K & \underline{0.623} & 0.243 & 0.976 & 100.0 & 2.53 & 162 & +138.2 & 0.575 & 0.133 & 0.976 & 100.0 & 2.53 & 162 & +161.3 \\
+    TEMI~\cite{adaloglou2023temi} & Auto-K & 0.605 & 0.346 & 0.812 & 80.0 & 2.31 & 65 & \textbf{-4.4} & 0.554 & 0.232 & 0.924 & 88.2 & 2.63 & 51 & \textbf{-17.7} \\
+    FINCH~\cite{sarfraz2019finch} & Auto-K & 0.592 & 0.192 & 0.975 & 100.0 & 2.95 & 94 & +38.2 & 0.536 & 0.097 & 0.973 & 100.0 & 3.04 & 95 & +53.2 \\
+    Leiden~\cite{traag2019leiden} & Auto-K & 0.591 & 0.276 & \textbf{0.981} & 100.0 & \underline{2.15} & 49 & \underline{-27.9} & 0.565 & 0.215 & \underline{0.981} & 100.0 & \underline{2.15} & 49 & \underline{-21.0} \\
+    HDBSCAN~\cite{campello2013hdbscan} & Auto-K & 0.590 & 0.371 & 0.971 & 100.0 & 2.30 & 35 & -48.5 & 0.574 & 0.309 & 0.972 & 100.0 & 2.30 & 34 & -45.2 \\
+    BIRCH~\cite{zhang1996birch} & Auto-K & 0.571 & 0.287 & 0.977 & \underline{100.0} & 2.42 & 40 & -41.2 & 0.564 & 0.234 & 0.977 & \underline{100.0} & 2.42 & 40 & -35.5 \\
+    X-Means~\cite{pelleg2000x} & Auto-K & 0.550 & 0.118 & 0.962 & 97.8 & 3.15 & 136 & +100.0 & 0.516 & 0.063 & 0.965 & 98.4 & 2.88 & 124 & +100.0 \\
+    DPGMM~\cite{blei2006variational} & Auto-K & 0.503 & 0.079 & \underline{0.980} & 100.0 & 2.45 & 106 & +55.9 & 0.451 & 0.045 & \textbf{0.981} & 100.0 & 2.47 & 104 & +67.7 \\
+    DECS~\cite{cheng2024decs} & Auto-K & 0.071 & 0.016 & 0.629 & 31.8 & 38.81 & 44 & -35.3 & 0.084 & 0.031 & 0.523 & 30.4 & 39.51 & 46 & -25.8 \\
+    DTIC~\cite{monnier2020dtn}$^\dagger$ & Auto-K & $<$0.001 & 0.000 & 0.999 & 100.0 & --- & 5 & -92.6 & $<$0.001 & $<$0.001 & 0.997 & 100.0 & --- & 2 & -96.8 \\
+    DeepDPM~\cite{ronen2022deepdpm}$^\dagger$ & Auto-K & 0.000 & 0.000 & 0.994 & 100.0 & --- & 1 & -98.5 & 0.000 & 0.000 & 0.994 & 100.0 & --- & 1 & -98.4 \\
+    ICCE~\cite{baydar2025icce}$^\dagger$ & Auto-K & 0.000 & 0.000 & 0.994 & 100.0 & --- & 1 & -98.5 & 0.000 & 0.000 & 0.994 & 100.0 & --- & 1 & -98.4 \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.3em}
+
+  \raggedright
+  \footnotesize
+  \textit{Note:} NMI~\cite{vinh2010information}; ARI~\cite{hubert1985comparing}; PhyCoh = Phylogenetic Coherence (Purity$\times$Fragmentation$\times$Retrieval); Hi\% = \% clusters with PhyCoh $\geq 0.8$; DB = Davies--Bouldin~\cite{davies1979cluster}; $K_d$ = discovered clusters; $K_e$\% = $K$ error percentage. \textbf{Bold} = best; \underline{underline} = second best (excluding $^\dagger$degenerate methods with $K \leq 10$). $K_e$\% bold/underline restricted to Auto-$K$ methods.
+\end{table*}

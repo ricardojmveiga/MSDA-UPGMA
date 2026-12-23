@@ -1,0 +1,79 @@
+{
+  "_description": "Maps dataset folder names (keys) to accepted species names per FishBase/WoRMS (values).",
+  "_note": "These corrections should be applied when reporting species names in publications. The folder names remain unchanged for pipeline compatibility.",
+  "corrections": {
+    "Chromis enchrysura": {
+      "accepted_name": "Chromis enchrysurus",
+      "source": "WoRMS AphiaID 304153; FishBase; Eschmeyer's Catalog of Fishes",
+      "reason": "Enchrysurus is a noun in apposition, does not change to agree with feminine genus Chromis",
+      "genus": "Chromis",
+      "family": "Pomacentridae",
+      "order": "Perciformes",
+      "impact": "species epithet only, no genus/family/order change"
+    }
+  },
+  "synonym_pairs": {
+    "_description": "Species where dataset uses accepted name, taxonomy pickle had synonym",
+    "Centrolabrus melanocercus": {
+      "synonym_in_taxonomy": "Symphodus melanocercus",
+      "accepted_name": "Centrolabrus melanocercus",
+      "source": "WoRMS AphiaID 1022907; FishBase ID 16339",
+      "status": "Dataset name is CORRECT (accepted)"
+    },
+    "Helostoma temminckii": {
+      "synonym_in_taxonomy": "Helostoma temminkii",
+      "accepted_name": "Helostoma temminckii",
+      "source": "FishBase (double-k is standard spelling)",
+      "status": "Dataset name is CORRECT (accepted)"
+    },
+    "Mobula birostris": {
+      "synonym_in_taxonomy": "Manta birostris",
+      "accepted_name": "Mobula birostris",
+      "source": "WoRMS AphiaID 1026118; White et al. 2017",
+      "status": "Dataset name is CORRECT (accepted)"
+    },
+    "Oxycheilinus orientalis": {
+      "synonym_in_taxonomy": "Oxycheilinus rhodochrous",
+      "accepted_name": "Oxycheilinus orientalis",
+      "source": "WoRMS AphiaID 278000; FishBase ID 5601",
+      "status": "Dataset name is CORRECT (accepted)"
+    },
+    "Scolopsis margaritifera": {
+      "synonym_in_taxonomy": "Scolopsis margaritifer",
+      "accepted_name": "Scolopsis margaritifera",
+      "source": "WoRMS AphiaID 276787",
+      "status": "Dataset name is CORRECT (accepted, feminine gender agreement)"
+    }
+  },
+  "genus_reassignments": {
+    "_description": "Species where taxonomy_lookup genus differs from binomial genus name",
+    "Antennarius coccineus": {
+      "binomial_genus": "Antennarius",
+      "assigned_genus": "Antennatus",
+      "current_accepted": "Abantennarius coccineus",
+      "source": "Pietsch & Arnold 2020",
+      "note": "Most recently reclassified to Abantennarius; Antennatus was intermediate"
+    },
+    "Caranx bartholomaei": {
+      "binomial_genus": "Caranx",
+      "assigned_genus": "Carangoides",
+      "current_accepted": "Carangoides bartholomaei",
+      "source": "WoRMS AphiaID 159630",
+      "note": "Carangoides accepted by WoRMS"
+    },
+    "Chaetodon modestus": {
+      "binomial_genus": "Chaetodon",
+      "assigned_genus": "Roa",
+      "current_accepted": "Roa modesta",
+      "source": "WoRMS AphiaID 273348",
+      "note": "Roa split from Chaetodon (Kuiter 2004)"
+    },
+    "Urobatis halleri": {
+      "binomial_genus": "Urobatis",
+      "assigned_genus": "Urolophus",
+      "current_accepted": "Urobatis halleri",
+      "source": "WoRMS AphiaID 283085; FishBase",
+      "note": "Urobatis is accepted. Urolophus halleri is a synonym. Assignment may be outdated but does not affect genus count since both genera have other representatives."
+    }
+  }
+}

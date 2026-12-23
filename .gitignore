@@ -1,0 +1,13 @@
+# transient / local - never commit
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.venv_*/
+# machine-specific data config (copy paths.local.yaml.example)
+paths.local.yaml
+paths.local.yml
+paths.local.json
+.DS_Store
+# output of `make fig3`
+build/
